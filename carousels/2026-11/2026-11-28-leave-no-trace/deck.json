@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BEFORE YOUR NEXT TRIP",
+   "title": "The 7 Leave No Trace principles",
+   "sub": "Swipe"
+  },
+  {
+   "kind": "step",
+   "kicker": "1 OF 7",
+   "title": "Plan ahead and prepare",
+   "items": [
+    "Know the regulations and special concerns for the area you'll visit",
+    "Schedule your trip to avoid times of high use"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "2 OF 7",
+   "title": "Travel and camp on durable surfaces",
+   "items": [
+    "Camp at least 200 feet from lakes and streams",
+    "Good campsites are found, not made"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "3 OF 7",
+   "title": "Dispose of waste properly",
+   "items": [
+    "Pack it in, pack it out",
+    "No toilet? Dig a cathole for solid human waste, and pack out toilet paper and hygiene products"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "4 OF 7",
+   "title": "Leave what you find",
+   "items": [
+    "Leave rocks, plants and other natural objects as you found them",
+    "Don't build structures or dig trenches"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "5 OF 7",
+   "title": "Minimize campfire impacts",
+   "items": [
+    "Where fires are permitted, use established fire rings, fire pans, or mound fires",
+    "Keep fires small and burn only dead wood you can break by hand"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "6 OF 7",
+   "title": "Respect wildlife",
+   "items": [
+    "Observe wildlife from a distance",
+    "Never feed animals"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "7 OF 7",
+   "title": "Be considerate of other visitors",
+   "items": [
+    "Yield to other users on the trail",
+    "Let nature's sounds prevail"
+   ]
+  },
+  {
+   "kind": "end",
+   "line": "trailbrief.app",
+   "disclaimer": "Principles from the Leave No Trace Center for Outdoor Ethics, as published by the National Park Service. Independent planning service. You apply yourself. Not affiliated with the National Park Service or the Leave No Trace Center for Outdoor Ethics."
+  }
+ ]
+}
