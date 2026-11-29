@@ -112,6 +112,12 @@
         "buffer_post_id": "6b0c888c7409e3e862ab601c",
         "dueAt": "2026-11-30T09:00:00-05:00",
         "status": "scheduled"
+      },
+      "facebook": {
+        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+        "dueAt": "2026-11-30T09:00:00-05:00",
+        "status": "scheduled",
+        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
       }
     },
     "note": "FORMAT TEST T1, made and scheduled by hand Nov 29 (Bryce: 'post it but make it tmr at 9am and swap it'). Swapped with inside-a-trip-pass, which moved to Dec 6 in calendar.json (site commit 1ac39bf). Video asset uses the commit-pinned raw URL (057232d). Cover 2600 ms on IG/TikTok. isAiGenerated true on all three. TikTok: turn on Your brand after it posts."
@@ -125,23 +131,29 @@
       "6b0c9090ccd88670282c0c72"
     ],
     "drafted": "2026-11-29",
-    "scheduled": "2026-12-01T11:00:00-05:00",
+    "scheduled": "2026-12-01T09:00:00-05:00",
     "ai_label": true,
     "channels": {
       "instagram": {
         "buffer_post_id": "6b0c908f29c771e720d795d3",
-        "dueAt": "2026-12-01T11:00:00-05:00",
+        "dueAt": "2026-12-01T09:00:00-05:00",
         "status": "scheduled"
       },
       "tiktok": {
         "buffer_post_id": "6b0c908f7409e3e862aee604",
-        "dueAt": "2026-12-01T11:00:00-05:00",
+        "dueAt": "2026-12-01T09:00:00-05:00",
         "status": "scheduled"
       },
       "youtube": {
         "buffer_post_id": "6b0c9090ccd88670282c0c72",
-        "dueAt": "2026-12-01T11:00:00-05:00",
+        "dueAt": "2026-12-01T09:00:00-05:00",
         "status": "scheduled"
+      },
+      "facebook": {
+        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+        "dueAt": "2026-12-01T09:00:00-05:00",
+        "status": "scheduled",
+        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
       }
     },
     "note": "Made ahead and scheduled by hand Nov 29 (Bryce: 'post both to buffer'). Voice; isAiGenerated true on all three. Cover 2000 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
@@ -155,23 +167,29 @@
       "6b0c909429c771e720d797a8"
     ],
     "drafted": "2026-11-29",
-    "scheduled": "2026-12-03T11:00:00-05:00",
+    "scheduled": "2026-12-03T09:00:00-05:00",
     "ai_label": false,
     "channels": {
       "instagram": {
         "buffer_post_id": "6b0c909129c771e720d796fa",
-        "dueAt": "2026-12-03T11:00:00-05:00",
+        "dueAt": "2026-12-03T09:00:00-05:00",
         "status": "scheduled"
       },
       "tiktok": {
         "buffer_post_id": "6b0c9092ccd88670282c0cd4",
-        "dueAt": "2026-12-03T11:00:00-05:00",
+        "dueAt": "2026-12-03T09:00:00-05:00",
         "status": "scheduled"
       },
       "youtube": {
         "buffer_post_id": "6b0c909429c771e720d797a8",
-        "dueAt": "2026-12-03T11:00:00-05:00",
+        "dueAt": "2026-12-03T09:00:00-05:00",
         "status": "scheduled"
+      },
+      "facebook": {
+        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+        "dueAt": "2026-12-03T09:00:00-05:00",
+        "status": "scheduled",
+        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
       }
     },
     "note": "FORMAT TEST T3: text-only, no voice, no AI label (code-made graphics + code-made music). Made ahead and scheduled by hand Nov 29. Cover 2200 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
