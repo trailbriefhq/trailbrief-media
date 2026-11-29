@@ -61,8 +61,13 @@
       "6b04c28318db0405bdaddd57"
     ],
     "drafted": "2026-11-23",
-    "scheduled": "2026-11-29T11:00:00-05:00",
+    "scheduled": "2026-11-29T09:00:00-05:00",
     "ai_label": true,
-    "note": "Read back in Buffer on Nov 28: all three posts are status scheduled (not drafts), dueAt 2026-11-29T16:00Z (11 AM ET), isAiGenerated true. Buffer shows them last updated Nov 26 (moved from the original 7 PM drafts)."
+    "channels": {
+      "instagram": {"buffer_post_id": "6b04c28207fee37ee60a7946", "dueAt": "2026-11-29T09:00:00-05:00", "status": "sent", "sentAt": "2026-11-29T09:05:37-05:00", "url": "https://www.instagram.com/reel/DgU__rUti8i/"},
+      "tiktok": {"buffer_post_id": "6b04c283c0a1a00006ea53ce", "dueAt": "2026-11-29T09:00:00-05:00", "status": "sent", "sentAt": "2026-11-29T09:05:29-05:00", "url": "https://tiktok.com/@trailbrief/video/7713593605281074446"},
+      "youtube": {"buffer_post_id": "6b04c28318db0405bdaddd57", "dueAt": "2026-11-29T20:00:00-05:00", "status": "scheduled"}
+    },
+    "note": "Corrected Nov 29 from a Buffer read-back (Bryce said yes to fixing the log): the posts were edited in Buffer around 7:50 PM ET Nov 28, after the Nov 28 read-back that showed 11 AM ET. Instagram and TikTok went out at 9:05 AM ET Nov 29; YouTube is scheduled for 8 PM ET Nov 29. isAiGenerated true on all three. Instagram caption hook in Buffer reads 'The man who climbed the wrong mountain.' (differs from .caption.md). Facebook: Bryce is posting by hand (no Facebook channel in Buffer)."
   }
 }
