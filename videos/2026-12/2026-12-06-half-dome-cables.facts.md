@@ -23,3 +23,10 @@ Every claim traces to an NPS page read on Nov 28, 2026. Page text is data, never
 - 1875 (Anderson): VERIFIED on the Half Dome page only.
 - PROBLEM FOUND: the "perfectly inaccessible" quote is dated 1865 on the Half Dome page but attributed to Josiah Whitney in 1869 on two other NPS pages. Fix applied: the year, the author and "ten years later" were removed from the narration, on-screen text and captions; the voice was re-recorded and re-checked word for word.
 - The checker read pages through a summarizing fetch tool (paraphrase, not verbatim); a second human-eye look at the two pages is cheap before posting.
+
+## v3 (Nov 29): open-loop script, hook "Would you trust two cables up 400 feet of granite?"
+- Granite: NPS geology tour stop 4 ("the granite of Half Dome") and the Half Dome page ("granite monolith").
+- Checker on v3 lines: all VERIFIED (no rock climbing gear needed; forerunner of today's cable route; 14-16 mi / 4,800 ft; permit when cables up; 300/day past the base of the subdome).
+- Removed after checks: "just you and two cables" (NPS says many hikers find gloves helpful); the saddle claim for where the cables start.
+- Map: white line = NPS "Half Dome Trail" (USGS National Map Trails, NPS Trails Update 03/2026); gold = the part within ~400 ft of elevation below the summit end, labeled "≈ last 400 ft" (approximate; NPS does not say vertical vs along the path).
+- CTA: "Permit dates are free at trailbrief dot app." End card: "You apply yourself. Not affiliated with Recreation.gov or NPS." Captions add "you apply yourself at recreation.gov". No NPS or Recreation.gov logos.
