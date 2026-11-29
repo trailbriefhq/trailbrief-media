@@ -17,6 +17,8 @@ Two metal cables now climb the last 400 feet. When they're up, you need a permit
 
 Sources: NPS Yosemite. Terrain: USGS 3DEP (colors simulated). Voiceover is AI. Independent, not affiliated with Recreation.gov or NPS.
 
+cover: 2600 (hook "TWO CABLES UP 400 FT" fully on screen, before the HALF DOME tag overlaps "of granite?")
+
 ## YouTube title
 Would you trust two cables up 400 ft of granite? Half Dome #shorts
 
