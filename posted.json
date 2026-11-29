@@ -115,5 +115,65 @@
       }
     },
     "note": "FORMAT TEST T1, made and scheduled by hand Nov 29 (Bryce: 'post it but make it tmr at 9am and swap it'). Swapped with inside-a-trip-pass, which moved to Dec 6 in calendar.json (site commit 1ac39bf). Video asset uses the commit-pinned raw URL (057232d). Cover 2600 ms on IG/TikTok. isAiGenerated true on all three. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-01": {
+    "slug": "ten-essentials",
+    "video": "videos/2026-12/2026-12-01-ten-essentials.mp4",
+    "buffer_post_ids": [
+      "6b0c908f29c771e720d795d3",
+      "6b0c908f7409e3e862aee604",
+      "6b0c9090ccd88670282c0c72"
+    ],
+    "drafted": "2026-11-29",
+    "scheduled": "2026-12-01T11:00:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b0c908f29c771e720d795d3",
+        "dueAt": "2026-12-01T11:00:00-05:00",
+        "status": "scheduled"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b0c908f7409e3e862aee604",
+        "dueAt": "2026-12-01T11:00:00-05:00",
+        "status": "scheduled"
+      },
+      "youtube": {
+        "buffer_post_id": "6b0c9090ccd88670282c0c72",
+        "dueAt": "2026-12-01T11:00:00-05:00",
+        "status": "scheduled"
+      }
+    },
+    "note": "Made ahead and scheduled by hand Nov 29 (Bryce: 'post both to buffer'). Voice; isAiGenerated true on all three. Cover 2000 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-03": {
+    "slug": "yosemite-weekly-lottery",
+    "video": "videos/2026-12/2026-12-03-yosemite-weekly-lottery.mp4",
+    "buffer_post_ids": [
+      "6b0c909129c771e720d796fa",
+      "6b0c9092ccd88670282c0cd4",
+      "6b0c909429c771e720d797a8"
+    ],
+    "drafted": "2026-11-29",
+    "scheduled": "2026-12-03T11:00:00-05:00",
+    "ai_label": false,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b0c909129c771e720d796fa",
+        "dueAt": "2026-12-03T11:00:00-05:00",
+        "status": "scheduled"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b0c9092ccd88670282c0cd4",
+        "dueAt": "2026-12-03T11:00:00-05:00",
+        "status": "scheduled"
+      },
+      "youtube": {
+        "buffer_post_id": "6b0c909429c771e720d797a8",
+        "dueAt": "2026-12-03T11:00:00-05:00",
+        "status": "scheduled"
+      }
+    },
+    "note": "FORMAT TEST T3: text-only, no voice, no AI label (code-made graphics + code-made music). Made ahead and scheduled by hand Nov 29. Cover 2200 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
   }
 }
