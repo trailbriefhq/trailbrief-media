@@ -40,4 +40,4 @@ This repo is public, so only platform numbers go here (views, likes, comments, s
 | | *(none scored yet; first scores Mon Dec 7)* | | | | | | | | | |
 
 ## Findings log
-- *(none yet)*
+- **2026-11-30, first snapshot.** 5 videos logged (Nov 25–29: grand-canyon-toll, two-lotteries-closing, everest-name, angels-landing-chains, whitney-first-climb). All are 1–5 days old, so all early and none scored. Too early to call anything (need 3+ scored videos per group). What the groups look like so far: all 5 are AI voice + music and 37–45 s long; 4 are stories, 1 is a permit video. Voice vs. text needs 3 scored text-only videos: Dec 3, Dec 4 and Dec 8 are the planned ones, and Dec 8 is only 6 days old at the Dec 14 review, so Dec 21 is the first review where all three count (Dec 14 only if the Dec 6 website video is also text-only). Length can't be compared yet: nothing posted or scheduled is under 30 s (Dec 1 is 38 s, Dec 3 is 33.5 s). Data note: Buffer last refreshed the Whitney TikTok numbers 3 minutes after it posted (4 views), so that snapshot means nothing yet.
