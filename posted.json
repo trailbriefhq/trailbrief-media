@@ -1,197 +1,235 @@
 {
-  "2026-11-25": {
-    "slug": "grand-canyon-toll",
-    "video": "videos/2026-11/2026-11-25-grand-canyon-toll.mp4",
-    "buffer_post_ids": [
-      "6b073628c06d6883dada32a3",
-      "6b07362803e79bc5c6fb19c6",
-      "6b073629b1da0f86e49808cf"
-    ],
-    "drafted": "2026-11-25",
-    "scheduled": "2026-11-25T15:00:00-05:00",
-    "note": "extra story slot (not in calendar.json); Bryce approved in chat and asked for 3 PM ET, so these three are scheduled (not drafts)"
+ "2026-11-25": {
+  "slug": "grand-canyon-toll",
+  "video": "videos/2026-11/2026-11-25-grand-canyon-toll.mp4",
+  "buffer_post_ids": [
+   "6b073628c06d6883dada32a3",
+   "6b07362803e79bc5c6fb19c6",
+   "6b073629b1da0f86e49808cf"
+  ],
+  "drafted": "2026-11-25",
+  "scheduled": "2026-11-25T15:00:00-05:00",
+  "note": "extra story slot (not in calendar.json); Bryce approved in chat and asked for 3 PM ET, so these three are scheduled (not drafts)"
+ },
+ "2026-11-26": {
+  "slug": "two-lotteries-closing",
+  "video": "videos/2026-11/2026-11-26-two-lotteries-closing-voice.mp4",
+  "buffer_post_ids": [
+   "6b084774b2044ab9dfaf889e",
+   "6b0847751e13bd67eef37610",
+   "6b084775ee9d307b372df8d7"
+  ],
+  "drafted": "2026-11-26",
+  "scheduled": "2026-11-26T11:00:00-05:00",
+  "ai_label": true,
+  "note": "Bryce chose the voice version in chat ('Ok so the voice one post it'); scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true. Text-only version (clean music) kept as 2026-11-26-two-lotteries-closing.mp4, not posted."
+ },
+ "2026-11-27": {
+  "slug": "everest-name",
+  "video": "videos/2026-11/2026-11-27-everest-name.mp4",
+  "buffer_post_ids": [
+   "6b09a1a332c212878fe0209f",
+   "6b09a1a318c8c6749bf7363f",
+   "6b09a1a434d224b14a951c14"
+  ],
+  "drafted": "2026-11-27",
+  "scheduled": "2026-11-27T11:00:00-05:00",
+  "ai_label": true,
+  "cover_ms": 3500,
+  "note": "Bryce approved v2 in chat ('Perfect post it') after asking for a shorter hook; scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true; read back: status scheduled, dueAt 16:00Z."
+ },
+ "2026-11-28": {
+  "slug": "angels-landing-chains",
+  "video": "videos/2026-11/2026-11-28-angels-landing-chains.mp4",
+  "buffer_post_ids": [
+   "6b0af60a4ebef2b6d4e77b4a",
+   "6b0af60b79d323bf64913963",
+   "6b0af60cb9b186a7f7b6f511"
+  ],
+  "drafted": "2026-11-28",
+  "scheduled": "2026-11-28T11:00:00-05:00",
+  "ai_label": true,
+  "cover_ms": 4500,
+  "note": "Bryce approved in chat ('Post'); scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true; read back: status scheduled, dueAt 16:00Z, thumbnailOffset 4500 on Instagram and TikTok."
+ },
+ "2026-11-29": {
+  "slug": "whitney-first-climb",
+  "video": "videos/2026-11/2026-11-29-whitney-first-climb.mp4",
+  "buffer_post_ids": [
+   "6b04c28207fee37ee60a7946",
+   "6b04c283c0a1a00006ea53ce",
+   "6b04c28318db0405bdaddd57"
+  ],
+  "drafted": "2026-11-23",
+  "scheduled": "2026-11-29T09:00:00-05:00",
+  "ai_label": true,
+  "channels": {
+   "instagram": {
+    "buffer_post_id": "6b04c28207fee37ee60a7946",
+    "dueAt": "2026-11-29T09:00:00-05:00",
+    "status": "sent",
+    "sentAt": "2026-11-29T09:05:37-05:00",
+    "url": "https://www.instagram.com/reel/DgU__rUti8i/"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b04c283c0a1a00006ea53ce",
+    "dueAt": "2026-11-29T09:00:00-05:00",
+    "status": "sent",
+    "sentAt": "2026-11-29T09:05:29-05:00",
+    "url": "https://tiktok.com/@trailbrief/video/7713593605281074446"
+   },
+   "youtube": {
+    "buffer_post_id": "6b04c28318db0405bdaddd57",
+    "dueAt": "2026-11-29T20:00:00-05:00",
+    "status": "scheduled"
+   }
   },
-  "2026-11-26": {
-    "slug": "two-lotteries-closing",
-    "video": "videos/2026-11/2026-11-26-two-lotteries-closing-voice.mp4",
-    "buffer_post_ids": [
-      "6b084774b2044ab9dfaf889e",
-      "6b0847751e13bd67eef37610",
-      "6b084775ee9d307b372df8d7"
-    ],
-    "drafted": "2026-11-26",
-    "scheduled": "2026-11-26T11:00:00-05:00",
-    "ai_label": true,
-    "note": "Bryce chose the voice version in chat ('Ok so the voice one post it'); scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true. Text-only version (clean music) kept as 2026-11-26-two-lotteries-closing.mp4, not posted."
+  "note": "Corrected Nov 29 from a Buffer read-back (Bryce said yes to fixing the log): the posts were edited in Buffer around 7:50 PM ET Nov 28, after the Nov 28 read-back that showed 11 AM ET. Instagram and TikTok went out at 9:05 AM ET Nov 29; YouTube is scheduled for 8 PM ET Nov 29. isAiGenerated true on all three. Instagram caption hook in Buffer reads 'The man who climbed the wrong mountain.' (differs from .caption.md). Facebook: Bryce is posting by hand (no Facebook channel in Buffer)."
+ },
+ "2026-11-30": {
+  "slug": "half-dome-cables",
+  "video": "videos/2026-11/2026-11-30-half-dome-cables.mp4",
+  "buffer_post_ids": [
+   "6b0c888b7409e3e862ab5fac",
+   "6b0c888c3e3c740122e29928",
+   "6b0c888c7409e3e862ab601c"
+  ],
+  "drafted": "2026-11-29",
+  "scheduled": "2026-11-30T09:00:00-05:00",
+  "ai_label": true,
+  "channels": {
+   "instagram": {
+    "buffer_post_id": "6b0c888b7409e3e862ab5fac",
+    "dueAt": "2026-11-30T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b0c888c3e3c740122e29928",
+    "dueAt": "2026-11-30T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "youtube": {
+    "buffer_post_id": "6b0c888c7409e3e862ab601c",
+    "dueAt": "2026-11-30T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "facebook": {
+    "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+    "dueAt": "2026-11-30T09:00:00-05:00",
+    "status": "scheduled",
+    "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
+   }
   },
-  "2026-11-27": {
-    "slug": "everest-name",
-    "video": "videos/2026-11/2026-11-27-everest-name.mp4",
-    "buffer_post_ids": [
-      "6b09a1a332c212878fe0209f",
-      "6b09a1a318c8c6749bf7363f",
-      "6b09a1a434d224b14a951c14"
-    ],
-    "drafted": "2026-11-27",
-    "scheduled": "2026-11-27T11:00:00-05:00",
-    "ai_label": true,
-    "cover_ms": 3500,
-    "note": "Bryce approved v2 in chat ('Perfect post it') after asking for a shorter hook; scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true; read back: status scheduled, dueAt 16:00Z."
+  "note": "FORMAT TEST T1, made and scheduled by hand Nov 29 (Bryce: 'post it but make it tmr at 9am and swap it'). Swapped with inside-a-trip-pass, which moved to Dec 6 in calendar.json (site commit 1ac39bf). Video asset uses the commit-pinned raw URL (057232d). Cover 2600 ms on IG/TikTok. isAiGenerated true on all three. TikTok: turn on Your brand after it posts."
+ },
+ "2026-12-01": {
+  "slug": "ten-essentials",
+  "video": "videos/2026-12/2026-12-01-ten-essentials.mp4",
+  "buffer_post_ids": [
+   "6b0c908f29c771e720d795d3",
+   "6b0c908f7409e3e862aee604",
+   "6b0c9090ccd88670282c0c72"
+  ],
+  "drafted": "2026-11-29",
+  "scheduled": "2026-12-01T09:00:00-05:00",
+  "ai_label": true,
+  "channels": {
+   "instagram": {
+    "buffer_post_id": "6b0c908f29c771e720d795d3",
+    "dueAt": "2026-12-01T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b0c908f7409e3e862aee604",
+    "dueAt": "2026-12-01T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "youtube": {
+    "buffer_post_id": "6b0c9090ccd88670282c0c72",
+    "dueAt": "2026-12-01T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "facebook": {
+    "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+    "dueAt": "2026-12-01T09:00:00-05:00",
+    "status": "scheduled",
+    "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
+   }
   },
-  "2026-11-28": {
-    "slug": "angels-landing-chains",
-    "video": "videos/2026-11/2026-11-28-angels-landing-chains.mp4",
-    "buffer_post_ids": [
-      "6b0af60a4ebef2b6d4e77b4a",
-      "6b0af60b79d323bf64913963",
-      "6b0af60cb9b186a7f7b6f511"
-    ],
-    "drafted": "2026-11-28",
-    "scheduled": "2026-11-28T11:00:00-05:00",
-    "ai_label": true,
-    "cover_ms": 4500,
-    "note": "Bryce approved in chat ('Post'); scheduled (not drafts) on Instagram, TikTok, YouTube with isAiGenerated true; read back: status scheduled, dueAt 16:00Z, thumbnailOffset 4500 on Instagram and TikTok."
+  "note": "Made ahead and scheduled by hand Nov 29 (Bryce: 'post both to buffer'). Voice; isAiGenerated true on all three. Cover 2000 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
+ },
+ "2026-12-02": {
+  "slug": "aconcagua-fitzgerald",
+  "video": "videos/2026-12/2026-12-02-aconcagua-fitzgerald.mp4",
+  "video_youtube": "videos/2026-12/2026-12-02-aconcagua-fitzgerald-youtube.mp4",
+  "buffer_post_ids": [
+   "6b0ee925f3c1cbe2b7468909",
+   "6b0ee926f3c1cbe2b7468982",
+   "6b0ee927f3c1cbe2b7468a2c"
+  ],
+  "drafted": "2026-12-01",
+  "scheduled": "2026-12-02T09:00:00-05:00",
+  "ai_label": true,
+  "channels": {
+   "instagram": {
+    "buffer_post_id": "6b0ee925f3c1cbe2b7468909",
+    "dueAt": "2026-12-02T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b0ee926f3c1cbe2b7468982",
+    "dueAt": "2026-12-02T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "youtube": {
+    "buffer_post_id": "6b0ee927f3c1cbe2b7468a2c",
+    "dueAt": "2026-12-02T09:00:00-05:00",
+    "status": "scheduled",
+    "note": "YouTube cut ends 'Subscribe to Trailbrief for more mountain stories'"
+   },
+   "facebook": {
+    "via": "Meta Business Suite reels composer (by hand, built-in browser), Facebook only (Instagram unticked)",
+    "dueAt": "2026-12-02T09:00:00-05:00",
+    "status": "scheduled",
+    "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, durations patched)"
+   }
   },
-  "2026-11-29": {
-    "slug": "whitney-first-climb",
-    "video": "videos/2026-11/2026-11-29-whitney-first-climb.mp4",
-    "buffer_post_ids": [
-      "6b04c28207fee37ee60a7946",
-      "6b04c283c0a1a00006ea53ce",
-      "6b04c28318db0405bdaddd57"
-    ],
-    "drafted": "2026-11-23",
-    "scheduled": "2026-11-29T09:00:00-05:00",
-    "ai_label": true,
-    "channels": {
-      "instagram": {
-        "buffer_post_id": "6b04c28207fee37ee60a7946",
-        "dueAt": "2026-11-29T09:00:00-05:00",
-        "status": "sent",
-        "sentAt": "2026-11-29T09:05:37-05:00",
-        "url": "https://www.instagram.com/reel/DgU__rUti8i/"
-      },
-      "tiktok": {
-        "buffer_post_id": "6b04c283c0a1a00006ea53ce",
-        "dueAt": "2026-11-29T09:00:00-05:00",
-        "status": "sent",
-        "sentAt": "2026-11-29T09:05:29-05:00",
-        "url": "https://tiktok.com/@trailbrief/video/7713593605281074446"
-      },
-      "youtube": {
-        "buffer_post_id": "6b04c28318db0405bdaddd57",
-        "dueAt": "2026-11-29T20:00:00-05:00",
-        "status": "scheduled"
-      }
-    },
-    "note": "Corrected Nov 29 from a Buffer read-back (Bryce said yes to fixing the log): the posts were edited in Buffer around 7:50 PM ET Nov 28, after the Nov 28 read-back that showed 11 AM ET. Instagram and TikTok went out at 9:05 AM ET Nov 29; YouTube is scheduled for 8 PM ET Nov 29. isAiGenerated true on all three. Instagram caption hook in Buffer reads 'The man who climbed the wrong mountain.' (differs from .caption.md). Facebook: Bryce is posting by hand (no Facebook channel in Buffer)."
+  "note": "Story-loop format test with 3D opening (SRTM via AWS Terrain Tiles). Off-niche (Argentina): ends 'Follow for more mountain stories', no site plug in the video (Bryce Dec 1). Cover 5600 ms. Pinned media commit 620186e. TikTok: turn on Your brand after it posts."
+ },
+ "2026-12-03": {
+  "slug": "yosemite-weekly-lottery",
+  "video": "videos/2026-12/2026-12-03-yosemite-weekly-lottery.mp4",
+  "buffer_post_ids": [
+   "6b0c909129c771e720d796fa",
+   "6b0c9092ccd88670282c0cd4",
+   "6b0c909429c771e720d797a8"
+  ],
+  "drafted": "2026-11-29",
+  "scheduled": "2026-12-03T09:00:00-05:00",
+  "ai_label": false,
+  "channels": {
+   "instagram": {
+    "buffer_post_id": "6b0c909129c771e720d796fa",
+    "dueAt": "2026-12-03T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b0c9092ccd88670282c0cd4",
+    "dueAt": "2026-12-03T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "youtube": {
+    "buffer_post_id": "6b0c909429c771e720d797a8",
+    "dueAt": "2026-12-03T09:00:00-05:00",
+    "status": "scheduled"
+   },
+   "facebook": {
+    "via": "Meta Business Suite reels composer (by hand, built-in browser)",
+    "dueAt": "2026-12-03T09:00:00-05:00",
+    "status": "scheduled",
+    "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
+   }
   },
-  "2026-11-30": {
-    "slug": "half-dome-cables",
-    "video": "videos/2026-11/2026-11-30-half-dome-cables.mp4",
-    "buffer_post_ids": [
-      "6b0c888b7409e3e862ab5fac",
-      "6b0c888c3e3c740122e29928",
-      "6b0c888c7409e3e862ab601c"
-    ],
-    "drafted": "2026-11-29",
-    "scheduled": "2026-11-30T09:00:00-05:00",
-    "ai_label": true,
-    "channels": {
-      "instagram": {
-        "buffer_post_id": "6b0c888b7409e3e862ab5fac",
-        "dueAt": "2026-11-30T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "tiktok": {
-        "buffer_post_id": "6b0c888c3e3c740122e29928",
-        "dueAt": "2026-11-30T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "youtube": {
-        "buffer_post_id": "6b0c888c7409e3e862ab601c",
-        "dueAt": "2026-11-30T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "facebook": {
-        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
-        "dueAt": "2026-11-30T09:00:00-05:00",
-        "status": "scheduled",
-        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
-      }
-    },
-    "note": "FORMAT TEST T1, made and scheduled by hand Nov 29 (Bryce: 'post it but make it tmr at 9am and swap it'). Swapped with inside-a-trip-pass, which moved to Dec 6 in calendar.json (site commit 1ac39bf). Video asset uses the commit-pinned raw URL (057232d). Cover 2600 ms on IG/TikTok. isAiGenerated true on all three. TikTok: turn on Your brand after it posts."
-  },
-  "2026-12-01": {
-    "slug": "ten-essentials",
-    "video": "videos/2026-12/2026-12-01-ten-essentials.mp4",
-    "buffer_post_ids": [
-      "6b0c908f29c771e720d795d3",
-      "6b0c908f7409e3e862aee604",
-      "6b0c9090ccd88670282c0c72"
-    ],
-    "drafted": "2026-11-29",
-    "scheduled": "2026-12-01T09:00:00-05:00",
-    "ai_label": true,
-    "channels": {
-      "instagram": {
-        "buffer_post_id": "6b0c908f29c771e720d795d3",
-        "dueAt": "2026-12-01T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "tiktok": {
-        "buffer_post_id": "6b0c908f7409e3e862aee604",
-        "dueAt": "2026-12-01T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "youtube": {
-        "buffer_post_id": "6b0c9090ccd88670282c0c72",
-        "dueAt": "2026-12-01T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "facebook": {
-        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
-        "dueAt": "2026-12-01T09:00:00-05:00",
-        "status": "scheduled",
-        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
-      }
-    },
-    "note": "Made ahead and scheduled by hand Nov 29 (Bryce: 'post both to buffer'). Voice; isAiGenerated true on all three. Cover 2000 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
-  },
-  "2026-12-03": {
-    "slug": "yosemite-weekly-lottery",
-    "video": "videos/2026-12/2026-12-03-yosemite-weekly-lottery.mp4",
-    "buffer_post_ids": [
-      "6b0c909129c771e720d796fa",
-      "6b0c9092ccd88670282c0cd4",
-      "6b0c909429c771e720d797a8"
-    ],
-    "drafted": "2026-11-29",
-    "scheduled": "2026-12-03T09:00:00-05:00",
-    "ai_label": false,
-    "channels": {
-      "instagram": {
-        "buffer_post_id": "6b0c909129c771e720d796fa",
-        "dueAt": "2026-12-03T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "tiktok": {
-        "buffer_post_id": "6b0c9092ccd88670282c0cd4",
-        "dueAt": "2026-12-03T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "youtube": {
-        "buffer_post_id": "6b0c909429c771e720d797a8",
-        "dueAt": "2026-12-03T09:00:00-05:00",
-        "status": "scheduled"
-      },
-      "facebook": {
-        "via": "Meta Business Suite reels composer (by hand, built-in browser)",
-        "dueAt": "2026-12-03T09:00:00-05:00",
-        "status": "scheduled",
-        "note": "browser re-recording of the same mp4 (MediaRecorder, 14 Mbps H.264, duration header patched); no AI-label toggle in the composer, caption carries the AI disclosure where there is a voice"
-      }
-    },
-    "note": "FORMAT TEST T3: text-only, no voice, no AI label (code-made graphics + code-made music). Made ahead and scheduled by hand Nov 29. Cover 2200 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
-  }
+  "note": "FORMAT TEST T3: text-only, no voice, no AI label (code-made graphics + code-made music). Made ahead and scheduled by hand Nov 29. Cover 2200 ms. Pinned media commit 91df88a. TikTok: turn on Your brand after it posts."
+ }
 }
