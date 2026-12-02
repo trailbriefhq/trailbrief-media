@@ -19,3 +19,6 @@ Photo credits are on each slide. Trailbrief is an independent planning service, 
 #sevensummits #mountaineering #everest #kilimanjaro #climbing The Seven Summits ranked easiest to hardest (our opinion). Would you swap any? 🏔️ Saturday: the Dick Bass story. Free lottery reminders: trailbrief.app
 
 Heights from official sources. Ranking is our take. Not affiliated with any agency named.
+
+## Scheduled
+Buffer, Wed Dec 2, 2026, 5:00 PM ET (scheduled 10:10 AM after Bryce's "post it"): Instagram 6b1034df40b7269fdfa81cd0, TikTok 6b1034e0ff593e8eb8a7e434, 9 slides each. After TikTok goes live: Disclose commercial content, Your brand. Add to the Dec 14 carousel review.
