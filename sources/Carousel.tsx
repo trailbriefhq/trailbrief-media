@@ -8,7 +8,9 @@ import { BODY, C, COND, Grain, LogoMark, Topo, Vignette } from "./brand";
 export type Slide =
   | { kind: "cover"; kicker: string; title: string; sub?: string }
   | { kind: "step"; kicker?: string; title: string; body?: string; items?: string[] }
-  | { kind: "end"; line: string; disclaimer: string };
+  | { kind: "end"; line: string; disclaimer: string }
+  // Added Dec 2, 2026 (Ten Essentials checklist): two numbered entries per slide.
+  | { kind: "pair"; kicker?: string; entries: { n: string; name: string; detail: string }[] };
 
 export type Deck = { slides: Slide[] };
 export type CarouselProps = { deck: Deck; index: number };
@@ -70,6 +72,40 @@ export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
                 ))}
               </div>
             )}
+          </>
+        )}
+        {slide.kind === "pair" && (
+          <>
+            {slide.kicker && (
+              <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 40, letterSpacing: 5, color: C.gold }}>
+                {slide.kicker}
+              </div>
+            )}
+            <div style={{ display: "flex", flexDirection: "column", gap: 70, marginTop: 50 }}>
+              {slide.entries.map((e) => (
+                <div key={e.n} style={{ display: "flex", gap: 34, alignItems: "flex-start" }}>
+                  <div
+                    style={{
+                      fontFamily: COND,
+                      fontWeight: 700,
+                      fontSize: 130,
+                      lineHeight: 0.85,
+                      color: C.gold,
+                      minWidth: 120,
+                      textAlign: "right",
+                    }}
+                  >
+                    {e.n}
+                  </div>
+                  <div style={{ flex: 1 }}>
+                    <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 84, lineHeight: 0.98, textTransform: "uppercase" }}>
+                      {e.name}
+                    </div>
+                    <div style={{ fontSize: 40, lineHeight: 1.3, marginTop: 18, fontWeight: 500, color: C.sun }}>{e.detail}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
           </>
         )}
         {slide.kind === "end" && (

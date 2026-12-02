@@ -1,0 +1,110 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "SAVE THIS FOR YOUR NEXT HIKE",
+   "title": "The Ten Essentials",
+   "sub": "Ten systems, not ten items. Swipe"
+  },
+  {
+   "kind": "step",
+   "kicker": "WHY THEY MATTER",
+   "title": "Not ten items. Ten systems.",
+   "body": "The National Park Service lists them as ten categories, or systems, that can help with minor injuries, sudden weather changes or unexpected emergencies.",
+   "items": [
+    "Developed by The Mountaineers, a nonprofit outdoor community founded in 1906"
+   ]
+  },
+  {
+   "kind": "pair",
+   "kicker": "1-2 OF 10",
+   "entries": [
+    {
+     "n": "1",
+     "name": "Navigation",
+     "detail": "Map, compass and GPS. Know how to use them before you go, and bring a physical map as a backup."
+    },
+    {
+     "n": "2",
+     "name": "Sun protection",
+     "detail": "Sunglasses, sunscreen and a hat."
+    }
+   ]
+  },
+  {
+   "kind": "pair",
+   "kicker": "3-4 OF 10",
+   "entries": [
+    {
+     "n": "3",
+     "name": "Extra clothing",
+     "detail": "An extra layer for the most extreme conditions you could meet. Bright colors make you easier for search and rescue to see."
+    },
+    {
+     "n": "4",
+     "name": "Illumination",
+     "detail": "A headlamp keeps your hands free. Pack extra batteries."
+    }
+   ]
+  },
+  {
+   "kind": "pair",
+   "kicker": "5-6 OF 10",
+   "entries": [
+    {
+     "n": "5",
+     "name": "First aid",
+     "detail": "Start with a pre-made kit and fit it to your trip and your medical needs."
+    },
+    {
+     "n": "6",
+     "name": "Fire",
+     "detail": "Matches (waterproof if you can) or a lighter, plus fire starters. Check the local fire rules first."
+    }
+   ]
+  },
+  {
+   "kind": "pair",
+   "kicker": "7-8 OF 10",
+   "entries": [
+    {
+     "n": "7",
+     "name": "Repair kit and tools",
+     "detail": "A basic kit to fix your gear, with items like duct tape, a knife and scissors."
+    },
+    {
+     "n": "8",
+     "name": "Nutrition",
+     "detail": "An extra day's supply of food, ideally no‑cook."
+    }
+   ]
+  },
+  {
+   "kind": "pair",
+   "kicker": "9-10 OF 10",
+   "entries": [
+    {
+     "n": "9",
+     "name": "Hydration",
+     "detail": "Water and a way to treat it. Find out ahead if there's water you can collect and treat where you're going."
+    },
+    {
+     "n": "10",
+     "name": "Emergency shelter",
+     "detail": "A tent, tarp, bivy sack or emergency space blanket."
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "BEFORE YOU GO",
+   "title": "Tell someone your plan",
+   "body": "Where you're going, and when to expect you back."
+  },
+  {
+   "kind": "end",
+   "line": "trailbrief.app",
+   "disclaimer": "The Ten Essentials as published by the National Park Service; the system was developed by The Mountaineers. Independent planning service. Not affiliated with the National Park Service or The Mountaineers."
+  }
+ ]
+}
