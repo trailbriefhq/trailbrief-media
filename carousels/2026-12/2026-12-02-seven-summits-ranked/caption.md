@@ -22,3 +22,4 @@ Heights from official sources. Ranking is our take. Not affiliated with any agen
 
 ## Scheduled
 Buffer posts were scheduled at 10:10 AM, then deleted at 10:19 AM: Bryce is posting by hand at 5 PM so he can add music in the apps (Buffer can't add music to Instagram or TikTok photo posts). Facebook was set up but never scheduled. Slides sent to him as one zip.
+Facebook Page: scheduled by hand through the built-in browser for Wed Dec 2, 5:00 PM (9 photos, Instagram caption; confirmed in Business Suite > Scheduled, "Wed Dec 2, 5:00pm, Photo, Public"). No music on Facebook (scheduled photo posts cannot take it). Tip: after clicking Schedule, Facebook shows a "Call Now" button prompt that blocks the post until you click Not now.
