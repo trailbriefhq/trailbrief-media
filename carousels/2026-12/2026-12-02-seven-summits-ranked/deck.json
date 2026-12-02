@@ -42,7 +42,7 @@
       "name": "Elbrus",
       "meta": "Russia · Europe",
       "stat": "5,642 m",
-      "statNote": "National Atlas of Russia",
+      "statNote": "Russian Geographical Society",
       "detail": "Highest peak in Russia and Europe. Two summits: west 5,642 m, east 5,621 m."
     },
     {
@@ -79,7 +79,7 @@
       "meta": "Alaska, USA · North America",
       "stat": "20,310 ft",
       "statNote": "National Park Service",
-      "detail": "The park service lists its South Peak, under the name Mount McKinley, as the highest point in North America."
+      "detail": "The park service lists it, as Mount McKinley, as the highest point in North America."
     },
     {
       "kind": "photo",
@@ -90,13 +90,13 @@
       "name": "Everest",
       "meta": "Nepal–China border · Asia",
       "stat": "8,848.86 m",
-      "statNote": "Nepal & China, 2020",
+      "statNote": "Nepal Survey Department",
       "detail": "The highest peak in the world."
     },
     {
       "kind": "end",
       "line": "trailbrief.app",
-      "disclaimer": "The ranking is Trailbrief's opinion. Facts: Nepal Survey Department, UNESCO, National Atlas of Russia, Mendoza government, USGS, National Park Service, NSW National Parks, American Alpine Journal. Trailbrief is an independent planning service, not affiliated with any of them."
+      "disclaimer": "The ranking is Trailbrief's opinion. Facts: Nepal Survey Department, UNESCO, Russian Geographical Society, Mendoza government, USGS, National Park Service, NSW National Parks, American Alpine Journal. Trailbrief is an independent planning service, not affiliated with any of them."
     }
   ]
 }

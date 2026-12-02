@@ -7,7 +7,7 @@ The Seven Summits, ranked easiest to hardest. Our take: would you swap any? 🏔
 
 The Seven Summits are the highest points of the continents. This is the Kosciuszko list, the one Dick Bass finished in 1985. The other list swaps in Carstensz Pyramid.
 
-The order is our opinion, not a fact. The heights come from official sources: Nepal's Survey Department, UNESCO, the National Atlas of Russia, the Mendoza government, USGS, the National Park Service and NSW National Parks.
+The order is our opinion, not a fact. The heights come from official sources: Nepal's Survey Department, UNESCO, the Russian Geographical Society, the Mendoza government, USGS, the National Park Service and NSW National Parks.
 
 Saturday: the story of Dick Bass and the Seven Summits. Follow so you don't miss it.
 
