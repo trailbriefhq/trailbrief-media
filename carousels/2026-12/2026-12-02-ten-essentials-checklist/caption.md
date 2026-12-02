@@ -1,4 +1,6 @@
 # Ten Essentials checklist carousel (Wed Dec 2, 2026, 5 PM ET)
+
+> **Moved to Wed Dec 23, 2026, 5 PM ET (Bryce, Dec 2).** Already made and pushed: these slides, facts and caption are final. It was pulled from Dec 2 because it repeated the Dec 1 Ten Essentials video. Don't rebuild it; on Dec 23 re-open the NPS page (nps.gov/articles/10essentials.htm) to confirm nothing changed, then schedule it. The folder name keeps the original date.
 Cover: slide 1. Instagram and TikTok photo post only (YouTube doesn't take carousels). Code-made graphics, no voice, no AI label.
 
 ## Instagram caption

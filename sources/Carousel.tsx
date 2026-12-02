@@ -1,16 +1,32 @@
-import { AbsoluteFill } from "remotion";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { BODY, C, COND, Grain, LogoMark, Topo, Vignette } from "./brand";
 
 // Carousel slide template (added Nov 28, 2026). One still per slide, 1080x1350 (4:5).
 // Render each slide: npx remotion still CarouselSlide out/<n>.png --props='{"deck":{...},"index":0}'
-// Code-made graphics only: no photos of people, no AI imagery, no voice, so no AI label.
+// Code-made graphics, plus real photos on "photo" slides (added Dec 2, 2026): public domain or CC0 only,
+// credit on the slide, no recognizable faces, no AI imagery, no voice, so no AI label.
+// Photos live in public/carousel/<file> (copied from trailbrief-media/library/photos/ before rendering).
 
 export type Slide =
-  | { kind: "cover"; kicker: string; title: string; sub?: string }
+  | { kind: "cover"; kicker: string; title: string; sub?: string; bg?: string; bgCredit?: string; bgFocus?: string }
   | { kind: "step"; kicker?: string; title: string; body?: string; items?: string[] }
   | { kind: "end"; line: string; disclaimer: string }
   // Added Dec 2, 2026 (Ten Essentials checklist): two numbered entries per slide.
-  | { kind: "pair"; kicker?: string; entries: { n: string; name: string; detail: string }[] };
+  | { kind: "pair"; kicker?: string; entries: { n: string; name: string; detail: string }[] }
+  // Added Dec 2, 2026 (Seven Summits ranked): full-bleed real photo with text on a dark fade.
+  | {
+      kind: "photo";
+      photo: string; // file in public/carousel/
+      focus?: string; // CSS object-position, default "center"
+      credit: string; // shown small, bottom-left
+      rank?: string; // big number, e.g. "1"
+      tag?: string; // gold label next to the rank, e.g. "EASIEST · OUR TAKE"
+      name: string;
+      meta?: string; // e.g. "Australia"
+      stat?: string; // e.g. "2,228 m"
+      statNote?: string; // source of the stat, e.g. "NSW National Parks"
+      detail?: string;
+    };
 
 export type Deck = { slides: Slide[] };
 export type CarouselProps = { deck: Deck; index: number };
@@ -29,6 +45,38 @@ export const defaultDeck: Deck = {
   ],
 };
 
+const PhotoBg: React.FC<{ file: string; focus?: string; strength?: number }> = ({ file, focus, strength = 1 }) => (
+  <AbsoluteFill>
+    <Img
+      src={staticFile(`carousel/${file}`)}
+      style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: focus ?? "center" }}
+    />
+    <AbsoluteFill
+      style={{
+        background: `linear-gradient(180deg, rgba(42,22,51,${0.35 * strength}) 0%, rgba(42,22,51,0) 22%, rgba(42,22,51,0) 38%, rgba(42,22,51,${0.82 * strength}) 64%, rgba(42,22,51,${0.97 * strength}) 100%)`,
+      }}
+    />
+  </AbsoluteFill>
+);
+
+const Credit: React.FC<{ text: string }> = ({ text }) => (
+  <div
+    style={{
+      position: "absolute",
+      left: PAD_X,
+      bottom: 70,
+      maxWidth: 700,
+      fontSize: 22,
+      lineHeight: 1.3,
+      color: C.muted,
+      fontWeight: 500,
+      opacity: 0.9,
+    }}
+  >
+    {text}
+  </div>
+);
+
 export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
   const slide = deck.slides[index];
   const total = deck.slides.length;
@@ -36,8 +84,19 @@ export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
 
   return (
     <AbsoluteFill style={{ background: C.plum, fontFamily: BODY, color: C.cream }}>
-      <Topo opacity={0.5} />
-      <AbsoluteFill style={{ padding: `130px ${PAD_X}px 130px`, justifyContent: "center" }}>
+      {slide.kind === "photo" ? (
+        <PhotoBg file={slide.photo} focus={slide.focus} />
+      ) : slide.kind === "cover" && slide.bg ? (
+        <PhotoBg file={slide.bg} focus={slide.bgFocus} strength={1.1} />
+      ) : (
+        <Topo opacity={0.5} />
+      )}
+      <AbsoluteFill
+        style={{
+          padding: `130px ${PAD_X}px ${slide.kind === "photo" ? 150 : 130}px`,
+          justifyContent: slide.kind === "photo" || (slide.kind === "cover" && slide.bg) ? "flex-end" : "center",
+        }}
+      >
         {slide.kind === "cover" && (
           <>
             <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 44, letterSpacing: 6, color: C.gold }}>
@@ -108,6 +167,49 @@ export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
             </div>
           </>
         )}
+        {slide.kind === "photo" && (
+          <>
+            {(slide.rank || slide.tag) && (
+              <div style={{ display: "flex", alignItems: "flex-end", gap: 24 }}>
+                {slide.rank && (
+                  <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 150, lineHeight: 0.8, color: C.gold }}>
+                    #{slide.rank}
+                  </div>
+                )}
+                {slide.tag && (
+                  <div
+                    style={{
+                      fontFamily: COND,
+                      fontWeight: 700,
+                      fontSize: 34,
+                      letterSpacing: 4,
+                      color: C.plum,
+                      background: C.gold,
+                      padding: "6px 16px",
+                      borderRadius: 8,
+                      marginBottom: 6,
+                    }}
+                  >
+                    {slide.tag}
+                  </div>
+                )}
+              </div>
+            )}
+            <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 112, lineHeight: 0.95, marginTop: 22, textTransform: "uppercase" }}>
+              {slide.name}
+            </div>
+            {slide.meta && <div style={{ fontSize: 38, marginTop: 14, color: C.muted, fontWeight: 500 }}>{slide.meta}</div>}
+            {slide.stat && (
+              <div style={{ display: "flex", alignItems: "baseline", gap: 20, marginTop: 22, flexWrap: "wrap" }}>
+                <div style={{ fontFamily: COND, fontWeight: 700, fontSize: 84, lineHeight: 1, color: C.gold }}>{slide.stat}</div>
+                {slide.statNote && <div style={{ fontSize: 28, color: C.muted, fontWeight: 500 }}>{slide.statNote}</div>}
+              </div>
+            )}
+            {slide.detail && (
+              <div style={{ fontSize: 36, lineHeight: 1.3, marginTop: 22, color: C.sun, fontWeight: 500 }}>{slide.detail}</div>
+            )}
+          </>
+        )}
         {slide.kind === "end" && (
           <div style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
             <LogoMark size={260} />
@@ -131,6 +233,8 @@ export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
           </div>
         )}
       </AbsoluteFill>
+      {slide.kind === "photo" && <Credit text={slide.credit} />}
+      {slide.kind === "cover" && slide.bgCredit && <Credit text={slide.bgCredit} />}
       {slide.kind !== "end" && (
         <div style={{ position: "absolute", bottom: 70, right: PAD_X, fontSize: 28, color: C.muted, fontWeight: 500 }}>
           {index + 1} / {total}
