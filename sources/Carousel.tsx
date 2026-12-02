@@ -18,6 +18,7 @@ export type Slide =
       kind: "photo";
       photo: string; // file in public/carousel/
       focus?: string; // CSS object-position, default "center"
+      fit?: "full" | "top"; // "top" (added Dec 2): wide photo shown whole across the top 760 px, text below. Default "full" (full-bleed)
       credit: string; // shown small, bottom-left
       rank?: string; // big number, e.g. "1"
       tag?: string; // gold label next to the rank, e.g. "EASIEST · OUR TAKE"
@@ -44,6 +45,21 @@ export const defaultDeck: Deck = {
     { kind: "end", line: "trailbrief.app", disclaimer: "Independent planning service. You apply yourself. Not affiliated with any agency named." },
   ],
 };
+
+const PhotoTop: React.FC<{ file: string; focus?: string }> = ({ file, focus }) => (
+  <AbsoluteFill>
+    <Img
+      src={staticFile(`carousel/${file}`)}
+      style={{ position: "absolute", top: 0, left: 0, width: "100%", height: 760, objectFit: "cover", objectPosition: focus ?? "center" }}
+    />
+    <AbsoluteFill
+      style={{
+        background:
+          "linear-gradient(180deg, rgba(42,22,51,0.25) 0px, rgba(42,22,51,0) 160px, rgba(42,22,51,0) 560px, rgba(42,22,51,1) 760px, rgba(42,22,51,1) 100%)",
+      }}
+    />
+  </AbsoluteFill>
+);
 
 const PhotoBg: React.FC<{ file: string; focus?: string; strength?: number }> = ({ file, focus, strength = 1 }) => (
   <AbsoluteFill>
@@ -85,7 +101,11 @@ export const CarouselSlide: React.FC<CarouselProps> = ({ deck, index }) => {
   return (
     <AbsoluteFill style={{ background: C.plum, fontFamily: BODY, color: C.cream }}>
       {slide.kind === "photo" ? (
-        <PhotoBg file={slide.photo} focus={slide.focus} />
+        slide.fit === "top" ? (
+          <PhotoTop file={slide.photo} focus={slide.focus} />
+        ) : (
+          <PhotoBg file={slide.photo} focus={slide.focus} />
+        )
       ) : slide.kind === "cover" && slide.bg ? (
         <PhotoBg file={slide.bg} focus={slide.bgFocus} strength={1.1} />
       ) : (
