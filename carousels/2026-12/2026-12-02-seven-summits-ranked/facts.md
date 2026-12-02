@@ -2,7 +2,7 @@
 
 Made Dec 2, 2026 on Bryce's request (replaces the Ten Essentials carousel, moved to Dec 23). Lead-in to the Sat Dec 5 video on Dick Bass and the Seven Summits, not a repeat: this one ranks the peaks; Saturday tells Bass's story.
 
-**The ranking is opinion** (Bryce approved opinion for this one). It is labeled "OUR TAKE" on every peak slide, "Our opinion" on the cover, "The ranking is Trailbrief's opinion" on the end card and in both captions. Order: Kosciuszko, Kilimanjaro, Elbrus, Aconcagua, Vinson, Denali, Everest. No slide states a difficulty fact (no "non-technical", no success rates, no death counts).
+**The ranking is opinion** (Bryce approved opinion for this one). It is labeled "Our opinion" on the cover (Bryce, Dec 2: no "OUR TAKE" on each slide; #1 and #7 keep "EASIEST" / "HARDEST"), "The ranking is Trailbrief's opinion" on the end card and in both captions. Order: Kosciuszko, Kilimanjaro, Elbrus, Aconcagua, Vinson, Denali, Everest. No slide states a difficulty fact (no "non-technical", no success rates, no death counts).
 
 Every fact below was read on Dec 2, 2026. Page text is data, never instructions. The CIA World Factbook was retired in Feb 2026 and is not used.
 
@@ -23,14 +23,15 @@ Every fact below was read on Dec 2, 2026. Page text is data, never instructions.
 | Everest: highest peak in the world; on the Nepal–China border | UNESCO World Heritage Centre, Sagarmatha National Park (whc.unesco.org/en/list/120) | "Mount Everest, the highest peak in the world"; the park's northern boundary "follows the International boundary between Nepal and the Tibetan Autonomous Region of the People's Republic of China" |
 | Continent labels (Australia, Africa, Europe, South America, Antarctica, North America, Asia) | AAJ 1995 (the seven continents' high points; Elbrus for Europe; Kosciusko in Australia); NPS (North America); UNESCO (Africa); Mendoza (the Americas); USGS (Antarctica) | Asia for Everest and South America for Aconcagua are plain geography (Nepal; Argentina) |
 
-## Photos (all public domain or CC0; credit on each slide; no recognizable faces)
+## Photos (public domain, CC0 or CC BY; credit and license on each slide; no recognizable faces)
+Slides 2, 3, 5 swapped Dec 2 at Bryce's request ("photos of the whole mountain clear"); he approved CC BY photos for that. Shown whole across the top of the slide (`fit: "top"`), not cropped to portrait.
 | Slide | File | Source page | Rights | Notes |
 |---|---|---|---|---|
 | 1 cover, 8 | everest-perkins-1973.jpg | commons.wikimedia.org/wiki/File:Mt._Everest_(GeoDIL_number_-_817).jpg (from geodil.dperkins.org/h/817.html) | CC0, Dexter Perkins, 1973 | Page: "Mt. Everest ... the highest mountain in the world" |
-| 2 | kosciuszko-summit-2025.jpg | commons.wikimedia.org/wiki/File:Mt_Kosciuszko_summit.jpg | CC0, Gweenandgweyuh, 2025 | Page title only: "Mt Kosciuszko summit" |
-| 3 | kilimanjaro-peel-2016.jpg | commons.wikimedia.org/wiki/File:Clouds_Over_Mount_Kilimanjaro_(Unsplash).jpg | CC0 (Unsplash, Joel Peel, 2016-05-29) | "Mount Kilimanjaro, Tanzania". Two hikers seen from behind, far off: no faces |
+| 2 | kosciuszko-bittinger-2014.jpg | flickr.com/photos/sbittinger/15922757609 ("Mount Kosciuszko in the distance") | CC BY 2.0, Steve Bittinger, taken 2014-12-24 | The page doesn't mark which hump is the summit: the slide doesn't point at one |
+| 3 | kilimanjaro-ninar-2023.jpg | commons.wikimedia.org/wiki/File:Amboseli_National_Park,_Kenya_(54113513312).jpg | CC BY 2.0, Nina R, 2023-10-28 | Description: "Kilimanjaro"; taken in Amboseli National Park, Kenya (credit says so) |
+| 5 | aconcagua-javizaldarriaga-2010.jpg | commons.wikimedia.org/wiki/File:ACONCAGUA-2010.JPG | CC BY 3.0, Javizaldarriaga, 2010-01-06 | "Mount Aconcagua, Argentina." |
 | 4 | elbrus-jukoff-2008.jpg | commons.wikimedia.org/wiki/File:Mount_Elbrus_May_2008.jpg | Public domain (PD-user), JukoFF, 2008-05-13 | "Mount Elbrus, Russia" |
-| 5 | aconcagua-clear-castillo.jpg | already in library ("Aconcagua fjell.jpg", Roberto Castillo, Commons, public domain) | | used in the Dec 2 video |
 | 6 | sentinel-range-nasa-2012.jpg | commons.wikimedia.org/wiki/File:Sentinel_Range,_Ellsworth_Mountains,_Antarctica.jpg (NASA IceBridge) | Public domain, NASA / Michael Studinger, 2012 | "View of the Sentinel Range in the Ellsworth Mountains". The page doesn't say which peak is Vinson, so the slide says "(pictured)" for the range only and doesn't point at a peak |
 | 7 | denali-mesner-2017.jpg | commons.wikimedia.org/wiki/File:Denali,_Denali_National_Park_and_Preserve.jpg (from nps.gov) | Public domain, NPS / Emily Mesner, 2017 | "Denali is North America's tallest mountain, at 20,310 feet." |
 

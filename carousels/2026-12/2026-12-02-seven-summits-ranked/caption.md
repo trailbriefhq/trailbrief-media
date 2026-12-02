@@ -1,5 +1,5 @@
 # Seven Summits ranked carousel (Wed Dec 2, 2026, 5 PM ET)
-Cover: slide 1. Instagram and TikTok photo post only (YouTube doesn't take carousels). Real photos (public domain / CC0, credited on each slide) + code-made text, no voice, no AI label. Lead-in to Saturday's (Dec 5) Dick Bass video.
+Cover: slide 1. Instagram and TikTok photo post only (YouTube doesn't take carousels). Real photos (public domain, CC0 or CC BY, credited on each slide) + code-made text, no voice, no AI label. Lead-in to Saturday's (Dec 5) Dick Bass video.
 
 ## Instagram caption
 The Seven Summits, ranked easiest to hardest. Our take: would you swap any? 🏔️

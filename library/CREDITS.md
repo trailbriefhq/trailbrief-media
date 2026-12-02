@@ -1,6 +1,6 @@
 # Photo library: credits and rights
 
-Every photo here is a U.S. government work, an archive item marked public domain on the source page (checked Nov 23, 2026), or (since Dec 2, 2026) a Wikimedia Commons file marked public domain or CC0 (a public-domain dedication). Downloaded once through the built-in browser on Bryce's Mac and resized to 2400 px max with metadata stripped. **Show the credit on screen whenever a photo is used** (e.g. "Photo: NPS / Bill Jones, 1958"), and put it in the video's fact sheet.
+Every photo here is a U.S. government work, an archive item marked public domain on the source page (checked Nov 23, 2026), or (since Dec 2, 2026) a Wikimedia Commons file marked public domain or CC0 (a public-domain dedication). **CC BY (attribution only, any version) is allowed since Dec 2, 2026 (Bryce)**: photographer + license shown on screen (e.g. "Photo: Nina R, 2023 (CC BY 2.0)"). Not allowed: CC BY-SA, NC or ND, or anything "all rights reserved". Downloaded once through the built-in browser on Bryce's Mac and resized to 2400 px max with metadata stripped. **Show the credit on screen whenever a photo is used** (e.g. "Photo: NPS / Bill Jones, 1958"), and put it in the video's fact sheet.
 
 Rules for using these:
 - Describe a photo only as its source page does. If the page doesn't say which peak is which, don't point at one.
@@ -44,6 +44,9 @@ Rules for using these:
 | `photos/kosciuszko-summit-2025.jpg` | "Mt Kosciuszko summit" | Gweenandgweyuh | 2025-04-16 | CC0 (Commons) | https://commons.wikimedia.org/wiki/File:Mt_Kosciuszko_summit.jpg | 1080x1350 crop (boulders + view) |
 | `photos/denali-mesner-2017.jpg` | "Denali is North America's tallest mountain, at 20,310 feet." (Wonder Lake at dawn) | NPS / Emily Mesner | 2017-06-22 | Public domain (NPS) | https://commons.wikimedia.org/wiki/File:Denali,_Denali_National_Park_and_Preserve.jpg | 1080x1350 crop |
 | `aconcagua-clear-castillo.jpg` | "Aconcagua fjell.jpg" | Roberto Castillo | not given | Public domain (Commons) | Wikimedia Commons | Row added Dec 2 (used in the Dec 2 video; was missing from this table) |
+| `photos/kosciuszko-bittinger-2014.jpg` | "Mount Kosciuszko in the distance" | Steve Bittinger | 2014-12-24 | CC BY 2.0 (Flickr) | https://www.flickr.com/photos/sbittinger/15922757609/ | 1080x760 crop of the whole view. Credit with license. Don't point at a summit |
+| `photos/kilimanjaro-ninar-2023.jpg` | "Kilimanjaro" (from Amboseli National Park, Kenya) | Nina R | 2023-10-28 | CC BY 2.0 (Commons) | https://commons.wikimedia.org/wiki/File:Amboseli_National_Park,_Kenya_(54113513312).jpg | 1080x760 crop, whole mountain. Credit with license |
+| `photos/aconcagua-javizaldarriaga-2010.jpg` | "Mount Aconcagua, Argentina." | Javizaldarriaga | 2010-01-06 | CC BY 3.0 (Commons) | https://commons.wikimedia.org/wiki/File:ACONCAGUA-2010.JPG | 1080x760 crop, whole mountain. Credit with license |
 
 ## Wanted, not in the library yet (ask Bryce before the video that needs them)
 - **Added Nov 25 (one bundled download, Bryce approved):** Half Dome cable work (1934 and 1939), Angels Landing history (1934 trail party, canyon view), Denali (1926, 1932, base camp, Stony Overlook), two Whymper Matterhorn engravings (1871), and the Nov 24 guide photos (Angels Landing, Half Dome sunset, the Wave).
