@@ -21,4 +21,4 @@ Photo credits are on each slide. Trailbrief is an independent planning service, 
 Heights from official sources. Ranking is our take. Not affiliated with any agency named.
 
 ## Scheduled
-Buffer, Wed Dec 2, 2026, 5:00 PM ET (scheduled 10:10 AM after Bryce's "post it"): Instagram 6b1034df40b7269fdfa81cd0, TikTok 6b1034e0ff593e8eb8a7e434, 9 slides each. After TikTok goes live: Disclose commercial content, Your brand. Add to the Dec 14 carousel review.
+Buffer posts were scheduled at 10:10 AM, then deleted at 10:19 AM: Bryce is posting by hand at 5 PM so he can add music in the apps (Buffer can't add music to Instagram or TikTok photo posts). Facebook was set up but never scheduled. Slides sent to him as one zip.
