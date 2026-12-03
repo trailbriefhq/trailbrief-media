@@ -21,6 +21,12 @@ Every claim traces to an official or primary source read Dec 3, 2026. Race facts
 | On screen: "Mount Whitney · highest in the lower 48 · NPS" | NPS Sequoia Whitney page; quick fact sheet | "the tallest mountain in the 'lower 48' states"; "the highest point in the contiguous United States". |
 | Caption: 2027 race July 19–21 (not used in captions in the end) | Organizer (https://www.badwater.com/?p=550) | "Monday-Wednesday, July 19-21, 2027." |
 
+## v2 (Bryce, Dec 3): follow ending, no permit talk in the video
+- Bryce: "dont talk abt the permit at the end lead them to following (facebook, insta, and tiktok) or subscribing (YT)".
+- Cut from the video: "And to hike it, you need a permit." / "For hikes from May to November, there's a lottery first." / "Only 100 day hikers a day." / "Get the lottery reminder free: trailbrief dot app", the summit-hut photo, the permit cards and the reminder end card. Those claims (rows above, all VERIFIED) now appear only in the captions.
+- New ending: the payoff "That trail climbs over 6,200 more feet" (3D, "THE TOP" tag), then a separate voice line "Follow for more mountain stories." (Instagram, TikTok, Facebook) or "Subscribe to Trailbrief for more mountain stories." (YouTube cut), over a logo + @trailbrief / Subscribe card with "trailbrief.app" and "Independent. Not affiliated with the Badwater 135, NPS or the Forest Service." Both lines transcribed word for word (Speko).
+- No new facts were added, so no new check was needed; every remaining line is in the verified rows above.
+
 ## Visuals
 - 3D: USGS 3DEP elevation (public domain), the Nov 29 Whitney grid; colors and lighting simulated; credited on screen. Shots: hook push-in from the east (tested Nov 29), head-fake pull-back, and a rising shot to the summit for "6,200+ ft". No elevation printed from the DEM.
 - Photos: "Badwater Basin at Sunset", NPS / Kurt Moses, 2016, public domain (library); Mt. Whitney crest from the east and Whitney's summit hut, Aug 2023, Bryce Bunting / Trailbrief (library). Credited on screen. No faces.

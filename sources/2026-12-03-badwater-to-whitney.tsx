@@ -1,9 +1,8 @@
 import React from "react";
 import { AbsoluteFill, Easing, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { BODY, C, COND, Grain, Rise, Slam, Topo, Vignette, clamp } from "../brand";
+import { BODY, C, COND, Grain, LogoMark, Rise, Slam, Topo, Vignette, clamp } from "../brand";
 import { Cam, TerrainShot } from "./TerrainShot";
 import { Captions, PhotoScene, fr } from "./story-kit";
-import { EndCard } from "./cards";
 import { BW_WORDS } from "./badwater-words";
 
 // "Do they make it to the top?" Badwater 135 -> Mount Whitney (extra video, made Dec 3, 2026 on Bryce's request: 3D + every viral rule).
@@ -40,10 +39,12 @@ const T = {
   lottery: fr(39400),
   lotteryWord: fr(41000),
   hundred: fr(42200),
-  cta: fr(44500), // "Get the lottery reminder free: trailbrief dot app"
-  end: fr(47400),
+  feetEnd: fr(36700), // end of "...over 6,200 more feet." (the payoff)
+  follow: 1030, // separate "Follow for more mountain stories." / "Subscribe to Trailbrief..." clip, placed at 34.33 s in the mix
 };
-export const BW_FRAMES = T.end + 40; // ~45.2 s
+// v2 (Bryce, Dec 3): "dont talk abt the permit at the end lead them to following (facebook, insta, and tiktok) or subscribing (YT)"
+// -> the permit/lottery lines are cut; the video ends on the payoff, then the follow (or subscribe) card.
+export const BW_FRAMES = T.follow + 108; // ~37.9 s (room for the longer subscribe line)
 
 const SH = "0 4px 18px rgba(20,8,26,0.85)";
 const UP: React.CSSProperties = { fontFamily: COND, fontWeight: 700, textTransform: "uppercase", textAlign: "center" };
@@ -302,33 +303,42 @@ const Fake: React.FC = () => {
   );
 };
 
-// Permit payoff over the summit hut
-const Permit: React.FC = () => {
+// End card: follow the page (Bryce, Dec 3), no permit talk at the end; YouTube cut says "Subscribe"
+const FollowCard: React.FC<{ cta: "follow" | "subscribe" }> = ({ cta }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  if (f < T.lottery || f >= T.cta) return null;
-  const s = spring({ frame: f - T.lottery, fps, config: { damping: 15, stiffness: 180, mass: 0.7 } });
+  if (f < T.follow - 4) return null;
+  const scrim = interpolate(f, [T.follow - 4, T.follow + 8], [0, 0.95], clamp);
+  const s = spring({ frame: f - (T.follow + 10), fps, config: { damping: 12, stiffness: 220, mass: 0.7 } });
   return (
-    <AbsoluteFill style={{ ...UP, opacity: out(f, T.cta), alignItems: "center", justifyContent: "center", paddingTop: 120 }}>
-      <AbsoluteFill style={{ backgroundColor: C.plum, opacity: 0.35 * s }} />
-      <div style={{ width: 960, padding: "50px 34px 56px", borderRadius: 36, backgroundColor: "rgba(20,8,26,0.82)", border: `3px solid ${C.gold}66`, transform: `translateY(${((1 - s) * 60).toFixed(1)}px)`, opacity: s }}>
-        <div style={{ fontSize: 58, color: C.cream, letterSpacing: "0.08em" }}>May 1 – Nov 1 hikes</div>
-        <Slam delay={T.lotteryWord} style={{ marginTop: 16, fontSize: 132, lineHeight: 0.95, color: C.gold }}>
-          Lottery first
-        </Slam>
-        {f >= T.hundred ? (
-          <Rise delay={T.hundred} dist={18} style={{ marginTop: 34, fontSize: 84, lineHeight: 1.0, color: C.cream }}>
-            <span style={{ color: C.amber }}>100</span> day hikers a day
-          </Rise>
-        ) : (
-          <div style={{ height: 118 }} />
-        )}
-      </div>
+    <AbsoluteFill>
+      <AbsoluteFill style={{ backgroundColor: C.plum, opacity: scrim }} />
+      <AbsoluteFill style={{ ...UP, alignItems: "center", justifyContent: "center", paddingBottom: 260 }}>
+        <Rise delay={T.follow} dist={30}>
+          <LogoMark size={240} />
+        </Rise>
+        <Rise delay={T.follow + 4} dist={24} style={{ marginTop: 34, fontSize: 84, color: C.cream, lineHeight: 1.0, width: 900 }}>
+          {cta === "subscribe" ? "Subscribe to Trailbrief" : "Follow for more"}
+          <br />
+          {cta === "subscribe" ? "for more mountain stories" : "mountain stories"}
+        </Rise>
+        {f >= T.follow + 10 ? (
+          <div style={{ marginTop: 30, transform: `scale(${interpolate(s, [0, 1], [1.6, 1]).toFixed(3)})`, backgroundColor: C.gold, color: C.plum, borderRadius: 999, padding: "18px 50px", fontSize: 84, letterSpacing: "0.03em", textTransform: "none" }}>
+            {cta === "subscribe" ? "Subscribe" : "@trailbrief"}
+          </div>
+        ) : null}
+        <Rise delay={T.follow + 14} dist={10} style={{ marginTop: 34, fontSize: 52, color: C.muted, textTransform: "none", letterSpacing: "0.02em" }}>
+          trailbrief.app
+        </Rise>
+        <Rise delay={T.follow + 18} dist={10} style={{ marginTop: 30, fontFamily: BODY, fontWeight: 500, fontSize: 28, textTransform: "none", color: C.muted, lineHeight: 1.4, width: 820 }}>
+          Independent. Not affiliated with the Badwater 135, NPS or the Forest Service.
+        </Rise>
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
 
-export const BadwaterWhitneyStory: React.FC = () => (
+export const BadwaterWhitneyStory: React.FC<{ cta?: "follow" | "subscribe" }> = ({ cta = "follow" }) => (
   <AbsoluteFill style={{ backgroundColor: C.plum }}>
     {/* 0: hook over the 3D Whitney push-in */}
     <Shot from={0} to={T.bad + 8} shot={shotA} tag={{ title: "MOUNT WHITNEY", sub: "highest in the lower 48 · NPS" }} />
@@ -354,15 +364,10 @@ export const BadwaterWhitneyStory: React.FC = () => (
       credit="Photo: Mt. Whitney crest from the east, Aug 2023 · Bryce Bunting / Trailbrief" />
     <Head from={T.finish} to={T.climbs} kicker="The finish is" big="Whitney Portal" bigSize={150} sub="where the trail to the top starts" subAt={T.trail} top={230} />
     {/* the trail to the top, in 3D */}
-    <Shot from={T.climbs - 6} to={T.permit + 8} shot={shotH} tag={{ title: "THE TOP" }} />
-    <Head from={T.climbs} to={T.permit} kicker="That trail climbs" big="6,200+ ft" bigSize={170} top={190} />
-    {/* payoff: a permit, lottery first */}
-    <PhotoScene src="whitney-summit-hut.jpg" from={T.permit - 6} to={T.cta + 8} framed color zoom={[1.0, 1.06]} tag="The top" sub="Whitney's summit hut" subAt={T.permit + 10}
-      credit="Photo: Mt. Whitney summit hut, Aug 2023 · Bryce Bunting / Trailbrief" />
-    <Head from={T.permit} to={T.lottery} kicker="To hike it" big="Permit required" bigSize={130} top={200} />
-    <Permit />
-    <EndCard from={T.cta} line1="Get the lottery" line2="reminder free" agencies="Recreation.gov, the Forest Service, NPS or the Badwater 135" />
-    <Captions words={BW_WORDS} hideFrom={T.cta} y={1290} />
+    <Shot from={T.climbs - 6} to={T.follow + 8} shot={shotH} tag={{ title: "THE TOP" }} />
+    <Head from={T.climbs} to={T.follow} kicker="That trail climbs" big="6,200+ ft" bigSize={170} top={190} />
+    <FollowCard cta={cta} />
+    <Captions words={BW_WORDS.slice(0, BW_WORDS.findIndex((w) => w[0] === "And"))} hideFrom={T.follow} y={1290} />
     <Vignette />
     <Grain />
   </AbsoluteFill>
