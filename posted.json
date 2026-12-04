@@ -268,5 +268,41 @@
       }
     },
     "note": "Extra same-day video on Bryce's request (Dec 3: 3D + all viral rules, because the 9 AM Yosemite video underperformed). Story loop, hook checklist, 3D Whitney opening + 3D summit payoff, lofi house music (new), follow/subscribe ending, permit plug in captions only. Approved 'ok post on all 4 now' at 12:59 PM ET; scheduled 15 min later (never shareNow). Cover 4000 ms. Pinned media commit 0030983. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "slug": "mount-washington-wind",
+    "video": "videos/2026-12/2026-12-04-mount-washington-wind.mp4",
+    "video_youtube": "videos/2026-12/2026-12-04-mount-washington-wind-youtube.mp4",
+    "buffer_post_ids": [
+      "6b12ec1f955a075d98adffb1",
+      "6b12ec2010d0500bceb86576",
+      "6b12ec2154549588972ae28a"
+    ],
+    "scheduled": "2026-12-04T20:00:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b12ec1f955a075d98adffb1",
+        "dueAt": "2026-12-04T20:00:00-05:00",
+        "status": "scheduled"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b12ec2010d0500bceb86576",
+        "dueAt": "2026-12-04T20:00:00-05:00",
+        "status": "scheduled"
+      },
+      "youtube": {
+        "buffer_post_id": "6b12ec2154549588972ae28a",
+        "dueAt": "2026-12-04T20:00:00-05:00",
+        "status": "scheduled",
+        "note": "YouTube cut ends 'Subscribe to Trailbrief for more mountain stories'"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer; Facebook caption in the .caption.md"
+      }
+    },
+    "note": "Calendar slot. Voice story (Puck + lofi house music), story loop, diagrams only (no photos fetchable this run). Run started 10:57 AM ET (tasks were paused), so the 9 AM slot was missed. Approved Dec 4 ~11:36 AM ET: 'Great vid I love it so we can see how it proforms, schedule on buffer for 8pm tonight' -> scheduled 8:00 PM ET (never shareNow). Read back: all three scheduled, dueAt 2026-12-05T01:00Z, isAiGenerated true, IG/TikTok thumbnailOffset 2500. Cover 2500 ms. Pinned media commit 7463ca7. TikTok: turn on Your brand after it posts."
   }
 }
