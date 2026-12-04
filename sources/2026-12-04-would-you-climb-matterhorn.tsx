@@ -12,7 +12,7 @@ import { fr } from "./story-kit";
 // Simplon2010, public domain (below the Hörnligrat at the hut). The gold line on the hut photo is drawn by hand along the
 // ridge skyline above the hut: approximate, and labeled so.
 
-export const MATTERHORN_FRAMES = 760;
+export const MATTERHORN_FRAMES = 726; // v3: no "Follow for #2" (Bryce, Dec 3)
 
 const T = {
   tall: fr(2000),
@@ -129,9 +129,6 @@ const EndCard: React.FC = () => {
       <AbsoluteFill style={{ ...UP, alignItems: "center", justifyContent: "center", paddingBottom: 260 }}>
         <Rise delay={T.end} dist={30}>
           <LogoMark size={230} />
-        </Rise>
-        <Rise delay={T.end + 3} dist={24} style={{ marginTop: 30, fontSize: 76, color: C.cream, lineHeight: 1.0, width: 900 }}>
-          Follow for #2
         </Rise>
         {f >= T.end + 8 ? (
           <div style={{ marginTop: 26, transform: `scale(${interpolate(s, [0, 1], [1.6, 1]).toFixed(3)})`, backgroundColor: C.gold, color: C.plum, borderRadius: 999, padding: "16px 46px", fontSize: 76, letterSpacing: "0.03em", textTransform: "none" }}>
