@@ -47,7 +47,7 @@ Every video run reads this file before making anything, and **adds new feedback 
 
 **From the numbers** (added by the Monday performance review; evidence in `PERFORMANCE.md`)
 - These are leanings from real results. Use them for choices that are Claude's call (voice vs. text, hook, length, pacing). They never override Bryce's feedback above or the rules in AUTOMATION.md.
-- *(none yet: the first videos get scored Mon Dec 7, and a pattern needs 3+ videos per group)*
+- *(none yet: the first 3 videos were scored Dec 4, all AI voice and 30 s or longer; a pattern needs 3+ scored videos per group)*
 
 ## Feedback log
 - **2026-11-23, Whitney test v1** (all animation): "a little confused why there's no real photos and it's all AI" → use real photos.
