@@ -4,13 +4,19 @@
    "kind": "cover",
    "kicker": "SAVE THIS FOR YOUR YOSEMITE TRIP",
    "title": "How Yosemite's weekly permit lottery works",
-   "sub": "Wilderness permits, step by step. Swipe"
+   "sub": "Wilderness permits, step by step. Swipe",
+   "bg": "cathedral-range.jpg",
+   "bgCredit": "Cathedral Range from Juniper Ridge, Yosemite. Photo: NPS / E.P. Menning, 1967 (public domain)",
+   "bgFocus": "50% 30%"
   },
   {
-   "kind": "step",
-   "kicker": "WHO NEEDS ONE",
-   "title": "Any night in the Yosemite Wilderness",
-   "body": "A wilderness permit is required year-round to backpack or stay overnight in the Yosemite Wilderness. Reservations are needed for trips from about late April through October (exact dates vary)."
+   "kind": "photo",
+   "photo": "bear-canister-usgs-hands.jpg",
+   "fit": "top",
+   "credit": "Storing food in a bear-proof canister, Yosemite. Photo: USGS (public domain)",
+   "tag": "WHO NEEDS ONE",
+   "name": "Any night in the Yosemite Wilderness",
+   "detail": "A wilderness permit is required year-round to backpack or stay overnight in the Yosemite Wilderness. Reservations are needed for trips from about late April through October (exact dates vary)."
   },
   {
    "kind": "step",

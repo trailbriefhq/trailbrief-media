@@ -1,8 +1,8 @@
 # Carousel: How Yosemite's weekly permit lottery works (Sat Dec 5, 2026, 5 PM ET, Instagram + TikTok)
 
-9 slides (1080x1350), code-made graphics only: no voice, no photos, no AI label. Facts re-read on the NPS Yosemite pages Dec 5, 2026 and independently checked (see facts.md). No specific trip dates.
+9 slides (1080x1350): code-made graphics + 2 public-domain photos (cover: Cathedral Range, NPS 1967; slide 2: bear canister, USGS, cropped to hands and canister). No voice, no AI label. Unscheduled from Buffer Dec 5 at Bryce's request (drafts kept); he posts it by hand. Facts re-read on the NPS Yosemite pages Dec 5, 2026 and independently checked (see facts.md). No specific trip dates.
 
-## Instagram caption
+## Instagram / Facebook caption
 How Yosemite's weekly wilderness permit lottery works, step by step. Save this for your trip. 🏕️
 #yosemite #yosemitenationalpark #backpacking #wildernesspermit #hiking
 

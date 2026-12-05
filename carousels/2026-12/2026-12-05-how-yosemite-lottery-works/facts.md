@@ -27,5 +27,12 @@ Pages (with their "last updated" dates):
 - Pass 1: times, fees and percentages all VERIFIED. Fixed: slide 2 reservation season hedged (pages disagree); slide 3 "permits" → "reservations" and "24 weeks before your start date"; lottery season added (mid-November to early May); "$10, not refunded" added; "the Monday after"; "$5 per person in your group, when you accept"; "the Friday after the window closes"; "at 7 AM Pacific" on the 40%.
 - Pass 2: every changed line VERIFIED. Optional notes taken: kicker "THAT FRIDAY"; sources line names Recreation.gov too (the $5-at-accept detail is from Recreation.gov); caption's 40% line says "first come, first served".
 
+## Photos (added Dec 5 at Bryce's request: "add a few photos")
+| Slide | File | What it shows (source page title) | Credit / rights | Source |
+|---|---|---|---|---|
+| 1 cover (background) | library `cathedral-range.jpg` | "Cathedral Range - from Juniper Ridge." (Yosemite) | NPS / E.P. Menning, 1967, public domain | https://npgallery.nps.gov/AssetDetail/0b15796277ab433d84235467e387f55b |
+| 2 (top) | library `bear-canister-usgs.jpg`, cropped to hands + canister (no face, per CREDITS.md) | "A backpacker storing all food, trash and smellables in a bear-proof storage canister in Yosemite National Park" | USGS, public domain | https://www.usgs.gov/media/images/storing-food-yosemite-national-park |
+Both are described on the slides only as their source pages describe them. Slide text did not change, so the independent check stands.
+
 ## Build
 `src/Carousel.tsx` (`CarouselSlide`), deck in `deck.json`. All slides checked at full size: text inside the safe area, nothing cropped.
