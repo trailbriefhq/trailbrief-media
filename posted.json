@@ -304,5 +304,68 @@
       }
     },
     "note": "Calendar slot. Voice story (Puck + lofi house music), story loop, diagrams only (no photos fetchable this run). Run started 10:57 AM ET (tasks were paused), so the 9 AM slot was missed. Approved Dec 4 ~11:36 AM ET: 'Great vid I love it so we can see how it proforms, schedule on buffer for 8pm tonight' -> scheduled 8:00 PM ET (never shareNow). Read back: all three scheduled, dueAt 2026-12-05T01:00Z, isAiGenerated true, IG/TikTok thumbnailOffset 2500. Cover 2500 ms. Pinned media commit 7463ca7. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "slug": "dick-bass-seven-summits",
+    "video": "videos/2026-12/2026-12-05-dick-bass-seven-summits.mp4",
+    "video_youtube": "videos/2026-12/2026-12-05-dick-bass-seven-summits-youtube.mp4",
+    "buffer_post_ids": [
+      "6b141f3aa0f36ef161e5964d",
+      "6b141f3ba0f36ef161e596a9",
+      "6b141f3b2a341611cd64fd6a"
+    ],
+    "scheduled": "2026-12-05T09:41:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b141f3aa0f36ef161e5964d",
+        "dueAt": "2026-12-05T09:41:00-05:00",
+        "status": "scheduled"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b141f3ba0f36ef161e596a9",
+        "dueAt": "2026-12-05T09:41:00-05:00",
+        "status": "scheduled"
+      },
+      "youtube": {
+        "buffer_post_id": "6b141f3b2a341611cd64fd6a",
+        "dueAt": "2026-12-05T09:41:00-05:00",
+        "status": "scheduled",
+        "note": "YouTube cut ends 'Subscribe to Trailbrief for more mountain stories'"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer; Facebook caption in the .caption.md"
+      }
+    },
+    "note": "Calendar slot. Voice story (Puck + lofi house music, seed 339), story loop, Natural Earth map + 2 library photos + diagrams. Two independent fact-check passes (4 wording fixes). Preview sent ~6:45 AM ET; approved ~9:26 AM ET ('Post both'), after the 9 AM slot, so scheduled 15 min after approval: 9:41 AM ET (never shareNow). Read back: all three scheduled, dueAt 2026-12-05T14:41Z, isAiGenerated true, IG/TikTok thumbnailOffset 2000. Cover 2000 ms. Media commit a2344cb. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-05-carousel": {
+    "date": "2026-12-05",
+    "slug": "how-yosemite-lottery-works",
+    "carousel": true,
+    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png … 09.png",
+    "buffer_post_ids": [
+      "6b141f5aa0f36ef161e5ac54",
+      "6b141f5aa0f36ef161e5acb8"
+    ],
+    "scheduled": "2026-12-05T17:00:00-05:00",
+    "ai_label": false,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b141f5aa0f36ef161e5ac54",
+        "dueAt": "2026-12-05T17:00:00-05:00",
+        "status": "scheduled",
+        "note": "type post, 9 image assets"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b141f5aa0f36ef161e5acb8",
+        "dueAt": "2026-12-05T17:00:00-05:00",
+        "status": "scheduled",
+        "note": "photo post, 9 image assets"
+      }
+    },
+    "note": "Carousel (AUTOMATION.md K). Facts re-read on NPS Yosemite pages Dec 5 + two independent check passes. Approved with the video ('Post both'). First carousel scheduled through the Buffer connector: Buffer accepted both (status scheduled, 9 slides each in order, read back with get_post). Whether they publish cleanly as an IG carousel / TikTok photo post is confirmed only after 5 PM ET. Media commit 096a686."
   }
 }
