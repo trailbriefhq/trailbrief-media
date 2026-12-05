@@ -350,22 +350,22 @@
       "6b141f5aa0f36ef161e5ac54",
       "6b141f5aa0f36ef161e5acb8"
     ],
-    "scheduled": "2026-12-05T17:00:00-05:00",
+    "scheduled": null,
     "ai_label": false,
     "channels": {
       "instagram": {
         "buffer_post_id": "6b141f5aa0f36ef161e5ac54",
-        "dueAt": "2026-12-05T17:00:00-05:00",
-        "status": "scheduled",
+        "dueAt": null,
+        "status": "draft",
         "note": "type post, 9 image assets"
       },
       "tiktok": {
         "buffer_post_id": "6b141f5aa0f36ef161e5acb8",
-        "dueAt": "2026-12-05T17:00:00-05:00",
-        "status": "scheduled",
+        "dueAt": null,
+        "status": "draft",
         "note": "photo post, 9 image assets"
       }
     },
-    "note": "Carousel (AUTOMATION.md K). Facts re-read on NPS Yosemite pages Dec 5 + two independent check passes. Approved with the video ('Post both'). First carousel scheduled through the Buffer connector: Buffer accepted both (status scheduled, 9 slides each in order, read back with get_post). Whether they publish cleanly as an IG carousel / TikTok photo post is confirmed only after 5 PM ET. Media commit 096a686."
+    "note": "Carousel (AUTOMATION.md K). Facts re-read on NPS Yosemite pages Dec 5 + two independent check passes. Approved with the video ('Post both'). First carousel scheduled through the Buffer connector: Buffer accepted both (status scheduled, 9 slides each in order, read back with get_post). Whether they publish cleanly as an IG carousel / TikTok photo post is confirmed only after 5 PM ET. Media commit 096a686. UNSCHEDULED ~9:37 AM ET at Bryce's request ('Unscheduled the carousel'): both posts moved back to Buffer drafts (edit_post saveToDraft, status read back 'draft'), not deleted, nothing published. Still unverified whether the connector publishes IG carousels / TikTok photo posts."
   }
 }
