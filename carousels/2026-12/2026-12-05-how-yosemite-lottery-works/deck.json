@@ -1,0 +1,63 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "SAVE THIS FOR YOUR YOSEMITE TRIP",
+   "title": "How Yosemite's weekly permit lottery works",
+   "sub": "Wilderness permits, step by step. Swipe"
+  },
+  {
+   "kind": "step",
+   "kicker": "WHO NEEDS ONE",
+   "title": "Any night in the Yosemite Wilderness",
+   "body": "A wilderness permit is required year-round to backpack or stay overnight in the Yosemite Wilderness. Reservations are needed for trips from about late April through October (exact dates vary)."
+  },
+  {
+   "kind": "step",
+   "kicker": "STEP 1 · 24 WEEKS AHEAD",
+   "title": "60% of reservations go by lottery",
+   "body": "Sixty percent of wilderness permit reservations open by lottery 24 weeks before your start date. You apply on Recreation.gov."
+  },
+  {
+   "kind": "step",
+   "kicker": "STEP 2 · SUNDAY TO SATURDAY",
+   "title": "Apply during the week",
+   "items": [
+    "Runs weekly, mid-November to early May",
+    "Opens Sunday, 12:01 AM Pacific",
+    "Closes Saturday, 11:59 PM Pacific",
+    "One application per weekly lottery",
+    "$10 per application, not refunded"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "STEP 3 · MONDAY",
+   "title": "Get your results",
+   "body": "Everyone who applied hears back the Monday after, by 5 PM Pacific."
+  },
+  {
+   "kind": "step",
+   "kicker": "STEP 4 · BY THURSDAY",
+   "title": "Won? Accept and pay",
+   "body": "Accept and pay by Thursday, 11:59 PM Pacific. Miss it and the reservation is canceled, with no refund. When you accept, you also pay $5 per person in your group."
+  },
+  {
+   "kind": "step",
+   "kicker": "STEP 5 · THAT FRIDAY",
+   "title": "Leftovers: first come, first served",
+   "body": "Spaces left after each week's lottery open on Recreation.gov the Friday after the window closes, at 9 AM Pacific."
+  },
+  {
+   "kind": "step",
+   "kicker": "THE OTHER 40%",
+   "title": "Opens 7 days ahead",
+   "body": "The other 40% of reservations open on Recreation.gov seven days before the start date, at 7 AM Pacific, first come, first served."
+  },
+  {
+   "kind": "end",
+   "line": "trailbrief.app",
+   "disclaimer": "Free lottery calendar + reminders. From the National Park Service's Yosemite pages and Recreation.gov, checked Dec 5, 2026. Rules can change: check nps.gov/yose before you apply. Independent planning service. You apply yourself on Recreation.gov. Not affiliated with Recreation.gov or the National Park Service."
+  }
+ ]
+}
