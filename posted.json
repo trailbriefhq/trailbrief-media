@@ -367,5 +367,41 @@
       }
     },
     "note": "Carousel (AUTOMATION.md K). Facts re-read on NPS Yosemite pages Dec 5 + two independent check passes. Approved with the video ('Post both'). First carousel scheduled through the Buffer connector: Buffer accepted both (status scheduled, 9 slides each in order, read back with get_post). Whether they publish cleanly as an IG carousel / TikTok photo post is confirmed only after 5 PM ET. Media commit 096a686. UNSCHEDULED ~9:37 AM ET at Bryce's request ('Unscheduled the carousel'): both posts moved back to Buffer drafts (edit_post saveToDraft, status read back 'draft'), not deleted, nothing published. Still unverified whether the connector publishes IG carousels / TikTok photo posts."
+  },
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "slug": "inside-a-trip-pass",
+    "video": "videos/2026-12/2026-12-06-inside-a-trip-pass.mp4",
+    "buffer_post_ids": [
+      "6b157ef4fdf3e78978fab6c5",
+      "6b157ef5536c28d4277fea3f",
+      "6b157ef5a2e8d4ad120ced65"
+    ],
+    "scheduled": "2026-12-06T10:31:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b157ef4fdf3e78978fab6c5",
+        "dueAt": "2026-12-06T10:31:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 1500
+      },
+      "tiktok": {
+        "buffer_post_id": "6b157ef5536c28d4277fea3f",
+        "dueAt": "2026-12-06T10:31:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 1500
+      },
+      "youtube": {
+        "buffer_post_id": "6b157ef5a2e8d4ad120ced65",
+        "dueAt": "2026-12-06T10:31:00-05:00",
+        "status": "scheduled"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer; Facebook caption in the .caption.md"
+      }
+    },
+    "note": "Calendar slot (website video). Voice + lofi house music, real sample-plan pages. v1 approved 'Post' ~10:17 AM ET, then Bryce: 'I don't think you need that camp is your summit for the day part' before anything reached Buffer -> v2 cut the Trail Camp turnaround beat (35.7 s). v2 approved 'Post' 10:27 AM ET (9 AM slot already passed) -> scheduled 10:43, then Bryce said 'Now' -> rescheduled to 10:31 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-06T15:31Z, isAiGenerated true, IG/TikTok thumbnailOffset 1500. Video asset uses the commit-pinned raw URL (24288c4). TikTok: turn on Your brand after it posts."
   }
 }
