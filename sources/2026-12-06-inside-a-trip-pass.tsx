@@ -8,15 +8,16 @@ import { TRIP_WORDS } from "./trip-pass-words";
 // "Mount Whitney in one day? This plan has you hiking at 3 a.m." (calendar slot Sun Dec 6, 2026: inside-a-trip-pass, website video)
 // STORY LOOP (practical version): the hook's question (why 3 a.m.?) stays open to the end. Stakes: a permit, even for a day hike;
 // summer permits start with a lottery. Small questions answered fast: which days? (10 ranked dates), don't win? (backup plan).
-// Then training, gear, the big day hour by hour. Head fake: "So you keep going until you reach the top? No." Re-hook: the
-// turnaround rule. Payoff: "So you can head down by noon if storms are forecast." CTA (list first, Bryce Dec 1): free lottery reminder.
+// Then training, gear, the big day hour by hour, then straight to the payoff: "So you can head down by noon if storms are forecast."
+// CTA (list first, Bryce Dec 1): free lottery reminder. v2 (Bryce, Dec 6: "I don't think you need that camp is your summit for the
+// day part"): the head fake ("keep going to the top? No.") and the Trail Camp turnaround rule were cut, voice take trimmed to match.
 // Visuals: the real pages of the free sample Trip Pass PDF (trailbrief.app/sample/Trailbrief-Trip-Pass-Sample.pdf, rendered at
 // 150 dpi). Only the spotlit part of each page is sharp; the rest is blurred, so the only readable text is what the facts file covers
 // (the independent check flagged the page-2 intro sentence and the page-3 backup bullets, so those stay blurred).
 // page3.png is not in the site repo's public/pages yet: render it from public/sample/Trailbrief-Trip-Pass-Sample.pdf with `pdftoppm -r 150 -f 3 -l 3 -png` (1275x1650, same as the other page images).
 // Facts: trailbrief-media/videos/2026-12/2026-12-06-inside-a-trip-pass.facts.md. No photos, no AI images.
 
-export const TRIP_FRAMES = 1290; // 43.0 s: narration ends 41.5 s
+export const TRIP_FRAMES = 1070; // 35.7 s: narration ends 34.2 s
 
 const T = {
   three: fr(3900),
@@ -33,14 +34,11 @@ const T = {
   every: fr(21300),
   gear: fr(22800),
   bigDay: fr(25600),
-  keepGoing: fr(28800),
-  no: fr(31200),
-  ifNot: fr(32100),
-  campTop: fr(34300),
-  why: fr(36700),
-  headDown: fr(38400),
-  storms: fr(39900),
-  cta: fr(41300),
+  // v2: the head fake + turnaround lines (raw 28.5–36.4 s) are cut from the take; times below are in the trimmed take
+  why: fr(28800),
+  headDown: fr(30500),
+  storms: fr(32000),
+  cta: fr(33400),
 };
 
 // ---------- a page of the sample plan, seen through a camera window ----------
@@ -188,9 +186,7 @@ const Fan: React.FC<{ from: number; to: number }> = ({ from, to }) => {
 
 // page 1: title + trip stats; page 5: summit day; page 2: permit plan; page 3: ranked dates + backups; page 7: weeks; page 8: gear
 const ROW_3AM: Box = [80, 745, 600, 818];
-const ROW_SUMMIT: Box = [80, 982, 1190, 1048];
 const NOON: Box = [598, 985, 1190, 1046];
-const TURN: Box = [88, 1226, 1188, 1366];
 
 export const TripPassStory: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: C.plum }}>
@@ -255,21 +251,9 @@ export const TripPassStory: React.FC = () => (
     <PageCam src="page8.png" from={T.gear - 6} to={T.bigDay + 6} keys={[{ at: 0, cam: [640, 400, 1220], spot: [86, 104, 1112, 202] }]} />
     <Head from={T.gear} to={T.bigDay} big="Gear list" bigSize={170} sub="built from what you already own" subAt={T.gear + 10} top={230} />
 
-    {/* the big day, the head fake and the turnaround rule */}
-    <PageCam
-      src="page5.png"
-      from={T.bigDay - 6}
-      to={T.why + 6}
-      keys={[
-        { at: 0, cam: [637, 960, 1275], spot: [84, 708, 1190, 1215] },
-        { at: T.keepGoing, cam: [637, 1015, 1100], spot: ROW_SUMMIT },
-        { at: T.ifNot, cam: [637, 1295, 1150], spot: TURN },
-      ]}
-    />
-    <Head from={T.bigDay} to={T.keepGoing} kicker="Summit day" big="Hour by hour" bigSize={160} top={230} />
-    <Head from={T.keepGoing} to={T.no} kicker="So you keep going" big="To the top?" bigSize={170} top={230} />
-    <Head from={T.no} to={T.ifNot} big="No." bigSize={280} top={200} />
-    <Head from={T.ifNot} to={T.why} kicker="Not at Trail Camp by 8:30?" big="That's your top" bigSize={130} sub="for the day" subAt={T.campTop} top={210} />
+    {/* the big day, hour by hour */}
+    <PageCam src="page5.png" from={T.bigDay - 6} to={T.why + 6} keys={[{ at: 0, cam: [637, 960, 1275], spot: [84, 708, 1190, 1215] }]} />
+    <Head from={T.bigDay} to={T.why} kicker="Summit day" big="Hour by hour" bigSize={160} top={230} />
 
     {/* payoff: why 3 a.m.? */}
     <PageCam
