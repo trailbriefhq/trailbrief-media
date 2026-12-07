@@ -403,5 +403,41 @@
       }
     },
     "note": "Calendar slot (website video). Voice + lofi house music, real sample-plan pages. v1 approved 'Post' ~10:17 AM ET, then Bryce: 'I don't think you need that camp is your summit for the day part' before anything reached Buffer -> v2 cut the Trail Camp turnaround beat (35.7 s). v2 approved 'Post' 10:27 AM ET (9 AM slot already passed) -> scheduled 10:43, then Bryce said 'Now' -> rescheduled to 10:31 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-06T15:31Z, isAiGenerated true, IG/TikTok thumbnailOffset 1500. Video asset uses the commit-pinned raw URL (24288c4). TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "slug": "free-permit-calendar",
+    "video": "videos/2026-12/2026-12-07-free-permit-calendar.mp4",
+    "buffer_post_ids": [
+      "6b16dcb1b0836c702c0132ad",
+      "6b16dcb4d9995ed1b153e18d",
+      "6b16dcb66adf7a9748bd5bb0"
+    ],
+    "scheduled": "2026-12-07T11:35:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b16dcb1b0836c702c0132ad",
+        "dueAt": "2026-12-07T11:35:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 4400
+      },
+      "tiktok": {
+        "buffer_post_id": "6b16dcb4d9995ed1b153e18d",
+        "dueAt": "2026-12-07T11:35:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 4400
+      },
+      "youtube": {
+        "buffer_post_id": "6b16dcb66adf7a9748bd5bb0",
+        "dueAt": "2026-12-07T11:35:00-05:00",
+        "status": "scheduled"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer and no browser in this cloud run; Facebook caption in the .caption.md"
+      }
+    },
+    "note": "Calendar slot (website video). Voice + lofi house music, library photos, year rings, site screenshots from main (60035ef); no permit dates (official pages only came back as stored copies). Approved Dec 7 11:19 AM ET: 'post now on all platforms including facebook' (9 AM slot already passed) -> scheduled 11:35 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-07T16:35Z, isAiGenerated true, IG/TikTok thumbnailOffset 4400. Media commit e5abf4f. TikTok: turn on Your brand after it posts."
   }
 }
