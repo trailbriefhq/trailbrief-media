@@ -475,5 +475,41 @@
       }
     },
     "note": "Calendar slot ('Would you climb this?' series, AUTOMATION.md M). Voice + lofi house music, NPS library photos + 3D terrain with the NPS trail line. Approved Dec 9 at about 10:08 AM ET: 'Post that now' (9 AM slot already passed) -> scheduled 10:25 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-09T15:25Z, isAiGenerated true, IG/TikTok thumbnailOffset 1000. Video asset attached by raw.githubusercontent URL (upload_asset refused: connector needs more permissions). TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "slug": "wave-64-a-day",
+    "video": "videos/2026-12/2026-12-10-wave-64-a-day.mp4",
+    "buffer_post_ids": [
+      "6b1ab798e8f515f50982cbed",
+      "6b1ab79a17aca0a21840d16c",
+      "6b1ab79b17aca0a21840d177"
+    ],
+    "scheduled": "2026-12-10T09:46:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b1ab798e8f515f50982cbed",
+        "dueAt": "2026-12-10T09:46:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 2200
+      },
+      "tiktok": {
+        "buffer_post_id": "6b1ab79a17aca0a21840d16c",
+        "dueAt": "2026-12-10T09:46:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 2200
+      },
+      "youtube": {
+        "buffer_post_id": "6b1ab79b17aca0a21840d177",
+        "dueAt": "2026-12-10T09:46:00-05:00",
+        "status": "scheduled"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer and no browser in this cloud run; Facebook caption in the .caption.md (same as Instagram)"
+      }
+    },
+    "note": "Calendar slot (permit video, FORMAT TEST T2: stat-first hook + animated chart). Voice + lofi house music, one BLM public-domain photo, code-drawn charts and map. Preview sent ~6:00 AM ET; approved Dec 10 ~9:30 AM ET ('Post'), after the 9 AM slot -> scheduled 9:46 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-10T14:46Z, isAiGenerated true, IG/TikTok thumbnailOffset 2200. Video asset uses the commit-pinned raw URL (cef5fd3). TikTok: turn on Your brand after it posts."
   }
 }
