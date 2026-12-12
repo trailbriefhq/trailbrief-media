@@ -44,7 +44,7 @@ const T = {
   president: R(38070),
   back: R(38870),
   today: R(40150),
-  mtMcK: R(42050),
+  mtMcK: R(41850),
   park: R(43050),
   follow: R(44650) + 6,
 };

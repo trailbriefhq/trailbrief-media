@@ -1,5 +1,5 @@
 // Dec 12, 2026 denali-name: Speko "Puck" word timings (raw ms, before the 8% speed-up).
-// Take 3 (synthesis 7ac3154a) through "changed back.", then take 2 (a337b96f) "Today, ... still Denali." spliced at +980 ms; "finally" cut (34.10-34.53 s raw), later words -430 ms.
+// Take 3 (synthesis 7ac3154a) through "changed back." with "finally" cut (34.10-34.53 s raw, later words -430 ms), then the re-recorded last sentence (1774231f) from 40150 ms.
 import { Word } from "./story-kit";
 export const DENALI_WORDS: Word[] = [
   ["Denali", 0, 700],
@@ -116,19 +116,19 @@ export const DENALI_WORDS: Word[] = [
   ["changed", 38870, 39270],
   ["back.", 39270, 39870],
   ["Today,", 40150, 40550],
-  ["the", 40650, 40750],
-  ["official", 40750, 41150],
+  ["the", 40550, 40650],
+  ["official", 40650, 41150],
   ["U.S.", 41150, 41450],
-  ["name", 41650, 41850],
-  ["is", 41850, 42050],
-  ["Mount", 42050, 42250],
-  ["McKinley.", 42250, 42850],
+  ["name", 41450, 41750],
+  ["is", 41750, 41850],
+  ["Mount", 41850, 42150],
+  ["McKinley.", 42150, 42750],
   ["But", 42850, 42950],
   ["the", 42950, 43050],
-  ["park", 43050, 43350],
-  ["around", 43350, 43550],
-  ["it", 43550, 43750],
-  ["is", 43750, 43950],
+  ["park", 43050, 43250],
+  ["around", 43250, 43650],
+  ["it", 43650, 43850],
+  ["is", 43850, 43950],
   ["still", 43950, 44150],
-  ["Denali.", 44150, 44650],
+  ["Denali.", 44150, 44550],
 ];
