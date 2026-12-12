@@ -1,0 +1,71 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "SAVE THIS FOR YOUR WAVE TRIP",
+   "title": "How the Wave's 2 permit lotteries work",
+   "sub": "Step by step. Swipe"
+  },
+  {
+   "kind": "photo",
+   "photo": "the-wave-pool-blm-2012.jpg",
+   "fit": "top",
+   "credit": "Coyote Buttes North, the Wave with a pool. Photo: Bob Wick / BLM, 2012 (public domain)",
+   "tag": "THE LIMIT",
+   "name": "64 people a day",
+   "detail": "Up to 64 people or 16 groups a day, whichever comes first. Two lotteries share those spots."
+  },
+  {
+   "kind": "step",
+   "kicker": "LOTTERY 1 · ONLINE",
+   "title": "Apply 4 months ahead",
+   "body": "Enter on Recreation.gov for a permit four months ahead. BLM's example: apply in January for a May hike. Drawings run on the 1st of the next month at 9 AM Mountain time."
+  },
+  {
+   "kind": "step",
+   "kicker": "LOTTERY 1 · THE RULES",
+   "title": "Up to 48 people a day",
+   "items": [
+    "48 people or 12 groups a day",
+    "Pick up to 3 dates",
+    "Groups of 6 or fewer",
+    "$6 to apply, not refunded",
+    "$7 per person per day if you win"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "LOTTERY 1 · YOU WON",
+   "title": "Accept, then pay",
+   "body": "Accept and pay by the 15th of the month, or you lose it. BLM mails the permit about 4 to 6 weeks later."
+  },
+  {
+   "kind": "step",
+   "kicker": "LOTTERY 2 · ON YOUR PHONE",
+   "title": "The daily lottery: 16 more",
+   "body": "Up to 16 people or 4 groups a day. Apply two days before you hike, on a mobile device, from inside the lottery's zone: roughly from Kanab, Utah to Page, Arizona."
+  },
+  {
+   "kind": "step",
+   "kicker": "LOTTERY 2 · HELD DAILY",
+   "title": "Try again tomorrow",
+   "items": [
+    "Apply Wednesday, hike Friday",
+    "Desktops and laptops won't work",
+    "Miss a deadline and you lose the permit",
+    "Check Recreation.gov for the schedule"
+   ]
+  },
+  {
+   "kind": "step",
+   "kicker": "THE MATH",
+   "title": "48 + 16 = 64",
+   "body": "48 people from the online lottery plus 16 from the daily lottery makes 64 a day: the Wave's limit."
+  },
+  {
+   "kind": "end",
+   "line": "trailbrief.app",
+   "disclaimer": "Free lottery calendar + reminders. From BLM's Wave pages and Recreation.gov, checked Dec 12, 2026. Rules can change: check blm.gov before you apply. Independent planning service. You apply yourself on Recreation.gov. Not affiliated with Recreation.gov or the Bureau of Land Management."
+  }
+ ]
+}
