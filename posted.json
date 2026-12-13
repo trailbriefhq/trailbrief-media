@@ -584,5 +584,42 @@
       }
     },
     "note": "Calendar slot (story). Voice + lofi house music, NPS public-domain photo, USGS 3D terrain, code-drawn maps and name sign. Preview sent ~6:15 AM ET; Bryce flagged a voice glitch between 'U.S.' and 'name' -> v2 (last sentence re-recorded, commit 2cab8cb). Approved Dec 12 ~10:22 AM ET ('Ok post'), after the 9 AM slot -> scheduled 10:37 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-12T15:37Z, isAiGenerated true, IG/TikTok thumbnailOffset 1500. Video assets uploaded from the commit-pinned raw URLs (2cab8cb). The Saturday carousel (how-the-wave-lotteries-work) is NOT scheduled: approval covered the video only. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "slug": "matterhorn-first-ascent",
+    "video": "videos/2026-12/2026-12-13-matterhorn-first-ascent.mp4",
+    "buffer_post_ids": [
+      "6b1ec1854e5641fbccd09b3c",
+      "6b1ec186bee0e9daaeee1b15",
+      "6b1ec186cc218f1d97b48b7b"
+    ],
+    "scheduled": "2026-12-13T11:17:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b1ec1854e5641fbccd09b3c",
+        "dueAt": "2026-12-13T11:17:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 4000
+      },
+      "tiktok": {
+        "buffer_post_id": "6b1ec186bee0e9daaeee1b15",
+        "dueAt": "2026-12-13T11:17:00-05:00",
+        "status": "scheduled",
+        "thumbnailOffset": 4000
+      },
+      "youtube": {
+        "buffer_post_id": "6b1ec186cc218f1d97b48b7b",
+        "dueAt": "2026-12-13T11:17:00-05:00",
+        "status": "scheduled",
+        "video": "videos/2026-12/2026-12-13-matterhorn-first-ascent-youtube.mp4"
+      },
+      "facebook": {
+        "status": "by hand (Bryce)",
+        "note": "no Facebook channel in Buffer; Facebook caption in the .caption.md (same as Instagram)"
+      }
+    },
+    "note": "Calendar slot (story). Voice + lofi house music, Commons Matterhorn photos (PD + CC BY 3.0), Whymper's 1871 book engraving, code-drawn diagrams. Hook changed from a death-count hook to 'Seven men made the first climb of the Matterhorn. Then a rope snapped.' (playbook hook rule, Nov 28). Three independent check passes. Preview sent ~6:25 AM ET. Approved Dec 13 ~11:01 AM ET ('Post'), after the 9 AM slot -> scheduled 11:17 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-13T16:17Z, isAiGenerated true, IG/TikTok thumbnailOffset 4000. Video assets uploaded from the raw URLs at commit c82aa49. TikTok: turn on Your brand after it posts."
   }
 }
