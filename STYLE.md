@@ -48,7 +48,7 @@ Every video run reads this file before making anything, and **adds new feedback 
 
 **From the numbers** (added by the Monday performance review; evidence in `PERFORMANCE.md`)
 - These are leanings from real results. Use them for choices that are Claude's call (voice vs. text, hook, length, pacing). They never override Bryce's feedback above or the rules in AUTOMATION.md.
-- *(none yet: 6 videos scored by Dec 7, all AI voice and 30 s or longer; a pattern needs 3+ scored videos per group)*
+- **Under 30 s did better than 30 s and up on TikTok and Instagram (Dec 14, 2026).** Evidence: 3 scored videos under 30 s (would-you-climb-matterhorn 24.2 s, would-you-climb-mont-blanc 27.3 s, free-permit-calendar 27.5 s) vs. 13 at 30 s and up. Median 7-day views and engagement rate, under 30 s vs. 30 s+: TikTok 629 vs. 399 views (1.6×), 7.47% vs. 4.55% (1.6×); Instagram 1,412 vs. 503 views (2.8×), 5.10% vs. 2.26% (2.3×). YouTube had more views (388 vs. 156) but a lower engagement rate (0.52% vs. 0.95%), so it doesn't count. Caveats: only 3 short videos, 2 of them the same "Would you climb…" photo format and 1 a website video, so this may partly measure format; the TikTok margin is thin. Use: when a video can tell its story in under 30 s without dropping a sourced fact or a story-loop beat, make it under 30 s (inside the 25–45 s range). Re-checked every Monday.
 
 ## Feedback log
 - **2026-11-23, Whitney test v1** (all animation): "a little confused why there's no real photos and it's all AI" → use real photos.

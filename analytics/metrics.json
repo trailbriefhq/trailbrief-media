@@ -125,6 +125,40 @@
             "views": 115,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 19,
+          "tiktok": {
+            "reactions": 15,
+            "comments": 1,
+            "engagementRate": 5.63,
+            "views": 302,
+            "shares": 1,
+            "reach": 294,
+            "totalTimeWatched": 50.83,
+            "averageTimeWatched": 8.47,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 3.39,
+            "views": 136,
+            "shares": 0,
+            "saves": 1,
+            "totalTimeWatched": 22.63,
+            "averageTimeWatched": 9.98,
+            "reach": 118,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.209Z"
+          },
+          "youtube": {
+            "reactions": 3,
+            "comments": 0,
+            "engagementRate": 2.61,
+            "views": 115,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -250,6 +284,40 @@
             "views": 30,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 18,
+          "tiktok": {
+            "reactions": 9,
+            "comments": 1,
+            "engagementRate": 4.56,
+            "views": 241,
+            "shares": 1,
+            "reach": 226,
+            "totalTimeWatched": 42.52,
+            "averageTimeWatched": 8.48,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 4.17,
+            "views": 137,
+            "shares": 2,
+            "saves": 0,
+            "totalTimeWatched": 14.54,
+            "averageTimeWatched": 6.56,
+            "reach": 120,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.209Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 1,
+            "engagementRate": 6.67,
+            "views": 30,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -373,6 +441,40 @@
             "engagementRate": 0,
             "views": 181,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 17,
+          "tiktok": {
+            "reactions": 13,
+            "comments": 1,
+            "engagementRate": 3.99,
+            "views": 351,
+            "shares": 0,
+            "reach": 337,
+            "totalTimeWatched": 57.05,
+            "averageTimeWatched": 8.35,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 27,
+            "comments": 0,
+            "engagementRate": 3.42,
+            "views": 1229,
+            "shares": 2,
+            "saves": 5,
+            "totalTimeWatched": 288.04,
+            "averageTimeWatched": 16.02,
+            "reach": 1053,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.209Z"
+          },
+          "youtube": {
+            "reactions": 0,
+            "comments": 0,
+            "engagementRate": 0,
+            "views": 181,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
           }
         }
       ]
@@ -498,6 +600,40 @@
             "views": 55,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 16,
+          "tiktok": {
+            "reactions": 17,
+            "comments": 0,
+            "engagementRate": 3.94,
+            "views": 431,
+            "shares": 0,
+            "reach": 396,
+            "totalTimeWatched": 66.48,
+            "averageTimeWatched": 8.65,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 3,
+            "comments": 0,
+            "engagementRate": 3.39,
+            "views": 125,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 21.66,
+            "averageTimeWatched": 10.15,
+            "reach": 118,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.209Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 1.75,
+            "views": 57,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -622,6 +758,40 @@
             "views": 290,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 15,
+          "tiktok": {
+            "reactions": 48,
+            "comments": 1,
+            "engagementRate": 4.38,
+            "views": 1210,
+            "shares": 4,
+            "reach": 1116,
+            "totalTimeWatched": 308.02,
+            "averageTimeWatched": 14.21,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 11,
+            "comments": 0,
+            "engagementRate": 1.15,
+            "views": 1656,
+            "shares": 3,
+            "saves": 2,
+            "totalTimeWatched": 449.55,
+            "averageTimeWatched": 18.25,
+            "reach": 1483,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 0.68,
+            "views": 293,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -712,6 +882,40 @@
             "engagementRate": 2.66,
             "views": 188,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 14,
+          "tiktok": {
+            "reactions": 66,
+            "comments": 2,
+            "engagementRate": 6.05,
+            "views": 1157,
+            "shares": 2,
+            "reach": 1003,
+            "totalTimeWatched": 236.25,
+            "averageTimeWatched": 12.27,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 15,
+            "comments": 0,
+            "engagementRate": 2.26,
+            "views": 1382,
+            "shares": 5,
+            "saves": 4,
+            "totalTimeWatched": 276.43,
+            "averageTimeWatched": 14.43,
+            "reach": 1152,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 5,
+            "comments": 0,
+            "engagementRate": 2.65,
+            "views": 189,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
           }
         }
       ]
@@ -804,6 +1008,40 @@
             "views": 80,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 13,
+          "tiktok": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 0,
+            "views": 0,
+            "shares": 0,
+            "reach": 0,
+            "totalTimeWatched": 0,
+            "averageTimeWatched": 0,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 13,
+            "comments": 0,
+            "engagementRate": 3.27,
+            "views": 574,
+            "shares": 1,
+            "saves": 2,
+            "totalTimeWatched": 96.26,
+            "averageTimeWatched": 11.37,
+            "reach": 490,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 0,
+            "comments": 0,
+            "engagementRate": 0,
+            "views": 81,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -894,6 +1132,40 @@
             "engagementRate": 0.96,
             "views": 418,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 12,
+          "tiktok": {
+            "reactions": 14,
+            "comments": 0,
+            "engagementRate": 4.5,
+            "views": 311,
+            "shares": 0,
+            "reach": 283,
+            "totalTimeWatched": 43.75,
+            "averageTimeWatched": 7.61,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 8,
+            "comments": 0,
+            "engagementRate": 2.19,
+            "views": 503,
+            "shares": 1,
+            "saves": 1,
+            "totalTimeWatched": 99.39,
+            "averageTimeWatched": 12.91,
+            "reach": 457,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 4,
+            "comments": 0,
+            "engagementRate": 0.95,
+            "views": 421,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
           }
         }
       ]
@@ -986,6 +1258,40 @@
             "views": 37,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 11,
+          "tiktok": {
+            "reactions": 4,
+            "comments": 0,
+            "engagementRate": 2.78,
+            "views": 144,
+            "shares": 0,
+            "reach": 139,
+            "totalTimeWatched": 7.3,
+            "averageTimeWatched": 2.67,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 0,
+            "comments": 0,
+            "engagementRate": 0.96,
+            "views": 112,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 8.12,
+            "averageTimeWatched": 4.35,
+            "reach": 104,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 0,
+            "comments": 0,
+            "engagementRate": 0,
+            "views": 38,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -1077,6 +1383,40 @@
             "views": 149,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 11,
+          "tiktok": {
+            "reactions": 26,
+            "comments": 1,
+            "engagementRate": 7.02,
+            "views": 399,
+            "shares": 1,
+            "reach": 374,
+            "totalTimeWatched": 71.02,
+            "averageTimeWatched": 9.58,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 2.42,
+            "views": 137,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 19.31,
+            "averageTimeWatched": 8.78,
+            "reach": 124,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 1.28,
+            "views": 156,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -1133,6 +1473,40 @@
             "engagementRate": 1.54,
             "views": 130,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 10,
+          "tiktok": {
+            "reactions": 41,
+            "comments": 3,
+            "engagementRate": 8.05,
+            "views": 559,
+            "shares": 1,
+            "reach": 500,
+            "totalTimeWatched": 64.32,
+            "averageTimeWatched": 6.18,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 60,
+            "comments": 4,
+            "engagementRate": 6.25,
+            "views": 1412,
+            "shares": 2,
+            "saves": 6,
+            "totalTimeWatched": 215.35,
+            "averageTimeWatched": 10.6,
+            "reach": 1200,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 1.38,
+            "views": 145,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
           }
         }
       ]
@@ -1191,6 +1565,40 @@
             "views": 993,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 10,
+          "tiktok": {
+            "reactions": 34,
+            "comments": 0,
+            "engagementRate": 6.43,
+            "views": 529,
+            "shares": 0,
+            "reach": 500,
+            "totalTimeWatched": 103.75,
+            "averageTimeWatched": 10.62,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 30,
+            "comments": 0,
+            "engagementRate": 3.14,
+            "views": 1163,
+            "shares": 0,
+            "saves": 1,
+            "totalTimeWatched": 287.4,
+            "averageTimeWatched": 16.64,
+            "reach": 1019,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.208Z"
+          },
+          "youtube": {
+            "reactions": 7,
+            "comments": 0,
+            "engagementRate": 0.7,
+            "views": 997,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
+          }
         }
       ]
     },
@@ -1247,6 +1655,40 @@
             "engagementRate": 0.61,
             "views": 655,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 9,
+          "tiktok": {
+            "reactions": 18,
+            "comments": 0,
+            "engagementRate": 3.65,
+            "views": 493,
+            "shares": 0,
+            "reach": 439,
+            "totalTimeWatched": 94.7,
+            "averageTimeWatched": 10.7,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 27,
+            "comments": 0,
+            "engagementRate": 2.82,
+            "views": 1158,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 302.53,
+            "averageTimeWatched": 17.76,
+            "reach": 993,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 4,
+            "comments": 0,
+            "engagementRate": 0.6,
+            "views": 669,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.236Z"
           }
         }
       ]
@@ -1305,6 +1747,40 @@
             "views": 65,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
           }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 8,
+          "tiktok": {
+            "reactions": 44,
+            "comments": 0,
+            "engagementRate": 4.69,
+            "views": 1024,
+            "shares": 4,
+            "reach": 866,
+            "totalTimeWatched": 162.62,
+            "averageTimeWatched": 8.93,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.403Z"
+          },
+          "instagram": {
+            "reactions": 3,
+            "comments": 0,
+            "engagementRate": 2.99,
+            "views": 182,
+            "shares": 0,
+            "saves": 1,
+            "totalTimeWatched": 21.44,
+            "averageTimeWatched": 7.35,
+            "reach": 167,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 1.2,
+            "views": 83,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
         }
       ]
     },
@@ -1361,6 +1837,496 @@
             "engagementRate": 0,
             "views": 358,
             "metricsUpdatedAt": "2026-12-07T09:31:10.201Z"
+          }
+        },
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 8,
+          "tiktok": {
+            "reactions": 47,
+            "comments": 0,
+            "engagementRate": 7.47,
+            "views": 629,
+            "shares": 0,
+            "reach": 573,
+            "totalTimeWatched": 81.83,
+            "averageTimeWatched": 7.1,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 57,
+            "comments": 0,
+            "engagementRate": 5.1,
+            "views": 1489,
+            "shares": 3,
+            "saves": 3,
+            "totalTimeWatched": 246.48,
+            "averageTimeWatched": 11.49,
+            "reach": 1275,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 3,
+            "comments": 0,
+            "engagementRate": 0.52,
+            "views": 579,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "free-permit-calendar": {
+      "posted": "2026-12-07",
+      "type": "website",
+      "style": "voice",
+      "length_s": 27.5,
+      "note": "Calendar slot says style 'text'; posted with voice + lofi house music (posted.json). Website video. Buffer shows all three sent with shareNow at about 11:21 AM ET (posted.json says customScheduled for 11:35 AM ET).",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b16dcb4d9995ed1b153e18d",
+          "sent_at": "2026-12-07T16:22:32.063Z"
+        },
+        "instagram": {
+          "buffer_id": "6b16dcb1b0836c702c0132ad",
+          "sent_at": "2026-12-07T16:23:27.451Z"
+        },
+        "youtube": {
+          "buffer_id": "6b16dcb66adf7a9748bd5bb0",
+          "sent_at": "2026-12-07T16:21:38.074Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 7,
+          "tiktok": {
+            "reactions": 49,
+            "comments": 0,
+            "engagementRate": 6.64,
+            "views": 768,
+            "shares": 2,
+            "reach": 649,
+            "totalTimeWatched": 112.63,
+            "averageTimeWatched": 8.09,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 18,
+            "comments": 0,
+            "engagementRate": 7.84,
+            "views": 694,
+            "shares": 12,
+            "saves": 17,
+            "totalTimeWatched": 103.05,
+            "averageTimeWatched": 9.85,
+            "reach": 612,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 0.52,
+            "views": 388,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "everest-60-seconds": {
+      "posted": "2026-12-08",
+      "type": "story",
+      "style": "voice",
+      "length_s": 60.0,
+      "note": "Extra post, not in calendar.json or posted.json; went out on Dec 8 in place of the calendar's whitney-vs-badwater (text-only), which never reached Buffer. Format test ('[route] in 60 seconds': 3D flyover + route line + altitude counter), AI voice + original music. Typed story (calendar.json uses story for mountain topics). Matched by the video link in the Instagram and YouTube posts; the TikTok post (Buffer re-hosts TikTok video) by the same hook text, same 60.0 s length and creation time within 11 s. All three sent with shareNow at about 12:57 PM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b18450a060244dde80b67db",
+          "sent_at": "2026-12-08T17:59:14.117Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1844ff1304fea60ba0b611",
+          "sent_at": "2026-12-08T17:58:18.182Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1845151304fea60ba0c450",
+          "sent_at": "2026-12-08T17:57:43.611Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 6,
+          "tiktok": {
+            "reactions": 11,
+            "comments": 0,
+            "engagementRate": 4.12,
+            "views": 267,
+            "shares": 0,
+            "reach": 246,
+            "totalTimeWatched": 33.55,
+            "averageTimeWatched": 6.97,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 43,
+            "comments": 0,
+            "engagementRate": 4.94,
+            "views": 1220,
+            "shares": 3,
+            "saves": 7,
+            "totalTimeWatched": 267.8,
+            "averageTimeWatched": 14.44,
+            "reach": 1113,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 1,
+            "engagementRate": 2.63,
+            "views": 76,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "would-you-climb-half-dome": {
+      "posted": "2026-12-09",
+      "type": "story",
+      "style": "voice",
+      "length_s": 26.9,
+      "note": "Calendar slot ('Would you climb this?' #1 of the U.S. series): story, voice. Voice + lofi house music, NPS photos + 3D terrain (posted.json). Posted 10:25 AM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b196f0a4ea74a83e001091f",
+          "sent_at": "2026-12-09T15:25:43.807Z"
+        },
+        "instagram": {
+          "buffer_id": "6b196efc5e4dedc7189f605e",
+          "sent_at": "2026-12-09T15:26:01.575Z"
+        },
+        "youtube": {
+          "buffer_id": "6b196f0ba3d5994b458cab61",
+          "sent_at": "2026-12-09T15:25:03.474Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 5,
+          "tiktok": {
+            "reactions": 17,
+            "comments": 3,
+            "engagementRate": 3.62,
+            "views": 553,
+            "shares": 0,
+            "reach": 502,
+            "totalTimeWatched": 93.03,
+            "averageTimeWatched": 9.61,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 36,
+            "comments": 1,
+            "engagementRate": 4.9,
+            "views": 1212,
+            "shares": 4,
+            "saves": 8,
+            "totalTimeWatched": 233.04,
+            "averageTimeWatched": 13.59,
+            "reach": 1021,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 0.28,
+            "views": 353,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "would-you-climb-kilimanjaro": {
+      "posted": "2026-12-09",
+      "type": "story",
+      "style": "voice",
+      "length_s": 21.7,
+      "note": "'Would you climb this?' series, extra post (not in calendar.json or posted.json); type story like the series' calendar slots. AI voice + photos (caption: 'AI voice'). No Buffer IDs logged and no trailbrief-media link in the posts (the video was uploaded to Buffer): matched by the hook text of its caption file ('Would you climb Kilimanjaro? Yes or no') and the same 21.733 s length as videos/2026-12/2026-12-09-would-you-climb-kilimanjaro.mp4; all three posts share one Buffer upload. All three sent with shareNow at about 2:52 PM ET (STYLE.md log: Bryce asked for 5 PM).",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b1979a772e5db6bb910e04a",
+          "sent_at": "2026-12-09T19:53:27.278Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1979a63e69ce880e2d1c9b",
+          "sent_at": "2026-12-09T19:53:33.894Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1979a8eeaf35d333d82f0c",
+          "sent_at": "2026-12-09T19:52:59.430Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 5,
+          "tiktok": {
+            "reactions": 23,
+            "comments": 0,
+            "engagementRate": 7.25,
+            "views": 345,
+            "shares": 2,
+            "reach": 339,
+            "totalTimeWatched": 41.8,
+            "averageTimeWatched": 6.45,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 34,
+            "comments": 0,
+            "engagementRate": 3.82,
+            "views": 1270,
+            "shares": 1,
+            "saves": 4,
+            "totalTimeWatched": 178.7,
+            "averageTimeWatched": 9.95,
+            "reach": 1048,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 0.46,
+            "views": 218,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "wave-64-a-day": {
+      "posted": "2026-12-10",
+      "type": "permit",
+      "style": "voice",
+      "length_s": 37.6,
+      "note": "Calendar slot: permit, voice. FORMAT TEST T2 (stat-first hook + animated chart). Voice + lofi house music (posted.json). Posted 9:46 AM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b1ab79a17aca0a21840d16c",
+          "sent_at": "2026-12-10T14:46:45.990Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1ab798e8f515f50982cbed",
+          "sent_at": "2026-12-10T14:47:05.163Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1ab79b17aca0a21840d177",
+          "sent_at": "2026-12-10T14:46:05.707Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 4,
+          "tiktok": {
+            "reactions": 4,
+            "comments": 0,
+            "engagementRate": 2.37,
+            "views": 211,
+            "shares": 1,
+            "reach": 209,
+            "totalTimeWatched": 48.33,
+            "averageTimeWatched": 12.95,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 3.17,
+            "views": 138,
+            "shares": 0,
+            "saves": 1,
+            "totalTimeWatched": 25.18,
+            "averageTimeWatched": 11.71,
+            "reach": 126,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 0.88,
+            "views": 114,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "would-you-climb-whitney": {
+      "posted": "2026-12-11",
+      "type": "story",
+      "style": "voice",
+      "length_s": 28.0,
+      "note": "Calendar slot ('Would you climb this?' #2): story, voice. Voice + lofi house music, Bryce's own + NPS photos, USGS 3D terrain (posted.json). Posted 10:43 AM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b1c169f13cdc940ebc2d2e1",
+          "sent_at": "2026-12-11T15:43:44.384Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1c169e5bf857259f144775",
+          "sent_at": "2026-12-11T15:44:01.165Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1c169f4ecfa2391e20838f",
+          "sent_at": "2026-12-11T15:43:05.187Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 3,
+          "tiktok": {
+            "reactions": 88,
+            "comments": 16,
+            "engagementRate": 7.28,
+            "views": 1524,
+            "shares": 7,
+            "reach": 1246,
+            "totalTimeWatched": 334.47,
+            "averageTimeWatched": 12.46,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 64,
+            "comments": 6,
+            "engagementRate": 4.77,
+            "views": 2271,
+            "shares": 18,
+            "saves": 0,
+            "totalTimeWatched": 589.37,
+            "averageTimeWatched": 19.01,
+            "reach": 1888,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.207Z"
+          },
+          "youtube": {
+            "reactions": 4,
+            "comments": 0,
+            "engagementRate": 1.96,
+            "views": 204,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "denali-name": {
+      "posted": "2026-12-12",
+      "type": "story",
+      "style": "voice",
+      "length_s": 44.1,
+      "note": "Calendar slot: story, voice. Voice + lofi house music (posted.json). YouTube got its own cut (-youtube.mp4, 44.8 s; Buffer: 44,800 ms). Posted 10:37 AM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b1d66d8669944ad5fdf9e3e",
+          "sent_at": "2026-12-12T15:38:42.053Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1d66d8e4127730e16bb00b",
+          "sent_at": "2026-12-12T15:38:00.329Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1d66d8f30f22d706d37b64",
+          "sent_at": "2026-12-12T15:37:02.448Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 2,
+          "tiktok": {
+            "reactions": 14,
+            "comments": 1,
+            "engagementRate": 4.69,
+            "views": 320,
+            "shares": 0,
+            "reach": 271,
+            "totalTimeWatched": 51.5,
+            "averageTimeWatched": 9.31,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 1.03,
+            "views": 226,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 42.52,
+            "averageTimeWatched": 13.02,
+            "reach": 194,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.206Z"
+          },
+          "youtube": {
+            "reactions": 1,
+            "comments": 0,
+            "engagementRate": 0.5,
+            "views": 199,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
+          }
+        }
+      ]
+    },
+    "matterhorn-first-ascent": {
+      "posted": "2026-12-13",
+      "type": "story",
+      "style": "voice",
+      "length_s": 41.2,
+      "note": "Calendar slot: story, voice. Voice + lofi house music (posted.json). YouTube got its own cut (-youtube.mp4, 42.2 s; Buffer: 42,233 ms). Posted 11:17 AM ET.",
+      "posts": {
+        "tiktok": {
+          "buffer_id": "6b1ec186bee0e9daaeee1b15",
+          "sent_at": "2026-12-13T16:18:43.805Z"
+        },
+        "instagram": {
+          "buffer_id": "6b1ec1854e5641fbccd09b3c",
+          "sent_at": "2026-12-13T16:18:01.162Z"
+        },
+        "youtube": {
+          "buffer_id": "6b1ec186cc218f1d97b48b7b",
+          "sent_at": "2026-12-13T16:17:04.484Z"
+        }
+      },
+      "snapshots": [
+        {
+          "taken": "2026-12-14T12:34:58Z",
+          "age_days": 1,
+          "tiktok": {
+            "reactions": 35,
+            "comments": 0,
+            "engagementRate": 6.67,
+            "views": 540,
+            "shares": 1,
+            "reach": 0,
+            "totalTimeWatched": 120.02,
+            "averageTimeWatched": 12.33,
+            "metricsUpdatedAt": "2026-12-13T23:23:43.402Z"
+          },
+          "instagram": {
+            "reactions": 2,
+            "comments": 0,
+            "engagementRate": 1.32,
+            "views": 269,
+            "shares": 0,
+            "saves": 0,
+            "totalTimeWatched": 57.52,
+            "averageTimeWatched": 15.2,
+            "reach": 227,
+            "metricsUpdatedAt": "2026-12-13T23:02:22.206Z"
+          },
+          "youtube": {
+            "reactions": 0,
+            "comments": 0,
+            "engagementRate": 0,
+            "views": 47,
+            "metricsUpdatedAt": "2026-12-13T21:54:10.235Z"
           }
         }
       ]
