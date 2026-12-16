@@ -345,7 +345,7 @@
     "date": "2026-12-05",
     "slug": "how-yosemite-lottery-works",
     "carousel": true,
-    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png … 09.png",
+    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png \u2026 09.png",
     "buffer_post_ids": [
       "6b141f5aa0f36ef161e5ac54",
       "6b141f5aa0f36ef161e5acb8"
@@ -657,5 +657,14 @@
       }
     },
     "note": "Calendar slot (permit). Voice + lofi house music (calendar's 'text' style ignored per STYLE.md Nov 26), one USGS public-domain canyon photo + code-drawn calendar, grid, tents and timeline. Dates re-read live on NPS Dec 15. Two independent check rounds: narration all VERIFIED; caption water-spigot line cut; Bright Angel/Cottonwood 'not in the lottery' line added. Preview sent ~6:10 AM ET. Approved Dec 15 ~9:42 AM ET ('Post'), after the 9 AM slot -> scheduled 9:57 AM ET with customScheduled (never shareNow). Read back: all three scheduled, dueAt 2026-12-15T14:57Z, isAiGenerated true, IG/TikTok thumbnailOffset 1500. Video asset 6b2151d0333306622b65adfa uploaded from the raw URL at commit 4136784. TikTok: turn on Your brand after it posts."
+  },
+  "2026-12-16": {
+    "slug": "would-you-climb-rainier",
+    "buffer_post_ids": [
+      "6b22bf76382a1f2772979aed",
+      "6b22bf773fd99e01e5999797",
+      "6b22bf787a580eacd93cea2e"
+    ],
+    "facebook": "Reel posted by hand 11:45 AM ET, AI label on"
   }
 }
