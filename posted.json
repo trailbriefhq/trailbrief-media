@@ -345,7 +345,7 @@
     "date": "2026-12-05",
     "slug": "how-yosemite-lottery-works",
     "carousel": true,
-    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png \u2026 09.png",
+    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png … 09.png",
     "buffer_post_ids": [
       "6b141f5aa0f36ef161e5ac54",
       "6b141f5aa0f36ef161e5acb8"
@@ -666,5 +666,29 @@
       "6b22bf787a580eacd93cea2e"
     ],
     "facebook": "Reel posted by hand 11:45 AM ET, AI label on"
+  },
+  "2026-12-16-extra": {
+    "slug": "dont-be-billy-grand-canyon",
+    "buffer_post_ids": [
+      "6b22cbb944de246073e3df8e",
+      "6b22cbb94081125c0034bbc1"
+    ],
+    "instagram": {
+      "buffer_post_id": "6b22cbb944de246073e3df8e",
+      "dueAt": "2026-12-16T12:50:00-05:00",
+      "thumbnailOffset": 1500
+    },
+    "tiktok": {
+      "buffer_post_id": "6b22cbb94081125c0034bbc1",
+      "dueAt": "2026-12-16T12:50:00-05:00",
+      "thumbnailOffset": 1500
+    },
+    "youtube": {
+      "status": "published by hand in YouTube Studio ~12:45 PM ET (Buffer: 1 YouTube post/day limit, used by Rainier)",
+      "url": "https://youtu.be/6oXY24l2m-4",
+      "file": "-yt.mp4 cut, altered content: yes"
+    },
+    "facebook": "Reel posted by hand ~12:40 PM ET, AI label on, Share to Instagram off",
+    "note": "Extra video (Bryce, Dec 16: character story for signups). Comment-to-DM CTA: 'Follow, then comment BILLY'; Bryce DMs the free calendar link by hand. Approved 12:34 PM ET ('Ok post on all locations including Facebook')."
   }
 }
