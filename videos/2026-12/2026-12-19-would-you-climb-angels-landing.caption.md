@@ -1,6 +1,6 @@
 # Captions: "Would you climb Angels Landing?" (Sat Dec 19, 2026)
 
-**Before scheduling (B.3):** re-open https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm on the posting day. If spring 2027 lottery dates are posted, swap the "not announced yet" sentence for the official wording; if unsure, drop that sentence.
+Scheduled Dec 16 for Dec 19, so the captions carry no lottery date or "not announced" claim (B.3); the next-window line points to the free reminder instead.
 
 ## Instagram
 Would you climb Angels Landing? Yes or no 👇
@@ -8,18 +8,18 @@ Would you climb Angels Landing? Yes or no 👇
 
 Free 2027 Permit Cheat Sheet: comment ANGELS or tap the link in bio
 
-Angels Landing in Zion National Park is a 5.4-mile round-trip hike that gains 1,488 feet. The last half mile follows a steep, narrow ridge with chains anchored along parts of the route, drop-offs of as much as 1,000 feet on each side, and sections less than 3 feet wide (National Park Service). Since April 1, 2022, hikers going past Scout Lookout need a permit, given out through a seasonal lottery and a day-before lottery. Spring 2027 lottery dates haven't been announced yet. You apply yourself.
+Angels Landing in Zion National Park is a 5.4-mile round-trip hike that gains 1,488 feet. The last half mile follows a steep, narrow ridge with chains anchored along parts of the route, drop-offs of as much as 1,000 feet on each side, and sections less than 3 feet wide (National Park Service). Since April 1, 2022, hikers going past Scout Lookout need a permit, given out through a seasonal lottery and a day-before lottery. Get a reminder before the next lottery window opens (free, link in bio). You apply yourself.
 
 Photos (Wikimedia Commons): NPS (public domain); Alex Proimos and Jason (CC BY 2.0); Pavel Špindler (CC BY 3.0); Andrew Heneen (CC BY 4.0). AI voice. Facts: National Park Service. Independent, not affiliated with Recreation.gov or NPS.
 
 ## TikTok
 Would you climb Angels Landing? Yes or no 👇 #angelslanding #zionnationalpark #zion #hiking #utah
-Free 2027 Permit Cheat Sheet: comment ANGELS or tap the link in bio. 5.4 mi round trip, 1,488 ft of gain, a steep narrow ridge with chains, drop-offs up to 1,000 ft. Permit past Scout Lookout by lottery since 2022; spring 2027 dates not announced yet. Photos: NPS (PD), Alex Proimos, Jason (CC BY 2.0), Pavel Špindler (CC BY 3.0), Andrew Heneen (CC BY 4.0), Wikimedia Commons. AI voice. Facts: NPS. Not affiliated with Recreation.gov or NPS.
+Free 2027 Permit Cheat Sheet: comment ANGELS or tap the link in bio. 5.4 mi round trip, 1,488 ft of gain, a steep narrow ridge with chains, drop-offs up to 1,000 ft. Permit past Scout Lookout by lottery since 2022. Photos: NPS (PD), Alex Proimos, Jason (CC BY 2.0), Pavel Špindler (CC BY 3.0), Andrew Heneen (CC BY 4.0), Wikimedia Commons. AI voice. Facts: NPS. Not affiliated with Recreation.gov or NPS.
 
 ## YouTube (file: 2026-12-19-would-you-climb-angels-landing-yt.mp4)
 Title: Would you climb Angels Landing? #shorts
 Description:
-Angels Landing in Zion National Park is a 5.4-mile round-trip hike that gains 1,488 feet. The last half mile follows a steep, narrow ridge with chains anchored along parts of the route, drop-offs of as much as 1,000 feet on each side, and sections less than 3 feet wide (National Park Service). Since April 1, 2022, hikers going past Scout Lookout need a permit, given out through a seasonal lottery and a day-before lottery. Spring 2027 lottery dates haven't been announced yet. Yes or no? Tell us in the comments.
+Angels Landing in Zion National Park is a 5.4-mile round-trip hike that gains 1,488 feet. The last half mile follows a steep, narrow ridge with chains anchored along parts of the route, drop-offs of as much as 1,000 feet on each side, and sections less than 3 feet wide (National Park Service). Since April 1, 2022, hikers going past Scout Lookout need a permit, given out through a seasonal lottery and a day-before lottery. Yes or no? Tell us in the comments.
 
 Free 2027 Permit Cheat Sheet: https://trailbrief.app/free/
 
