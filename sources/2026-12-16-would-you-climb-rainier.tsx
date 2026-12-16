@@ -1,255 +1,76 @@
+// v2 photo remake (Dec 16, 2026). Register in tools/videos/src/Root.tsx as "RainierWYCT2" (RAINIER2_FRAMES); copy library/photos/rainier-{lake,altavista,ingraham,emmonsroute,muir1,corridor,climbersB,dusk}.jpg to tools/videos/public/rw/. v1 (diagram only) is in git history.
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { BODY, C, COND, Grain, LogoMark, Rise, Slam, Topo, Vignette, clamp } from "../brand";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { BODY, C, COND, Grain, LogoMark, Rise, Slam, Vignette, clamp } from "../brand";
 import { fr } from "./story-kit";
 
-// "Would you climb this?" #3: Mount Rainier (Wed Dec 16, 2026, 9 AM ET). Series recipe: AUTOMATION.md section M.
-// Facts (read Dec 16, 2026): NPS Mount Rainier home page "Ascending to 14,410 feet above sea level", "the most glaciated peak in
-// the contiguous U.S.A."; NPS climbing page "this 14,410 foot active volcano", "Reaching the summit via any route requires a
-// vertical elevation gain of more than 9,000 feet", "Technical glacier-travel rope skills are also required", "You must have a
-// permit to be on a glacier or above normal climbing high camps (~10,000 feet)", "Each person in your party must pay $82",
-// "Each year thousands of people successfully climb"; NPS climbing fee FAQs ($82 per person per climb, 2026); USGS FAQ (most
-// glacier ice in the conterminous U.S.). See trailbrief-media/videos/2026-12/2026-12-16-would-you-climb-rainier.facts.md.
-// No photos: none could be fetched in this cloud run (every image host is blocked), so a code-drawn diagram carries the video
-// (simplified shape, labeled "Diagram"). No route line (rule M5: a real route can't be placed on a diagram).
+// "Would you climb this?" Mount Rainier, v2 (remake, Dec 16, 2026; Bryce: "make this vid exactly like matterhorn vid").
+// Same format as the Dec 4 Matterhorn / Dec 6 Mont Blanc reels: real photos, AI voice (Puck), lofi house music, ~25 s,
+// ends on "Would you? Yes or no." + Yes/No pills + a 1.5 s trailbrief.app card.
+// Facts: NPS (climbing page, DC route brief 2017, historic Camp Muir page), USGS glacier FAQ. See
+// trailbrief-media/videos/2026-12/2026-12-16-would-you-climb-rainier.facts.md.
+// Photos: Wikimedia Commons, public domain / CC0 / CC BY 2.0 only (credits below and in the facts file).
+// No route line (rule M5): the NPS route brief's drawings couldn't be inspected, and no photo here shows the whole
+// Disappointment Cleaver route, so nothing is traced.
+
+const VO_END = 25800; // raw ms, just after "no?"
+export const RAINIER2_FRAMES = fr(VO_END) + 45; // ~1.5 s end card
 
 const T = {
-  volcano: fr(2300), // "It's a volcano,"
-  n14k: fr(3500), // "14,410 feet tall."
-  ice: fr(6500), // "No peak in the lower 48 has more glacier ice."
-  climb: fr(9600), // "To reach the top, you climb over 9,000 feet."
-  n9k: fr(11200),
-  rope: fr(12800), // "You need rope skills to cross the ice."
-  q: fr(15200), // "So, can you just show up and climb?"
-  no: fr(17600), // "No."
-  permit: fr(18000), // "To step on a glacier, you need a climbing permit."
-  fee: fr(20720), // "In 2026, each climber pays 82 dollars a climb." (re-recorded and spliced in; see the words file)
-  n82: fr(23510),
-  thousands: fr(25400), // "Thousands make it to the top every year."
-  ask: fr(27600), // "So, would you?"
-  yes: fr(29500), // "Yes, or no?"
-  end: fr(30500),
+  tall: fr(1960), // "It's a volcano, 14,410 feet tall."
+  ice: fr(6710), // "No peak in the lower 48 has more glacier ice."
+  route: fr(9950), // "The most popular route is called Disappointment Cleaver."
+  dc: fr(11550),
+  rope: fr(13340), // "Climbers rope up to cross the ice."
+  muir: fr(15900), // "On the way, you pass Camp Muir, over 10,000 feet up."
+  muirNum: fr(17100),
+  gain: fr(18940), // "In all, you climb over 9,000 feet."
+  gainNum: fr(19940),
+  down: fr(21610), // "Then you still have to climb back down."
+  ask: fr(24230), // "Would you?"
+  yes: fr(25050), // "Yes, or no?"
+  end: fr(VO_END),
 };
-export const RAINIER_WYCT_FRAMES = T.end + 45; // 1.5 s end card (rule M4)
 
 const SH = "0 4px 18px rgba(20,8,26,0.9)";
 const UP: React.CSSProperties = { fontFamily: COND, fontWeight: 700, textTransform: "uppercase", textAlign: "center" };
 const fadeOutAt = (f: number, to: number, n = 6) => interpolate(f, [to - n, to], [1, 0], clamp);
-const fadeWin = (f: number, a: number, b: number, n = 12) => Math.min(interpolate(f, [a, a + n], [0, 1], clamp), interpolate(f, [b - n, b], [1, 0], clamp));
-const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
 
-// Diagram geometry (1080x1920). Heights: summit 14,410 ft at y=650, 0.0531 px per ft (shape simplified, not a survey).
-const SUMMIT: [number, number] = [600, 650];
-const yAt = (ft: number) => 650 + (14410 - ft) * 0.0531;
-const CONE = "M -80 1450 C 150 1370, 330 1060, 450 830 C 505 724, 550 656, 600 650 C 650 656, 695 724, 750 830 C 870 1060, 1050 1370, 1160 1450 Z";
-// Ice: one summit cap whose lower edge is lobed and uneven (glaciers reaching down the valleys), with a few rock ribs between them.
-type P2 = [number, number];
-const smooth = (pts: P2[]) => {
-  // Catmull-Rom through the points, as cubic Bezier segments.
-  let d = "";
-  for (let i = 0; i < pts.length - 1; i++) {
-    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
-    const c1: P2 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
-    const c2: P2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
-    d += ` C ${c1[0].toFixed(1)} ${c1[1].toFixed(1)}, ${c2[0].toFixed(1)} ${c2[1].toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
-  }
-  return d;
-};
-const EDGE: P2[] = [
-  [880, 900], [800, 945], [772, 1010], [742, 968], [712, 1050], [688, 985], [654, 1000], [630, 1120], [600, 1010],
-  [566, 1030], [540, 960], [512, 1070], [482, 1000], [452, 975], [424, 1035], [396, 950], [320, 900],
-];
-const ICE_CAP = `M 880 600 L 880 900${smooth(EDGE)} L 320 600 Z`;
-const RIBS = [
-  "M 548 820 C 540 880, 530 930, 524 985 L 548 975 C 552 920, 556 870, 548 820 Z",
-  "M 676 840 C 682 900, 690 940, 700 990 L 676 986 C 672 930, 670 880, 676 840 Z",
-  "M 452 900 C 446 930, 440 960, 436 995 L 458 985 C 460 955, 458 925, 452 900 Z",
-  "M 742 900 C 748 925, 756 950, 760 985 L 744 980 C 742 955, 740 925, 742 900 Z",
-];
-const ICE_ALL = [ICE_CAP];
+const Credit: React.FC<{ text: string }> = ({ text }) => (
+  <div style={{ position: "absolute", left: 70, bottom: 110, maxWidth: 900, fontFamily: BODY, fontWeight: 500, fontSize: 24, lineHeight: 1.3, color: "rgba(255,241,226,0.9)", textShadow: "0 2px 10px rgba(20,8,26,0.9), 0 0 2px rgba(20,8,26,1)" }}>{text}</div>
+);
 
-// Slow camera over the diagram: [frame, scale, originX, originY].
-const CAM: [number, number, number, number][] = [
-  [0, 1.0, 600, 900],
-  [T.ice - 6, 1.05, 600, 900],
-  [T.ice + 14, 1.22, 600, 820],
-  [T.climb - 4, 1.26, 600, 820],
-  [T.climb + 16, 1.0, 600, 900],
-  [T.q, 1.03, 600, 900],
-  [T.permit + 14, 1.06, 600, 950],
-  [T.thousands - 4, 1.08, 600, 950],
-  [T.thousands + 16, 1.22, 600, 380],
-  [T.ask - 4, 1.25, 600, 380],
-  [T.ask + 16, 1.0, 600, 1150],
-  [T.end, 1.02, 600, 1150],
-];
-const camAt = (f: number) => {
-  const ks = CAM.map((k) => k[0]);
-  return {
-    s: interpolate(f, ks, CAM.map((k) => k[1]), ease),
-    ox: interpolate(f, ks, CAM.map((k) => k[2]), ease),
-    oy: interpolate(f, ks, CAM.map((k) => k[3]), ease),
-  };
-};
-
-const Mountain: React.FC = () => {
+// A photo cover-fit to height 1920, panned by `x`, slowly zoomed about `origin`, 12-frame (~0.4 s) crossfades.
+const Photo: React.FC<{ src: string; w: number; h: number; x: number; from: number; to: number; zoom: [number, number]; origin: string; credit: string; children?: React.ReactNode }> = ({ src, w, h, x, from, to, zoom, origin, credit, children }) => {
   const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const { s, ox, oy } = camAt(f);
-  const rise = spring({ frame: f, fps, config: { damping: 18, stiffness: 90, mass: 0.9 } });
-  const iceGlow = interpolate(f, [T.ice, T.ice + 10, T.climb - 6, T.climb + 6], [0, 1, 1, 0], clamp);
-  const iceGlow2 = interpolate(f, [T.permit, T.permit + 10, T.fee - 4, T.fee + 8], [0, 1, 1, 0], clamp);
-  const dim = interpolate(f, [T.no - 2, T.no + 4, T.permit + 2, T.permit + 10], [0, 0.55, 0.55, 0], clamp);
-  // Summit tag (height)
-  const tagOp = fadeWin(f, T.n14k - 4, T.ice + 4, 8);
-  const count = Math.round(interpolate(f, [T.n14k - 4, T.n14k + 26], [0, 14410], { ...clamp, easing: Easing.out(Easing.cubic) }));
-  // 9,000+ ft bracket
-  const brOp = fadeWin(f, T.n9k - 8, T.rope + 6, 8);
-  const brP = interpolate(f, [T.n9k - 8, T.n9k + 18], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const yLow = yAt(14410 - 9000);
-  // ~10,000 ft permit line
-  const lineOp = fadeWin(f, T.permit + 4, T.thousands + 2, 10);
-  const lineP = interpolate(f, [T.permit + 4, T.permit + 24], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const y10 = yAt(10000);
-  // Summit flag
-  const flag = spring({ frame: f - (T.thousands + 6), fps, config: { damping: 11, stiffness: 180, mass: 0.6 } });
-  const flagOp = f >= T.thousands + 6 ? 1 : 0;
+  if (f < from - 1 || f >= to) return null;
+  const sc = 1920 / h;
+  const z = interpolate(f, [from, to], zoom, clamp);
+  const op = Math.min(from === 0 ? 1 : interpolate(f, [from, from + 15], [0, 1], clamp), interpolate(f, [to - 15, to], [1, 0], clamp));
   return (
-    <AbsoluteFill style={{ background: `linear-gradient(180deg, #1c0f24 0%, ${C.plum} 45%, ${C.sub} 100%)` }}>
-      <Topo opacity={0.45} />
-      <AbsoluteFill style={{ transform: `scale(${s.toFixed(4)})`, transformOrigin: `${ox.toFixed(1)}px ${oy.toFixed(1)}px` }}>
-        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-          <defs>
-            <clipPath id="cone">
-              <path d={CONE} />
-            </clipPath>
-            <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stopColor="#6b4a63" />
-              <stop offset="0.55" stopColor="#4a2840" />
-              <stop offset="1" stopColor="#2f1a35" />
-            </linearGradient>
-            <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stopColor="#ffffff" />
-              <stop offset="0.6" stopColor="#e3ecf4" />
-              <stop offset="1" stopColor="#b9cbe0" />
-            </linearGradient>
-          </defs>
-          <g transform={`translate(0 ${((1 - rise) * 420).toFixed(1)})`}>
-            {/* foothills */}
-            <path d="M -40 1500 C 160 1380, 300 1400, 420 1440 C 560 1360, 760 1380, 1120 1460 L 1120 1920 L -40 1920 Z" fill="#1f1029" />
-            <path d={CONE} fill="url(#rock)" />
-            <g clipPath="url(#cone)">
-              <path d="M 600 600 L 1120 1440 L 1120 600 Z" fill="rgba(10,4,16,0.28)" />
-              {ICE_ALL.map((d, i) => (
-                <path key={`g${i}`} d={d} fill="none" stroke={C.gold} strokeWidth={14} strokeLinejoin="round" opacity={Math.max(iceGlow, iceGlow2)} />
-              ))}
-              {ICE_ALL.map((d, i) => (
-                <path key={`i${i}`} d={d} fill="url(#ice)" />
-              ))}
-              {RIBS.map((d, i) => (
-                <path key={`r${i}`} d={d} fill="#5a3a55" />
-              ))}
-              <path d="M 600 600 L 1120 1440 L 1120 600 Z" fill="rgba(60,40,90,0.16)" />
-            </g>
-            <path d="M -40 1560 C 200 1470, 420 1500, 600 1540 C 780 1480, 940 1500, 1120 1560 L 1120 1920 L -40 1920 Z" fill="#160a1d" />
-            {/* height tag */}
-            <g opacity={tagOp}>
-              <line x1={180} x2={1000} y1={SUMMIT[1] - 2} y2={SUMMIT[1] - 2} stroke={C.cream} strokeWidth={3} strokeDasharray="14 12" opacity={0.7} />
-              <circle cx={SUMMIT[0]} cy={SUMMIT[1] - 2} r={10} fill={C.cream} stroke={C.gold} strokeWidth={4} />
-            </g>
-            {/* 9,000+ ft bracket on the right */}
-            <g opacity={brOp}>
-              <line x1={900} x2={900} y1={yLow} y2={yLow - (yLow - SUMMIT[1]) * brP} stroke={C.gold} strokeWidth={8} strokeLinecap="round" />
-              <line x1={870} x2={930} y1={yLow} y2={yLow} stroke={C.gold} strokeWidth={8} strokeLinecap="round" />
-              <line x1={870} x2={930} y1={SUMMIT[1]} y2={SUMMIT[1]} stroke={C.gold} strokeWidth={8} strokeLinecap="round" opacity={brP > 0.97 ? 1 : 0} />
-              <polygon points={`900,${SUMMIT[1] - 6} 884,${SUMMIT[1] + 24} 916,${SUMMIT[1] + 24}`} fill={C.gold} opacity={brP > 0.97 ? 1 : 0} />
-            </g>
-            {/* ~10,000 ft line (permit) */}
-            <g opacity={lineOp}>
-              <line x1={90} x2={90 + 900 * lineP} y1={y10} y2={y10} stroke={C.gold} strokeWidth={6} strokeDasharray="22 14" />
-            </g>
-            {/* summit flag */}
-            <g opacity={flagOp} transform={`translate(${SUMMIT[0]} ${SUMMIT[1] - 4}) scale(${flag.toFixed(3)})`}>
-              <line x1={0} y1={0} x2={0} y2={-120} stroke={C.cream} strokeWidth={7} strokeLinecap="round" />
-              <path d="M 3 -118 L 82 -96 L 3 -72 Z" fill={C.gold} />
-            </g>
-          </g>
-        </svg>
-      </AbsoluteFill>
-      <AbsoluteFill style={{ backgroundColor: "#0e0613", opacity: dim }} />
-      {/* labels drawn outside the camera so they stay sharp and inside the safe zone */}
-      {tagOp > 0 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 560, opacity: tagOp, display: "flex", justifyContent: "center" }}>
-          <div style={{ ...UP, transform: "translateY(-100%)", backgroundColor: "rgba(20,8,26,0.88)", borderRadius: 16, padding: "6px 26px", fontSize: 64, color: C.gold }}>
-            {count.toLocaleString("en-US")} ft
-          </div>
-        </div>
-      ) : null}
-      {brOp > 0 ? (
-        <div style={{ position: "absolute", right: 170, top: (SUMMIT[1] + yLow) / 2 - 60, opacity: brOp * (brP > 0.6 ? 1 : 0), ...UP, textAlign: "right", backgroundColor: "rgba(20,8,26,0.85)", borderRadius: 14, padding: "6px 20px" }}>
-          <div style={{ fontSize: 60, color: C.gold, lineHeight: 1 }}>9,000+ ft</div>
-          <div style={{ fontSize: 34, color: C.cream, fontWeight: 600 }}>of climbing</div>
-        </div>
-      ) : null}
-      {lineOp > 0 ? (
-        <div style={{ position: "absolute", left: 90, top: (() => { const { s: cs, oy: coy } = camAt(f); return coy + (y10 - coy) * cs - 78; })(), opacity: lineOp * lineP, ...UP, textAlign: "left", fontSize: 42, color: C.gold, backgroundColor: "rgba(20,8,26,0.85)", borderRadius: 12, padding: "4px 16px" }}>
-          ~10,000 ft · high camps
-        </div>
-      ) : null}
+    <AbsoluteFill style={{ opacity: op }}>
+      <div style={{ position: "absolute", left: -x, top: 0, width: w * sc, height: 1920, transform: `scale(${z})`, transformOrigin: origin }}>
+        <Img src={staticFile(src)} style={{ width: "100%", height: "100%" }} />
+        {children}
+      </div>
     </AbsoluteFill>
   );
 };
 
-// "You need rope skills to cross the ice": a roped team of three (simple icons) walking across glacier ice past cracks.
-const Climber: React.FC<{ x: number; y: number; step: number }> = ({ x, y, step }) => {
-  const sw = Math.sin(step) * 12;
-  return (
-    <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}>
-      <line x1={-4} y1={-40} x2={-8 - sw} y2={8} stroke={C.plum} strokeWidth={14} strokeLinecap="round" />
-      <line x1={4} y1={-40} x2={8 + sw} y2={8} stroke={C.plum} strokeWidth={14} strokeLinecap="round" />
-      <rect x={-22} y={-112} width={44} height={78} rx={18} fill={C.plum} />
-      <rect x={-30} y={-108} width={18} height={56} rx={8} fill={C.amber} />
-      <circle cx={0} cy={-136} r={21} fill={C.plum} />
-      <line x1={22} y1={-100} x2={40} y2={-20} stroke={C.sub} strokeWidth={6} strokeLinecap="round" />
-    </g>
-  );
-};
-
-const RopeScene: React.FC<{ from: number; to: number }> = ({ from, to }) => {
+// For a small photo (960 px): blurred copy behind, the photo itself full width in the middle.
+const Framed: React.FC<{ src: string; w: number; h: number; from: number; to: number; credit: string; label: string }> = ({ src, w, h, from, to, credit, label }) => {
   const f = useCurrentFrame();
   if (f < from - 1 || f >= to) return null;
-  const op = fadeWin(f, from, to, 12);
-  const lf = f - from;
-  const xs = [0, 1, 2].map((i) => interpolate(lf, [0, to - from], [300 - i * 230, 860 - i * 230]));
-  const yOf = (x: number) => 1180 + Math.sin(x / 140) * 18;
-  const pts = xs.map((x) => [x, yOf(x) - 70] as [number, number]);
-  const rope = (a: [number, number], b: [number, number]) => `M ${a[0].toFixed(1)} ${a[1].toFixed(1)} Q ${((a[0] + b[0]) / 2).toFixed(1)} ${(Math.max(a[1], b[1]) + 46).toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`;
-  const z = interpolate(f, [from, to], [1.0, 1.06], clamp);
+  const op = Math.min(interpolate(f, [from, from + 15], [0, 1], clamp), interpolate(f, [to - 15, to], [1, 0], clamp));
+  const z = interpolate(f, [from, to], [1.0, 1.07], clamp);
+  const fh = 1150, fw = (w / h) * fh, left = 540 - 0.66 * fw;
   return (
-    <AbsoluteFill style={{ opacity: op }}>
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, #1c0f24 0%, ${C.plum} 40%, #6f6a8c 100%)` }} />
-      <Topo opacity={0.35} />
-      <AbsoluteFill style={{ transform: `scale(${z.toFixed(4)})`, transformOrigin: "50% 70%" }}>
-        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-          <defs>
-            <linearGradient id="ice2" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#f4f8fb" />
-              <stop offset="1" stopColor="#b6c7da" />
-            </linearGradient>
-          </defs>
-          <path d="M -60 980 C 200 940, 420 1000, 620 960 C 800 925, 960 950, 1140 930 L 1140 1920 L -60 1920 Z" fill="url(#ice2)" />
-          {/* cracks in the ice below the team */}
-          <path d="M -40 1330 L 120 1300 L 240 1345 L 380 1310 L 520 1352 L 660 1318 L 800 1360 L 940 1322 L 1120 1350 L 1120 1386 L 940 1350 L 800 1392 L 660 1352 L 520 1388 L 380 1344 L 240 1378 L 120 1334 L -40 1364 Z" fill="#2c3552" />
-          <path d="M 80 1500 L 220 1476 L 330 1512 L 450 1484 L 450 1500 L 330 1530 L 220 1494 L 80 1518 Z" fill="#3a4766" />
-          <path d="M 640 1560 L 760 1532 L 880 1566 L 1000 1540 L 1000 1556 L 880 1584 L 760 1550 L 640 1576 Z" fill="#3a4766" />
-          {/* rope */}
-          <path d={rope(pts[2], pts[1])} fill="none" stroke={C.gold} strokeWidth={7} strokeLinecap="round" />
-          <path d={rope(pts[1], pts[0])} fill="none" stroke={C.gold} strokeWidth={7} strokeLinecap="round" />
-          {xs.map((x, i) => (
-            <Climber key={i} x={x} y={yOf(x)} step={lf / 3.2 + i * 1.7} />
-          ))}
-        </svg>
-      </AbsoluteFill>
+    <AbsoluteFill style={{ opacity: op, backgroundColor: C.plum }}>
+      <Img src={staticFile(src)} style={{ position: "absolute", left: -900, top: -40, width: 2880, height: 2000, objectFit: "cover", filter: "blur(28px) brightness(0.55)" }} />
+      <div style={{ position: "absolute", left: 0, top: 330, width: 1080, height: fh, overflow: "hidden" }}>
+        <Img src={staticFile(src)} style={{ position: "absolute", left, top: 0, width: fw, height: fh, transform: `scale(${z})`, transformOrigin: "66% 50%" }} />
+      </div>
+      <div style={{ position: "absolute", left: 0, width: 1080, top: 250, ...UP, fontSize: 34, color: C.cream, letterSpacing: "0.08em", textShadow: SH }}>{label}</div>
     </AbsoluteFill>
   );
 };
@@ -264,25 +85,46 @@ const Text: React.FC<{ from: number; to: number; top?: number; bottom?: number; 
   );
 };
 
-const Credit: React.FC<{ from: number; to: number; text: string }> = ({ from, to, text }) => {
+// A label card with a gold leader line to a point (coordinates in the photo's 1920-tall layout).
+const Label: React.FC<{ at: number; x: number; y: number; dx: number; dy: number; text: string; sub?: string; w: number }> = ({ at, x, y, dx, dy, text, sub, w }) => {
   const f = useCurrentFrame();
-  if (f < from || f >= to) return null;
+  const { fps } = useVideoConfig();
+  if (f < at) return null;
+  const s = spring({ frame: f - at, fps, config: { damping: 13, stiffness: 200, mass: 0.6 } });
   return (
-    <div style={{ position: "absolute", left: 70, bottom: 120, maxWidth: 860, opacity: from === 0 ? 1 : fadeWin(f, from, to, 10), fontFamily: BODY, fontWeight: 500, fontSize: 25, lineHeight: 1.3, color: "rgba(255,241,226,0.95)", textShadow: "0 2px 8px rgba(20,8,26,1), 0 0 2px rgba(20,8,26,1)" }}>
-      {text}
-    </div>
+    <>
+      <svg width={w} height={1920} viewBox={`0 0 ${w} 1920`} style={{ position: "absolute", left: 0, top: 0, opacity: s }}>
+        <line x1={x} y1={y} x2={x + dx} y2={y + dy} stroke={C.gold} strokeWidth={5} />
+        <circle cx={x} cy={y} r={12} fill={C.cream} stroke={C.gold} strokeWidth={5} />
+      </svg>
+      <div style={{ position: "absolute", left: x + dx, top: y + dy, transform: `translate(-50%, -50%) scale(${s.toFixed(3)})`, ...UP, whiteSpace: "nowrap", backgroundColor: "rgba(20,8,26,0.85)", borderRadius: 18, padding: "10px 26px" }}>
+        <div style={{ fontSize: 50, color: C.gold }}>{text}</div>
+        {sub ? <div style={{ fontSize: 36, color: C.cream }}>{sub}</div> : null}
+      </div>
+    </>
   );
 };
+
+const Shade: React.FC<{ where: "top" | "bottom" }> = ({ where }) => (
+  <AbsoluteFill
+    style={{
+      background:
+        where === "top"
+          ? "linear-gradient(180deg, rgba(20,8,26,0.6) 0%, rgba(20,8,26,0.15) 28%, rgba(20,8,26,0) 40%)"
+          : "linear-gradient(0deg, rgba(20,8,26,0.8) 0%, rgba(20,8,26,0.4) 28%, rgba(20,8,26,0) 46%)",
+    }}
+  />
+);
 
 const YesNo: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  if (f < T.yes - 8 || f >= T.end) return null;
-  const a = spring({ frame: f - (T.yes - 8), fps, config: { damping: 10, stiffness: 200, mass: 0.6 } });
-  const b = spring({ frame: f - (T.yes - 2), fps, config: { damping: 10, stiffness: 200, mass: 0.6 } });
+  if (f < T.yes - 4 || f >= T.end) return null;
+  const a = spring({ frame: f - (T.yes - 4), fps, config: { damping: 10, stiffness: 200, mass: 0.6 } });
+  const b = spring({ frame: f - (T.yes + 4), fps, config: { damping: 10, stiffness: 200, mass: 0.6 } });
   const pill: React.CSSProperties = { ...UP, fontSize: 96, borderRadius: 999, padding: "10px 64px", lineHeight: 1 };
   return (
-    <AbsoluteFill style={{ opacity: fadeOutAt(f, T.end), flexDirection: "row", alignItems: "flex-start", justifyContent: "center", gap: 48, paddingTop: 1180 }}>
+    <AbsoluteFill style={{ opacity: fadeOutAt(f, T.end), flexDirection: "row", alignItems: "flex-start", justifyContent: "center", gap: 48, paddingTop: 1330 }}>
       <div style={{ ...pill, backgroundColor: C.gold, color: C.plum, transform: `scale(${a.toFixed(3)})` }}>Yes</div>
       <div style={{ ...pill, backgroundColor: C.cream, color: C.plum, transform: `scale(${b.toFixed(3)})` }}>No</div>
     </AbsoluteFill>
@@ -318,114 +160,142 @@ const EndCard: React.FC = () => {
   );
 };
 
-const DIAGRAM = "Diagram (shape simplified) · Facts: National Park Service";
+export const RW_PHOTOS = {
+  LAKE: { src: "rw/rainier-lake.jpg", w: 2400, h: 1800, credit: "Photo: Mount Rainier from the Tatoosh Range, 2006 · NPS, Wikimedia Commons (public domain)" },
+  ALTA: { src: "rw/rainier-altavista.jpg", w: 2400, h: 1800, credit: "Photo: Mount Rainier and the Nisqually Glacier from Alta Vista, 2004 · NPS, Wikimedia Commons (public domain)" },
+  INGRAHAM: { src: "rw/rainier-ingraham.jpg", w: 1968, h: 1293, credit: "Photo: Ingraham Glacier and Cathedral Rocks, year unknown · Loren Lane / NPS, Wikimedia Commons (public domain)" },
+  ROPE: { src: "rw/rainier-emmonsroute.jpg", w: 960, h: 638, credit: "Photo: climbers on the Emmons Glacier route, 2012 · NPS, Wikimedia Commons (CC BY 2.0)" },
+  MUIR: { src: "rw/rainier-muir1.jpg", w: 2062, h: 1416, credit: "Photo: Camp Muir, year unknown · NPS, Wikimedia Commons (public domain)" },
+  CORRIDOR: { src: "rw/rainier-corridor.jpg", w: 2140, h: 1457, credit: "Photo: the Emmons Glacier, looking up toward the top, 1976 · Loren Lane / NPS, Wikimedia Commons (public domain)" },
+  DOWN: { src: "rw/rainier-climbersB.jpg", w: 2400, h: 1600, credit: "Photo: climbers coming down the Nisqually Glacier, 2014 · Emily Brouwer / NPS, Wikimedia Commons (CC BY 2.0)" },
+  DUSK: { src: "rw/rainier-dusk.jpg", w: 2400, h: 1600, credit: "Photo: Mount Rainier at dusk, from a small plane, 2020 · Caleb Riston, Wikimedia Commons (CC0)" },
+};
 
-export const RainierWYCT: React.FC = () => {
+// Credits drawn above the vignette so they stay readable; each one fades with its photo.
+const Credits: React.FC = () => {
+  const f = useCurrentFrame();
+  const P = RW_PHOTOS;
+  const list: [number, number, string][] = [
+    [0, T.ice + 8, P.LAKE.credit], [T.ice, T.route + 8, P.ALTA.credit], [T.route, T.rope + 8, P.INGRAHAM.credit],
+    [T.rope, T.muir + 8, P.ROPE.credit], [T.muir, T.gain + 8, P.MUIR.credit], [T.gain, T.down + 8, P.CORRIDOR.credit],
+    [T.down, T.ask + 8, P.DOWN.credit], [T.ask, T.end + 8, P.DUSK.credit],
+  ];
+  return (
+    <>
+      {list.map(([a, b, text]) => {
+        if (f < a - 1 || f >= b) return null;
+        const op = Math.min(a === 0 ? 1 : interpolate(f, [a, a + 15], [0, 1], clamp), interpolate(f, [b - 15, b], [1, 0], clamp));
+        return <AbsoluteFill key={text} style={{ opacity: op }}><Credit text={text} /></AbsoluteFill>;
+      })}
+    </>
+  );
+};
+
+export const RainierWYCT2: React.FC = () => {
+  const { LAKE, ALTA, INGRAHAM, ROPE, MUIR, CORRIDOR, DOWN, DUSK } = RW_PHOTOS;
   return (
     <AbsoluteFill style={{ backgroundColor: C.plum }}>
-      <Mountain />
-      <RopeScene from={T.rope - 6} to={T.q + 8} />
-      <Vignette />
+      {/* 0: the whole mountain, hook below the peak */}
+      <Photo {...LAKE} x={600} from={0} to={T.ice + 8} zoom={[1.0, 1.08]} origin="47% 25%" />
+      {/* 1: glacier ice */}
+      <Photo {...ALTA} x={260} from={T.ice} to={T.route + 8} zoom={[1.0, 1.1]} origin="35% 30%" />
+      {/* 2: the popular route: Ingraham Glacier, on the Disappointment Cleaver route */}
+      <Photo {...INGRAHAM} x={700} from={T.route} to={T.rope + 8} zoom={[1.06, 1.16]} origin="50% 50%" />
+      {/* 3: roped climbers */}
+      <Framed {...ROPE} from={T.rope} to={T.muir + 8} label="A rope team on the Emmons Glacier" />
+      {/* 4: Camp Muir */}
+      <Photo {...MUIR} x={1150} from={T.muir} to={T.gain + 8} zoom={[1.03, 1.1]} origin="55% 66%">
+        <Label at={T.muir + 14} x={1627} y={1234} dx={360} dy={-260} text="Camp Muir" w={2796} />
+      </Photo>
+      {/* 5: the long climb */}
+      <Photo {...CORRIDOR} x={700} from={T.gain} to={T.down + 8} zoom={[1.03, 1.09]} origin="50% 40%" />
+      {/* 6: back down */}
+      <Photo {...DOWN} x={1475} from={T.down} to={T.ask + 8} zoom={[1.0, 1.15]} origin="70% 56%" />
+      {/* 7: the question, the whole mountain again */}
+      <Photo {...DUSK} x={930} from={T.ask} to={T.end + 8} zoom={[1.0, 1.06]} origin="51% 40%" />
+      <Shade where="bottom" />
 
-      {/* 0: hook */}
-      <Text from={0} to={T.volcano} top={300}>
-        <div style={{ fontSize: 96, lineHeight: 0.95, color: C.cream, textShadow: SH, width: 900 }}>Would you climb</div>
-        <div style={{ fontSize: 138, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 900 }}>Mount Rainier?</div>
+      <Text from={0} to={T.tall} top={1010}>
+        <div style={{ fontSize: 130, lineHeight: 0.9, color: C.cream, textShadow: SH, width: 980 }}>Would you climb</div>
+        <div style={{ fontSize: 130, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>Mount Rainier?</div>
       </Text>
-      <Text from={6} to={T.volcano} bottom={430}>
-        <Rise delay={8} dist={14} style={{ fontSize: 44, color: C.cream, letterSpacing: "0.14em", textShadow: SH }}>
-          Washington, USA
+      <Text from={T.tall} to={T.ice} top={1010}>
+        <Rise delay={T.tall} dist={18} style={{ fontSize: 56, fontWeight: 600, letterSpacing: "0.14em", color: C.cream, textShadow: SH }}>
+          A volcano
+        </Rise>
+        <Slam delay={T.tall + 30} style={{ fontSize: 170, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
+          14,410 ft
+        </Slam>
+        <Rise delay={T.tall + 34} dist={20} style={{ marginTop: 10, fontSize: 60, color: C.cream, textShadow: SH }}>
+          tall
         </Rise>
       </Text>
-      {/* 1: a volcano, 14,410 ft */}
-      <Text from={T.volcano} to={T.ice} top={250}>
-        <Slam delay={T.volcano + 2} style={{ fontSize: 170, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          A volcano
-        </Slam>
-      </Text>
-      {/* 2: most glacier ice in the lower 48 */}
-      <Text from={T.ice} to={T.climb} top={250}>
-        <Slam delay={T.ice + 2} style={{ fontSize: 150, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
+      <Text from={T.ice} to={T.route} bottom={300}>
+        <Rise delay={T.ice + 4} dist={18} style={{ fontSize: 52, fontWeight: 600, letterSpacing: "0.1em", color: C.cream, textShadow: SH }}>
+          Of any peak in the lower 48
+        </Rise>
+        <Slam delay={T.ice + 30} style={{ fontSize: 130, lineHeight: 0.92, color: C.gold, textShadow: SH, width: 980 }}>
           Most glacier ice
         </Slam>
-        <Rise delay={T.ice + 10} dist={18} style={{ marginTop: 10, fontSize: 64, color: C.cream, textShadow: SH }}>
-          of any peak in the lower 48
+      </Text>
+      <Text from={T.route} to={T.rope} bottom={300}>
+        <Rise delay={T.route} dist={18} style={{ fontSize: 52, fontWeight: 600, letterSpacing: "0.12em", color: C.cream, textShadow: SH }}>
+          Most popular route
+        </Rise>
+        <Slam delay={T.dc} style={{ fontSize: 112, lineHeight: 0.92, color: C.gold, textShadow: SH, width: 980 }}>
+          Disappointment Cleaver
+        </Slam>
+        <Rise delay={T.dc + 8} dist={14} style={{ marginTop: 16, fontSize: 40, color: C.cream, textShadow: SH, letterSpacing: "0.06em" }}>
+          Photo: Ingraham Glacier, on this route
         </Rise>
       </Text>
-      {/* 3: 9,000+ ft of climbing */}
-      <Text from={T.climb} to={T.rope} top={250}>
-        <Rise delay={T.climb} dist={18} style={{ fontSize: 72, fontWeight: 600, letterSpacing: "0.08em", color: C.cream, textShadow: SH }}>
+      <Text from={T.muir} to={T.gain} top={250}>
+        <Rise delay={T.muir} dist={18} style={{ fontSize: 56, fontWeight: 600, letterSpacing: "0.12em", color: C.cream, textShadow: SH }}>
+          High camp
+        </Rise>
+        <Slam delay={T.muirNum} style={{ fontSize: 150, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
+          10,000+ ft
+        </Slam>
+        <Rise delay={T.muirNum + 4} dist={18} style={{ marginTop: 10, fontSize: 60, color: C.cream, textShadow: SH }}>
+          up
+        </Rise>
+      </Text>
+      <Text from={T.rope} to={T.muir} bottom={300}>
+        <Slam delay={T.rope + 6} style={{ fontSize: 130, lineHeight: 0.92, color: C.gold, textShadow: SH, width: 980 }}>
+          Rope teams
+        </Slam>
+        <Rise delay={T.rope + 12} dist={18} style={{ marginTop: 10, fontSize: 60, color: C.cream, textShadow: SH }}>
+          cross the ice
+        </Rise>
+      </Text>
+      <Text from={T.gain} to={T.down} bottom={300}>
+        <Rise delay={T.gain} dist={18} style={{ fontSize: 56, fontWeight: 600, letterSpacing: "0.12em", color: C.cream, textShadow: SH }}>
           To reach the top
         </Rise>
-        <Slam delay={T.n9k - 4} style={{ fontSize: 170, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
+        <Slam delay={T.gainNum} style={{ fontSize: 150, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
           9,000+ ft
         </Slam>
+        <Rise delay={T.gainNum + 4} dist={20} style={{ marginTop: 10, fontSize: 60, color: C.cream, textShadow: SH }}>
+          of climbing
+        </Rise>
       </Text>
-      {/* 4: rope skills */}
-      <Text from={T.rope} to={T.q} top={250}>
-        <Slam delay={T.rope + 4} style={{ fontSize: 170, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          Rope skills
+      <Text from={T.down} to={T.ask} bottom={300}>
+        <Slam delay={T.down + 4} style={{ fontSize: 120, lineHeight: 0.92, color: C.cream, textShadow: SH, width: 980 }}>
+          Then climb
         </Slam>
-        <Rise delay={T.rope + 10} dist={18} style={{ marginTop: 10, fontSize: 64, color: C.cream, textShadow: SH }}>
-          to cross the ice
-        </Rise>
-      </Text>
-      {/* 5: head fake */}
-      <Text from={T.q} to={T.permit} top={250}>
-        <Rise delay={T.q} dist={18} style={{ fontSize: 110, lineHeight: 0.95, color: C.cream, textShadow: SH, width: 980 }}>
-          Just show up
-        </Rise>
-        <Rise delay={T.q + 4} dist={18} style={{ fontSize: 110, lineHeight: 0.95, color: C.cream, textShadow: SH, width: 980 }}>
-          and climb?
-        </Rise>
-      </Text>
-      <Text from={T.no} to={T.permit + 2} top={600}>
-        <Slam delay={T.no} style={{ fontSize: 230, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          No.
+        <Slam delay={T.down + 10} style={{ fontSize: 120, lineHeight: 0.92, color: C.gold, textShadow: SH, width: 980 }}>
+          back down
         </Slam>
       </Text>
-      {/* 6: permit */}
-      <Text from={T.permit + 2} to={T.fee} top={250}>
-        <Slam delay={T.permit + 2} style={{ fontSize: 140, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          Climbing permit
-        </Slam>
-        <Rise delay={T.permit + 8} dist={18} style={{ marginTop: 12, fontSize: 56, color: C.cream, textShadow: SH, width: 940, lineHeight: 1.05 }}>
-          on any glacier or above ~10,000 ft
-        </Rise>
-      </Text>
-      {/* 7: fee */}
-      <Text from={T.fee} to={T.thousands} top={250}>
-        <Rise delay={T.fee} dist={18} style={{ fontSize: 64, fontWeight: 600, letterSpacing: "0.1em", color: C.cream, textShadow: SH }}>
-          In 2026, each climber pays
-        </Rise>
-        <Slam delay={T.n82 - 4} style={{ fontSize: 200, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          $82
-        </Slam>
-        <Rise delay={T.n82 + 4} dist={18} style={{ marginTop: 6, fontSize: 52, color: C.cream, textShadow: SH }}>
-          per climb
-        </Rise>
-      </Text>
-      {/* 8: thousands make it */}
-      <Text from={T.thousands} to={T.ask} top={250}>
-        <Slam delay={T.thousands + 2} style={{ fontSize: 160, lineHeight: 0.9, color: C.gold, textShadow: SH, width: 980 }}>
-          Thousands
-        </Slam>
-        <Rise delay={T.thousands + 8} dist={18} style={{ marginTop: 10, fontSize: 64, color: C.cream, textShadow: SH }}>
-          reach the top every year
-        </Rise>
-      </Text>
-      {/* 9: the question */}
-      <Text from={T.ask} to={T.end} top={240}>
-        <Slam delay={T.ask + 2} style={{ fontSize: 170, lineHeight: 0.9, color: C.cream, textShadow: SH, width: 980 }}>
+      <Text from={T.ask} to={T.end} top={1060}>
+        <Slam delay={T.ask} style={{ fontSize: 170, lineHeight: 0.9, color: C.cream, textShadow: SH, width: 980 }}>
           Would you?
         </Slam>
-        <Rise delay={T.ask + 10} dist={18} style={{ marginTop: 14, fontSize: 60, color: C.gold, textShadow: SH }}>
-          Tell us in the comments
-        </Rise>
       </Text>
       <YesNo />
+      <Vignette />
       <Grain />
-      <Credit from={0} to={T.end} text={DIAGRAM} />
+      <Credits />
       <EndCard />
     </AbsoluteFill>
   );
