@@ -690,5 +690,45 @@
     },
     "facebook": "Reel posted by hand ~12:40 PM ET, AI label on, Share to Instagram off",
     "note": "Extra video (Bryce, Dec 16: character story for signups). Comment-to-DM CTA: 'Follow, then comment BILLY'; Bryce DMs the free calendar link by hand. Approved 12:34 PM ET ('Ok post on all locations including Facebook')."
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "slug": "yosemite-bear-canisters",
+    "video": "videos/2026-12/2026-12-17-yosemite-bear-canisters.mp4",
+    "video_youtube": "videos/2026-12/2026-12-17-yosemite-bear-canisters-yt.mp4",
+    "buffer_post_ids": [
+      "6b2417cf5a8ac9a08dc69fbc",
+      "6b2417cf917ccef3f2e348f7",
+      "6b2417d06bf7ea72c23ae1a9"
+    ],
+    "scheduled": "2026-12-17T12:26:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b2417cf5a8ac9a08dc69fbc",
+        "dueAt": "2026-12-17T12:26:00-05:00",
+        "type": "reel",
+        "isAiGenerated": true,
+        "thumbnailOffset": 3000,
+        "asset": "6b2417b4a168f8903ea3abea"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b2417cf917ccef3f2e348f7",
+        "dueAt": "2026-12-17T12:26:00-05:00",
+        "isAiGenerated": true,
+        "isBrandOrganic": true,
+        "thumbnailOffset": 3000,
+        "asset": "6b2417b4a168f8903ea3abea"
+      },
+      "youtube": {
+        "buffer_post_id": "6b2417d06bf7ea72c23ae1a9",
+        "dueAt": "2026-12-17T12:26:00-05:00",
+        "type": "short",
+        "isAiGenerated": true,
+        "asset": "6b2417b61bb9141716b2650b"
+      }
+    },
+    "approved": "Bryce in the run chat: \"Sure post\" at about 12:11 PM ET (after the 9 AM slot), scheduled 15 minutes later",
+    "facebook": "not posted (Facebook isn't a Buffer channel; Reel by hand with the Instagram caption if wanted)"
   }
 }
