@@ -1,7 +1,8 @@
 // "El Capitan's first climb had a deadline: Thanksgiving" (slot 2026-12-18, slug el-capitan-first-ascent). Made by the scheduled run Dec 18, 2026.
 // Register in tools/videos/src/Root.tsx as "ElCap" (yt false) and "ElCapYT" (yt true).
 // Words: sources/2026-12-18-elcap-words.ts and 2026-12-18-elcap-words-yt.ts -> copy to src/stories/elcap-words.ts and elcap-words-yt.ts.
-// No photos: the cloud run couldn't fetch any (USGS/NPS image hosts blocked), so code-drawn diagrams carry the video (Bryce, Nov 25 + Dec 4).
+// v2 (Dec 18, remake in chat): real public-domain photos on the wall beats (USGS 2014 x2, NPS / J.S. Blair 1963); drawings only for the traffic jam,
+// the side view of the last 90 ft and the November 1958 calendar. Same script, voice, word timings and music as v1 (v1 audio track reused).
 // Every drawing is labeled "Drawing, not to scale"; the route line is illustrative only (no official source places it on the wall).
 // STORY LOOP: big question = the climb had a deadline (Thanksgiving): would they make it? Stakes = ~3,000 ft of smooth rock nobody had climbed.
 // Smaller questions answered on the way (why so slow: traffic jam -> off the wall all summer). Head fake: the last 90 ft leans out with
@@ -9,10 +10,10 @@
 // Then the standard CTA (Dec 16): Instagram/TikTok/Facebook "Comment YOSEMITE ...", YouTube "trailbrief.app/free".
 // Facts: Harding's own account (American Alpine Journal, 1959) + NPS (see videos/2026-12/2026-12-18-el-capitan-first-ascent.facts.md).
 import React from "react";
-import { AbsoluteFill, interpolate, interpolateColors, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, staticFile, interpolate, interpolateColors, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { BODY, C, COND, Grain, LogoMark, Rise, Slam, Vignette, clamp } from "../brand";
 import { Backdrop, SH } from "./cards";
-import { Captions, fr, partial, pointAt, Pt } from "./story-kit";
+import { Captions, fr, pointAt, Pt } from "./story-kit";
 import { ELCAP_WORDS } from "./elcap-words";
 import { ELCAP_WORDS_YT } from "./elcap-words-yt";
 
@@ -68,8 +69,6 @@ const fade = (f: number, from: number, to: number, n = N) =>
   Math.min(from <= 0 ? 1 : interpolate(f, [from, from + n], [0, 1], clamp), interpolate(f, [to - n, to], [1, 0], clamp));
 const pop = (f: number, at: number) => interpolate(f, [at, at + 5, at + 9], [0, 1.18, 1], clamp);
 const RED = "#FF6B5B";
-const ROCK_L = "#B9A9A3"; // sunlit granite (left face)
-const ROCK_R = "#7D6C72"; // shaded granite (right face)
 
 const Stamp: React.FC<{ at: number; text: string; color?: string; rot?: number; size?: number }> = ({ at, text, color = RED, rot = -9, size = 150 }) => {
   const f = useCurrentFrame();
@@ -123,85 +122,25 @@ const Note: React.FC<{ text: string; top?: number }> = ({ text, top = 1412 }) =>
   <div style={{ position: "absolute", left: 70, top, fontFamily: BODY, fontWeight: 500, fontSize: 24, color: "rgba(255,241,226,0.75)" }}>{text}</div>
 );
 
-// ---------- The wall, front view (drawing, not to scale) ----------
-// Illustrative route line up the wall (no official source places the route; drawn only to show progress).
-const ROUTE: Pt[] = [
-  [548, 1262], [552, 1180], [538, 1100], [556, 1010], [546, 930], [560, 850], [552, 770], [562, 690], [556, 620], [560, 566],
-];
-const WALL = "M 20 1290 L 110 990 C 140 830 185 705 255 645 C 335 592 445 566 560 560 C 680 556 800 584 880 648 C 945 700 985 820 1015 1000 L 1060 1290 Z";
-const RIGHT_FACE = "M 560 560 C 680 556 800 584 880 648 C 945 700 985 820 1015 1000 L 1060 1290 L 548 1290 C 560 1100 545 900 562 760 C 568 680 556 610 560 560 Z";
-
-const Streaks: React.FC = () => (
-  <g opacity={0.35}>
-    {Array.from({ length: 26 }).map((_, i) => {
-      const x = 130 + random(`sx${i}`) * 860;
-      const y0 = 600 + random(`sy${i}`) * 300;
-      const len = 180 + random(`sl${i}`) * 420;
-      return <line key={i} x1={x} y1={y0} x2={x + (random(`sd${i}`) - 0.5) * 30} y2={Math.min(1280, y0 + len)} stroke="#3A2A3A" strokeWidth={2 + random(`sw${i}`) * 5} strokeLinecap="round" />;
-    })}
-  </g>
-);
-
-const Trees: React.FC<{ y?: number }> = ({ y = 1290 }) => (
-  <g>
-    {Array.from({ length: 30 }).map((_, i) => {
-      const x = -20 + i * 38 + random(`tx${i}`) * 20;
-      const h = 70 + random(`th${i}`) * 70;
-      return <path key={i} d={`M ${x} ${y} L ${x + 22} ${y - h} L ${x + 44} ${y} Z`} fill="#1E2A22" stroke="#121A15" strokeWidth={3} />;
-    })}
-    <rect x={0} y={y - 2} width={1080} height={1920 - y + 2} fill="#1A1420" />
-    <rect x={0} y={y + 70} width={1080} height={1920 - y} fill="#140E1A" />
-  </g>
-);
-
-const FrontWall: React.FC<{ climber: number; climberOpacity: number; routeOpacity: number; ruler: number; dim: number }> = ({ climber, climberOpacity, routeOpacity, ruler, dim }) => {
+// ---------- Photos (v2) ----------
+// A photo placed at (left, top) with size w x h over a blurred copy of itself, slowly zoomed.
+const Photo: React.FC<{ src: string; left: number; top: number; w: number; h: number; from: number; to: number; zoom?: [number, number]; origin?: string; grade?: string }> = ({ src, left, top, w, h, from, to, zoom = [1.0, 1.06], origin = "50% 40%", grade = "saturate(1.05) contrast(1.04)" }) => {
   const f = useCurrentFrame();
-  const [cx, cy] = pointAt(ROUTE, climber);
-  const bob = Math.sin(f * 0.25) * 2;
+  const z = interpolate(f, [from, to], zoom, clamp);
+  const file = staticFile(`library/${src}`);
   return (
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", left: 0, top: 0 }}>
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor={C.plum} />
-          <stop offset="0.55" stopColor="#5A3550" />
-          <stop offset="1" stopColor={C.amber} />
-        </linearGradient>
-        <linearGradient id="rockL" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#D2C4BC" />
-          <stop offset="1" stopColor={ROCK_L} />
-        </linearGradient>
-        <linearGradient id="rockR" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#968690" />
-          <stop offset="1" stopColor={ROCK_R} />
-        </linearGradient>
-      </defs>
-      <rect x={0} y={0} width={1080} height={1920} fill="url(#sky)" />
-      <path d={WALL} fill="url(#rockL)" stroke="#2A1D2A" strokeWidth={6} strokeLinejoin="round" />
-      <path d={RIGHT_FACE} fill="url(#rockR)" />
-      <Streaks />
-      <path d={WALL} fill="none" stroke="#2A1D2A" strokeWidth={6} strokeLinejoin="round" />
-      {/* illustrative route line */}
-      <g opacity={routeOpacity}>
-        <path d={partial(ROUTE, 1)} fill="none" stroke="rgba(20,8,26,0.55)" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={partial(ROUTE, 1)} fill="none" stroke={C.gold} strokeWidth={6} strokeDasharray="18 14" strokeLinecap="round" strokeLinejoin="round" />
-      </g>
-      {/* the climbers (one dot) */}
-      <g opacity={climberOpacity} transform={`translate(${cx.toFixed(1)} ${(cy + bob).toFixed(1)})`}>
-        <circle r={22} fill={RED} stroke={C.cream} strokeWidth={6} />
-      </g>
-      {/* height ruler */}
-      {ruler > 0 ? (
-        <g>
-          <line x1={960} y1={1290} x2={960} y2={1290 - (1290 - 560) * ruler} stroke={C.gold} strokeWidth={8} strokeLinecap="round" />
-          <line x1={935} y1={1290} x2={985} y2={1290} stroke={C.gold} strokeWidth={8} />
-          {ruler >= 1 ? <line x1={935} y1={560} x2={985} y2={560} stroke={C.gold} strokeWidth={8} /> : null}
-        </g>
-      ) : null}
-      <Trees />
-      <rect x={0} y={0} width={1080} height={1920} fill="#14081A" opacity={dim} />
-    </svg>
+    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: C.plum }}>
+      <Img src={file} style={{ position: "absolute", left: -300, top: -200, width: 1680, height: 2320, objectFit: "cover", filter: `${grade} blur(30px) brightness(0.6)` }} />
+      <AbsoluteFill style={{ transform: `scale(${z.toFixed(4)})`, transformOrigin: origin }}>
+        <Img src={file} style={{ position: "absolute", left, top, width: w, height: h, filter: grade }} />
+      </AbsoluteFill>
+    </AbsoluteFill>
   );
 };
+const Credit: React.FC<{ text: string }> = ({ text }) => (
+  <div style={{ position: "absolute", left: 70, top: 1418, fontFamily: BODY, fontWeight: 500, fontSize: 24, color: "rgba(255,241,226,0.85)", textShadow: "0 2px 8px rgba(8,2,12,0.9)" }}>{text}</div>
+);
+const BW = "grayscale(1) contrast(1.12) brightness(0.9)";
 
 // ---------- Traffic jam at the base (drawing) ----------
 const CARS = ["#E9A23B", "#9CC3D8", "#FF6B5B", "#FFF1E2", "#7FB685", "#F7C548", "#C58FD6", "#9CC3D8", "#FF6B5B", "#E9A23B"];
@@ -395,8 +334,7 @@ export const ElCapStory: React.FC<{ yt?: boolean }> = ({ yt = false }) => {
   const f = useCurrentFrame();
   const ctaAt = yt ? YT_CTA : T.cta;
   // front-view wall: hook -> summer (frames 0 .. T.nov+8)
-  const W1 = [0, T.nov + 8];
-  const S1 = [0, T.would + 4];
+    const S1 = [0, T.would + 4];
   const S2 = [T.would - 4, T.their + 4];
   const S3 = [T.their - 6, T.so + 6];
   const S4 = [T.so - 6, T.nov + 8];
@@ -408,42 +346,61 @@ export const ElCapStory: React.FC<{ yt?: boolean }> = ({ yt = false }) => {
   const S8 = [T.at - 4, T.more + 6];
   const S9 = [T.more - 6, ctaAt + 8];
 
-  const climber = interpolate(f, [0, T.would, T.their, T.so], [0, 0.04, 0.16, 0.22], clamp);
-  const climberOpacity = interpolate(f, [T.stay, T.stay + 12], [1, 0], clamp);
-  const routeOpacity = interpolate(f, [T.first, T.first + 12, T.stay, T.stay + 12], [0, 1, 1, 0.35], clamp);
-  const ruler = interpolate(f, [T.about, T.about + 20], [0, 1], clamp) * interpolate(f, [T.their - 6, T.their + 4], [1, 0], clamp);
-  const dim = interpolate(f, [T.their - 6, T.their + 6, T.so - 6, T.so + 6], [0.15, 0.45, 0.45, 0.5], clamp);
-  const zoom = interpolate(f, [0, T.nov], [1.0, 1.07], clamp);
+  // photo beats (v2): hook -> 3,000 ft + crowd -> stay off the wall
+  const P1 = [0, T.would + 4];
+  const P2 = [T.would - 10, T.so + 6];
+  const P3 = [T.so - 8, T.nov + 8];
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.plum }}>
       <Backdrop />
 
-      {/* ---------- Front view of the wall (S1-S4) ---------- */}
-      {f < W1[1] ? (
-        <AbsoluteFill style={{ opacity: fade(f, W1[0], W1[1]), transform: `scale(${zoom.toFixed(4)})`, transformOrigin: "50% 62%" }}>
-          <FrontWall climber={climber} climberOpacity={climberOpacity} routeOpacity={routeOpacity} ruler={ruler} dim={dim} />
-          {f >= T.their - 6 && f < T.so + 6 ? (
-            <AbsoluteFill style={{ opacity: fade(f, T.their - 6, T.so + 6) }}>
-              <Jam at={T.crowd - 10} />
-            </AbsoluteFill>
-          ) : null}
+      {/* ---------- Photos on the wall beats (v2) ---------- */}
+      {/* P1 hook: USGS 2014, west face from Tunnel View; whole formation, top below the headline */}
+      {f < P1[1] ? (
+        <AbsoluteFill style={{ opacity: fade(f, P1[0], P1[1]) }}>
+          <Photo src="elcap-usgs-west-face-2014.jpg" left={-110} top={500} w={2000} h={1500} from={P1[0]} to={P1[1]} zoom={[1.0, 1.05]} origin="40% 45%" />
+          <Credit text="Photo: USGS, 2014 (public domain)" />
         </AbsoluteFill>
       ) : null}
-      {f < W1[1] ? <Note text="Drawing, not to scale · route line for illustration" /> : null}
+      {/* P2 3,000 ft of smooth rock + the crowd: USGS 2014, south side as fog clears (dimmed under the traffic-jam drawing) */}
+      {f >= P2[0] && f < P2[1] ? (
+        <AbsoluteFill style={{ opacity: fade(f, P2[0], P2[1]) }}>
+          <Photo src="elcap-usgs-south-fog-2014.jpg" left={-588} top={0} w={2560} h={1920} from={P2[0]} to={P2[1]} zoom={[1.0, 1.06]} origin="50% 45%" />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(20,8,26,0.82) 0%, rgba(20,8,26,0.6) 30%, rgba(20,8,26,0) 52%)" }} />
+          <AbsoluteFill style={{ backgroundColor: "#14081A", opacity: interpolate(f, [T.their - 6, T.their + 6], [0, 0.55], clamp) }} />
+          {f >= T.their - 6 ? (
+            <AbsoluteFill style={{ opacity: fade(f, T.their - 6, P2[1]) }}>
+              <Jam at={T.crowd - 10} />
+              <Note text="Drawing" top={1370} />
+            </AbsoluteFill>
+          ) : null}
+          <Credit text="Photo: USGS, 2014 (public domain)" />
+        </AbsoluteFill>
+      ) : null}
+      {/* P3 stay off the wall all summer: NPS / J.S. Blair, 1963 */}
+      {f >= P3[0] && f < P3[1] ? (
+        <AbsoluteFill style={{ opacity: fade(f, P3[0], P3[1]) }}>
+          <Photo src="elcap-nps-blair-1963.jpg" left={-30} top={500} w={1140} h={1135} from={P3[0]} to={P3[1]} zoom={[1.0, 1.05]} origin="50% 55%" grade={BW} />
+          <div style={{ position: "absolute", left: 70, top: 540 }}>
+            <Pill at={P3[0] + 8} size={40} dark>Photo: 1963</Pill>
+          </div>
+          <Credit text="Photo: NPS / J.S. Blair, 1963 (public domain)" />
+        </AbsoluteFill>
+      ) : null}
 
       {/* S1 hook */}
       {f < S1[1] ? (
-        <AbsoluteFill style={{ ...UP, opacity: fade(f, S1[0], S1[1]), alignItems: "center", paddingTop: 272 }}>
+        <AbsoluteFill style={{ ...UP, opacity: fade(f, S1[0], S1[1]), alignItems: "center", paddingTop: 262 }}>
           <div style={{ fontSize: 96, lineHeight: 0.95, color: C.cream, textShadow: SH, width: 980 }}>First climb up</div>
           <div style={{ fontSize: 112, lineHeight: 0.95, color: C.gold, textShadow: SH, width: 980 }}>El Capitan's face</div>
-          <div style={{ marginTop: 232 }}>
+          <div style={{ marginTop: 468 }}>
             <Stamp at={T.deadline} text="Deadline" size={130} rot={-7} />
           </div>
           <div style={{ marginTop: 34 }}>
             <Pill at={T.thanks} size={92}>Thanksgiving</Pill>
           </div>
-          <div style={{ position: "absolute", top: 1150, left: 0, right: 0, textAlign: "center", opacity: interpolate(f, [8, 18], [0, 1], clamp) }}>
+          <div style={{ position: "absolute", top: 492, left: 0, right: 0, textAlign: "center", opacity: interpolate(f, [8, 18], [0, 1], clamp) }}>
             <Pill at={10} size={44} dark>El Capitan · Yosemite</Pill>
           </div>
         </AbsoluteFill>
