@@ -32,7 +32,7 @@ Photos: USGS (2014) and NPS / J.S. Blair (1963), public domain. Some scenes are 
 #elcapitan #yosemite #climbinghistory
 
 ## Facebook Reel (by hand)
-Same text as Instagram (the YOSEMITE cut).
+Posted Dec 18 ~12:10 PM ET from the built-in browser (AI label on, Share to Instagram off). Same as Instagram minus the pitons/days lines, and with NO links: the Page has used all 8 of its monthly links (Meta One limit), and even "Recreation.gov" blocked the post, so it reads "Recreation dot gov" and "tap the link in bio".
 
 ## Pinned comment (Bryce, after it posts on Instagram, TikTok, Facebook)
 Free 2027 Permit Cheat Sheet: comment YOSEMITE or tap the link in bio
