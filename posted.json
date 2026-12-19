@@ -730,5 +730,46 @@
     },
     "approved": "Bryce in the run chat: \"Sure post\" at about 12:11 PM ET (after the 9 AM slot), scheduled 15 minutes later",
     "facebook": "not posted (Facebook isn't a Buffer channel; Reel by hand with the Instagram caption if wanted)"
+  },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "slug": "would-you-climb-angels-landing",
+    "video": "videos/2026-12/2026-12-19-would-you-climb-angels-landing.mp4",
+    "video_youtube": "videos/2026-12/2026-12-19-would-you-climb-angels-landing-yt.mp4",
+    "buffer_post_ids": [
+      "6b22e09ec1701d64949ebd3f",
+      "6b22e09e3cd13139e9c68b37",
+      "6b22e09f3cd13139e9c68b39"
+    ],
+    "scheduled": "2026-12-19T09:00:00-05:00",
+    "ai_label": true,
+    "channels": {
+      "instagram": {
+        "buffer_post_id": "6b22e09ec1701d64949ebd3f",
+        "dueAt": "2026-12-19T09:00:00-05:00",
+        "type": "reel",
+        "isAiGenerated": true,
+        "thumbnailOffset": 500,
+        "asset": "6b22e082ff12ba8e2b1ed38f"
+      },
+      "tiktok": {
+        "buffer_post_id": "6b22e09e3cd13139e9c68b37",
+        "dueAt": "2026-12-19T09:00:00-05:00",
+        "isAiGenerated": true,
+        "isBrandOrganic": true,
+        "thumbnailOffset": 500,
+        "asset": "6b22e082ff12ba8e2b1ed38f"
+      },
+      "youtube": {
+        "buffer_post_id": "6b22e09f3cd13139e9c68b39",
+        "dueAt": "2026-12-19T09:00:00-05:00",
+        "type": "short",
+        "isAiGenerated": true,
+        "asset": "6b22e0856165bacaa65027c4"
+      }
+    },
+    "approved": "Bryce in a chat on Dec 16 (\"yes push it\"); scheduled in Buffer that day (see STYLE.md log, 2026-12-16)",
+    "facebook": "Reel scheduled by hand in Business Suite for the same time (STYLE.md log, 2026-12-16)",
+    "note": "Entry added by the Dec 19 scheduled run, which found all three posts already scheduled (read back with get_post: status scheduled, dueAt 14:00Z, AI flag on all three, TikTok isBrandOrganic, cover 500 ms on Instagram and TikTok). Nothing new was made or sent to Buffer."
   }
 }
