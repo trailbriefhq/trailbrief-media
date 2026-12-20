@@ -18,9 +18,11 @@ import { TETON_WORDS_YT } from "./teton-words-yt";
 
 // ---------- photo set (file names in public/library; filled in when Bryce's photos arrive) ----------
 export const PHOTOS = {
-  p1: { src: "teton-p1-opener.jpg", credit: "Photo: NPS (public domain)", label: "Grand Teton · Wyoming", pos: "50% 40%", bw: false },
-  p2: { src: "teton-p2-jackson-1872.jpg", credit: "Photo: W.H. Jackson, 1872 · USGS (public domain)", label: "The Tetons, 1872", pos: "50% 50%", bw: false },
-  p3: { src: "teton-p3-summit-1898.jpg", credit: "Photo: W.O. Owen, 1898 (public domain)", label: "On top, 1898", pos: "50% 50%", bw: false },
+  // p1: NPGallery "Grand Teton Winter" (NPS, 1000x650). p2: USGS jwh00162 "The Three Tetons", W.H. Jackson 1872 (via Commons; ScienceBase refused the browser).
+  // p3: the 1898 summit photo was dropped (its Commons license tag doesn't hold up), so p3 reuses photo 4 as the brief says.
+  p1: { src: "teton-p1-opener.jpg", credit: "Photo: NPS (public domain)", label: "Grand Teton · Wyoming", pos: "100% 50%", bw: false },
+  p2: { src: "teton-p2-jackson-1872.jpg", credit: "Photo: W.H. Jackson, 1872 · USGS (public domain)", label: "The Tetons, 1872", pos: "50% 11%", bw: true },
+  p3: { src: "teton-p4-cahalane-1949.jpg", credit: "Photo: NPS / Victor H. Cahalane, 1949 (public domain)", label: "Grand Teton · photo: 1949", pos: "47% 40%", bw: true },
   p4: { src: "teton-p4-cahalane-1949.jpg", credit: "Photo: NPS / Victor H. Cahalane, 1949 (public domain)", label: "Grand Teton · photo: 1949", pos: "50% 40%", bw: true },
 };
 
@@ -246,7 +248,7 @@ const CtaCard: React.FC<{ yt: boolean }> = ({ yt }) => {
         </Rise>
         {yt ? (
           <>
-            <Rise delay={at + 4} dist={14} style={{ marginTop: 30, fontSize: 58, color: C.cream, letterSpacing: "0.04em", width: 960 }}>
+            <Rise delay={at + 4} dist={14} style={{ marginTop: 30, fontSize: 48, color: C.cream, letterSpacing: "0.04em", width: 960 }}>
               Free 2027 Permit Cheat Sheet
             </Rise>
             <div style={{ marginTop: 26, transform: `scale(${interpolate(s, [0, 1], [1.4, 1]).toFixed(3)})`, backgroundColor: C.gold, color: C.plum, borderRadius: 999, padding: "16px 46px", fontSize: 80, letterSpacing: "0.02em", textTransform: "none" }}>
@@ -261,7 +263,7 @@ const CtaCard: React.FC<{ yt: boolean }> = ({ yt }) => {
             <div style={{ marginTop: 10, transform: `scale(${interpolate(s, [0, 1], [1.5, 1]).toFixed(3)})`, backgroundColor: C.gold, color: C.plum, borderRadius: 28, padding: "12px 56px", fontSize: 150, lineHeight: 1, letterSpacing: "0.04em" }}>
               TETONS
             </div>
-            <Rise delay={T.free} dist={14} style={{ marginTop: 26, fontSize: 58, color: C.cream, letterSpacing: "0.04em", width: 960 }}>
+            <Rise delay={T.free} dist={14} style={{ marginTop: 26, fontSize: 48, color: C.cream, letterSpacing: "0.04em", width: 960 }}>
               Get the free 2027 Permit Cheat Sheet
             </Rise>
             <Rise delay={T.free + 4} dist={10} style={{ marginTop: 14, fontFamily: BODY, fontWeight: 600, fontSize: 38, textTransform: "none", color: C.gold }}>

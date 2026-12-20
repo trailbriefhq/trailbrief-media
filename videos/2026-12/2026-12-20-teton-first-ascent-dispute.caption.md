@@ -1,7 +1,7 @@
 # Captions: "Who really stood on top of the Grand Teton first?" (Sun Dec 20, 2026)
 
 AI voice + lofi house music (AI label on all three platforms). Keyword: TETONS. Permit line included: the official page (nps.gov/grte bcres) was fetched Dec 20, the posting day, and shows "January 11, 2027, at 8 a.m. MST".
-PHOTO CREDITS: [filled in when the photos arrive; replace every "[photo credits]" below]
+PHOTO CREDITS: NPS (Grand Teton winter), W.H. Jackson, 1872 (USGS), NPS / Victor H. Cahalane, 1949; all public domain (filled in Dec 20).
 
 ## Instagram
 Who really stood on top of the Grand Teton first? 🏔️
@@ -17,11 +17,11 @@ The stone ring is on the Enclosure, a lower western spur of the mountain. The pa
 
 Planning a Teton trip? Grand Teton backcountry camping reservations open Jan 11, 2027 at 8 a.m. MST on Recreation.gov.
 
-Photos: [photo credits]. Some scenes are drawings, not to scale. AI voice. Sources: National Park Service (Grand Teton history pages and the park's Historic Resource Study), USGS, W.O. Owen in the Alpine Journal (1899). Independent, not affiliated with NPS or Recreation.gov.
+Photos: NPS (Grand Teton winter), W.H. Jackson, 1872 (USGS), NPS / Victor H. Cahalane, 1949; all public domain. Some scenes are drawings, not to scale. AI voice. Sources: National Park Service (Grand Teton history pages and the park's Historic Resource Study), USGS, W.O. Owen in the Alpine Journal (1899). Independent, not affiliated with NPS or Recreation.gov.
 
 ## TikTok
 Who really stood on top of the Grand Teton first? 🏔️ #grandteton #tetons #climbinghistory #mountaineering #hiking
-Free 2027 Permit Cheat Sheet: comment TETONS or tap the link in bio. Two men with the 1872 Hayden Expedition said they reached the top. On Aug 11, 1898, William O. Owen and three others reached the summit and found no sign anyone had been there. The stone ring from the 1872 story sits on a lower point, the Enclosure. The park: "No one knows who first climbed the Grand Teton…" Grand Teton backcountry reservations open Jan 11, 2027 at 8 a.m. MST. Photos: [photo credits]; some drawings. AI voice. Sources: NPS, USGS. Not affiliated with NPS or Recreation.gov.
+Free 2027 Permit Cheat Sheet: comment TETONS or tap the link in bio. Two men with the 1872 Hayden Expedition said they reached the top. On Aug 11, 1898, William O. Owen and three others reached the summit and found no sign anyone had been there. The stone ring from the 1872 story sits on a lower point, the Enclosure. The park: "No one knows who first climbed the Grand Teton…" Grand Teton backcountry reservations open Jan 11, 2027 at 8 a.m. MST. Photos: NPS, W.H. Jackson 1872 (USGS), NPS / V.H. Cahalane 1949, all public domain; some drawings. AI voice. Sources: NPS, USGS. Not affiliated with NPS or Recreation.gov.
 
 ## YouTube (file: 2026-12-20-teton-first-ascent-dispute-yt.mp4)
 Title: Who really climbed the Grand Teton first? No one knows #shorts
@@ -36,7 +36,7 @@ Grand Teton backcountry camping reservations open Jan 11, 2027 at 8 a.m. MST on 
 
 Free 2027 Permit Cheat Sheet: https://trailbrief.app/free/
 
-Photos: [photo credits]. Some scenes are drawings, not to scale. AI voice. Sources: National Park Service (Grand Teton "Cultural History" page and the Historic Resource Study "A Place Called Jackson Hole"), USGS, W.O. Owen, Alpine Journal (1899). Trailbrief is an independent planning service, not affiliated with Recreation.gov or the National Park Service.
+Photos: NPS (Grand Teton winter), W.H. Jackson, 1872 (USGS), NPS / Victor H. Cahalane, 1949; all public domain. Some scenes are drawings, not to scale. AI voice. Sources: National Park Service (Grand Teton "Cultural History" page and the Historic Resource Study "A Place Called Jackson Hole"), USGS, W.O. Owen, Alpine Journal (1899). Trailbrief is an independent planning service, not affiliated with Recreation.gov or the National Park Service.
 
 #grandteton #climbinghistory #mountaineering
 
@@ -49,5 +49,5 @@ Free 2027 Permit Cheat Sheet: comment TETONS or tap the link in bio
 ## DM reply (Bryce sends by hand to each TETONS comment)
 Here's the free 2027 Permit Cheat Sheet: https://trailbrief.app/free/ Put your email in and it's yours right away, plus a reminder before Grand Teton backcountry reservations open. Good luck!
 
-cover: [picked after the final render]
+cover: 3500 (3.5 s: full hook headline above the peak, "Grand Teton · Wyoming" label in, caption chip ends on "TETON FIRST?", 90+ px side margins, nothing key in the top or bottom 240 px)
 Notes: AI voice: isAiGenerated true everywhere. TikTok: isBrandOrganic true ("Your brand").
