@@ -345,7 +345,7 @@
     "date": "2026-12-05",
     "slug": "how-yosemite-lottery-works",
     "carousel": true,
-    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png … 09.png",
+    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png \u2026 09.png",
     "buffer_post_ids": [
       "6b141f5aa0f36ef161e5ac54",
       "6b141f5aa0f36ef161e5acb8"
@@ -771,5 +771,20 @@
     "approved": "Bryce in a chat on Dec 16 (\"yes push it\"); scheduled in Buffer that day (see STYLE.md log, 2026-12-16)",
     "facebook": "Reel scheduled by hand in Business Suite for the same time (STYLE.md log, 2026-12-16)",
     "note": "Entry added by the Dec 19 scheduled run, which found all three posts already scheduled (read back with get_post: status scheduled, dueAt 14:00Z, AI flag on all three, TikTok isBrandOrganic, cover 500 ms on Instagram and TikTok). Nothing new was made or sent to Buffer."
+  },
+  "2026-12-20": {
+    "slug": "teton-first-ascent-dispute",
+    "buffer_post_ids": [
+      "6b281edacdca2b4c2aa3e794",
+      "6b281edac7a6e541bd566dcd",
+      "6b281edad041768ecbcd3eb6"
+    ],
+    "scheduled": "2026-12-20T13:42:00-05:00",
+    "channels": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "facebook": "Reel by hand"
   }
 }
