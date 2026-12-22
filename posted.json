@@ -345,7 +345,7 @@
     "date": "2026-12-05",
     "slug": "how-yosemite-lottery-works",
     "carousel": true,
-    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png \u2026 09.png",
+    "slides": "carousels/2026-12/2026-12-05-how-yosemite-lottery-works/01.png … 09.png",
     "buffer_post_ids": [
       "6b141f5aa0f36ef161e5ac54",
       "6b141f5aa0f36ef161e5acb8"
@@ -786,5 +786,27 @@
       "youtube"
     ],
     "facebook": "Reel posted by hand on the Trailbrief Page at about 1:36 PM ET Dec 20 (AI label on, Share to Instagram off, caption without links; uploaded by re-recording the raw MP4 in the composer)"
+  },
+  "2026-12-22": {
+    "slug": "would-you-climb-mount-st-helens",
+    "buffer_post_ids": [
+      "6b2a181ab3b57be55d24187b",
+      "6b2a181ab3fbd43a63bc2f53",
+      "6b2a181b57f52dcb1104eafa"
+    ],
+    "scheduled": "2026-12-22T08:00:00-05:00",
+    "channels": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "approved": "Bryce in a chat on Dec 22 (\"i like it ... schedule to post on all platforms including manually on fb\", this morning 8 AM)",
+    "facebook": "Reel scheduled by hand in Business Suite for the same time, Facebook only (the composer showed no AI label toggle; the caption says AI voice and simulated)",
+    "note": "Moved up from the Dec 28 slot. Replaces the day's planned next-closing-lottery video."
+  },
+  "2026-12-28": {
+    "slug": "would-you-climb-mount-st-helens",
+    "moved_to": "2026-12-22",
+    "note": "Already posted Dec 22. Don't make or post it again; this slot is open."
   }
 }
