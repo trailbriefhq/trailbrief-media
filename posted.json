@@ -804,6 +804,29 @@
     "facebook": "Reel scheduled by hand in Business Suite for the same time, Facebook only (the composer showed no AI label toggle; the caption says AI voice and simulated)",
     "note": "Moved up from the Dec 28 slot. Replaces the day's planned next-closing-lottery video."
   },
+  "2026-12-23": {
+    "slug": "would-you-hike-teton-crest-trail",
+    "video": "videos/2026-12/2026-12-23-would-you-hike-teton-crest-trail.mp4",
+    "buffer_post_ids": [
+      "6b2ada658eb991d929774350",
+      "6b2ada6632ae528f001efda9",
+      "6b2ada66ebc0fa7a71ecd41a"
+    ],
+    "scheduled": "2026-12-23T09:00:00-05:00",
+    "channels": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "approved": "Bryce in a chat on Dec 22 (\"schedule for tmr at 9am everywhere including fb manually\")",
+    "facebook": "Pending on Dec 22: to be scheduled by hand for the same time",
+    "note": "Moved up from the Dec 25 slot. Replaces the day's planned yellowstone-first-park video, which was not made. The Dec 23 5 PM ten-essentials-checklist carousel is separate and still to do."
+  },
+  "2026-12-25": {
+    "slug": "would-you-hike-teton-crest",
+    "moved_to": "2026-12-23",
+    "note": "Scheduled for Dec 23. Don't make or post it again; this slot is open."
+  },
   "2026-12-28": {
     "slug": "would-you-climb-mount-st-helens",
     "moved_to": "2026-12-22",
