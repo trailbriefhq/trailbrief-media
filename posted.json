@@ -822,6 +822,25 @@
     "facebook": "Reel scheduled by hand in Business Suite for Dec 23, 9:00 AM ET (Facebook only, Instagram unchecked). The composer showed no AI-label switch; the caption says AI voice and simulated",
     "note": "Moved up from the Dec 25 slot. Replaces the day's planned yellowstone-first-park video, which was not made. The Dec 23 5 PM ten-essentials-checklist carousel is separate and still to do."
   },
+  "2026-12-24": {
+    "slug": "would-you-hike-the-enchantments",
+    "video": "videos/2026-12/2026-12-24-would-you-hike-the-enchantments.mp4",
+    "buffer_post_ids": [
+      "6b2ae7e8a30292cd83212979",
+      "6b2ae7e8a7f3c1758590cf7d",
+      "6b2ae7e9a30292cd832129b8"
+    ],
+    "scheduled": "2026-12-24T09:00:00-05:00",
+    "channels": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "youtube_scheduled": "2026-12-24T09:20:00-05:00",
+    "approved": "Bryce in a chat on Dec 22 (\"schedule for 24th on 9am on all platforms including manually on fb\")",
+    "facebook": "NOT scheduled yet (Dec 22): needs a browser signed in to the Page that can upload a file. Post by hand for Dec 24, 9:00 AM ET; caption in the .caption.md",
+    "note": "Replaces the day's planned appalachian-trail-idea video, which was not made: don't make another Dec 24 video. YouTube is set to 9:20 AM because posts less than 24 hours after the previous one were refused (Teton Crest goes out Dec 23 at 9:00, St. Helens Dec 25 at 10:00). AI flag on all three, TikTok Your brand, cover 2600 ms on Instagram and TikTok. Planned first for Dec 28; that slot is still open."
+  },
   "2026-12-25": {
     "slug": "would-you-hike-teton-crest",
     "moved_to": "2026-12-23",
@@ -830,6 +849,6 @@
   "2026-12-28": {
     "slug": "would-you-climb-mount-st-helens",
     "moved_to": "2026-12-22",
-    "note": "Already posted Dec 22. Don't make or post it again; this slot is open."
+    "note": "St. Helens was already posted Dec 22. Don't make or post it again. The Enchantments video was planned for this slot and moved to Dec 24, so this slot is open."
   }
 }
