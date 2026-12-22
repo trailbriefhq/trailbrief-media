@@ -802,7 +802,7 @@
     ],
     "approved": "Bryce in a chat on Dec 22 (\"i like it ... schedule to post on all platforms including manually on fb\", this morning 8 AM)",
     "facebook": "Reel scheduled by hand in Business Suite for the same time, Facebook only (the composer showed no AI label toggle; the caption says AI voice and simulated)",
-    "note": "Moved up from the Dec 28 slot. Replaces the day's planned next-closing-lottery video."
+    "note": "Moved up from the Dec 28 slot. Replaces the day's planned next-closing-lottery video. YouTube did not go out on Dec 22 (Buffer: over the channel's daily posting limit); the same Buffer post is rescheduled for Dec 25, 10:00 AM ET."
   },
   "2026-12-23": {
     "slug": "would-you-hike-teton-crest-trail",
@@ -825,7 +825,7 @@
   "2026-12-25": {
     "slug": "would-you-hike-teton-crest",
     "moved_to": "2026-12-23",
-    "note": "Scheduled for Dec 23. Don't make or post it again; this slot is open."
+    "note": "Teton Crest is scheduled for Dec 23. Don't make or post it again. The slot is open on Instagram, TikTok and Facebook, but YouTube is taken: the St. Helens Short (Buffer 6b2a181b57f52dcb1104eafa) goes out at 10:00 AM ET. Since Dec 18, YouTube posts less than 24 hours after the previous one were refused, so nothing else on YouTube from Dec 24, 10:00 AM until Dec 26, 10:15 AM ET (schedule the Dec 26 YouTube post at 10:15 AM or later)."
   },
   "2026-12-28": {
     "slug": "would-you-climb-mount-st-helens",
