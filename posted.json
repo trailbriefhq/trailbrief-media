@@ -842,9 +842,21 @@
     "note": "Replaces the day's planned appalachian-trail-idea video, which was not made: don't make another Dec 24 video. YouTube is set to 9:20 AM because posts less than 24 hours after the previous one were refused (Teton Crest goes out Dec 23 at 9:00, St. Helens Dec 25 at 10:00). AI flag on all three, TikTok Your brand, cover 2600 ms on Instagram and TikTok. Planned first for Dec 28; that slot is still open."
   },
   "2026-12-25": {
-    "slug": "would-you-hike-teton-crest",
-    "moved_to": "2026-12-23",
-    "note": "Teton Crest is scheduled for Dec 23. Don't make or post it again. The slot is open on Instagram, TikTok and Facebook, but YouTube is taken: the St. Helens Short (Buffer 6b2a181b57f52dcb1104eafa) goes out at 10:00 AM ET. Since Dec 18, YouTube posts less than 24 hours after the previous one were refused, so nothing else on YouTube from Dec 24, 10:00 AM until Dec 26, 10:15 AM ET (schedule the Dec 26 YouTube post at 10:15 AM or later)."
+    "slug": "nations-christmas-tree",
+    "video": "videos/2026-12/2026-12-25-nations-christmas-tree.mp4",
+    "buffer_post_ids": [
+      "6b2c7338fd474052d29497bb",
+      "6b2c733919ced2050a8391bf"
+    ],
+    "scheduled": "2026-12-25T09:00:00-05:00",
+    "channels": [
+      "instagram",
+      "tiktok"
+    ],
+    "approved": "Bryce in a chat on Dec 23 (\"Approve the final\")",
+    "youtube": "Not posted: Bryce chose to skip YouTube for this video (Dec 23). The St. Helens Short (Buffer 6b2a181b57f52dcb1104eafa) stays at Dec 25, 10:00 AM ET. Don't put this video on YouTube unless he asks.",
+    "facebook": "Not scheduled yet: Reel to be scheduled by hand in Business Suite for Dec 25, 9:00 AM ET (Facebook only, Instagram unchecked).",
+    "note": "AI flag on Instagram and TikTok, TikTok Your brand, cover 21708 ms (star on the tip). Teton Crest, first planned for this slot, went out Dec 23 on Instagram and TikTok; Buffer shows its YouTube Short set for Dec 26, 11:00 AM ET. Don't make or post Teton Crest again."
   },
   "2026-12-28": {
     "slug": "would-you-climb-mount-st-helens",
